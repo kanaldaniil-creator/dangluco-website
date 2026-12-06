@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DANGLUCO Impressum and provider information.">
+  <meta name="robots" content="index, follow">
+  <title>Impressum — DANGLUCO</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #080909;
+      color: #e9eeee;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    header, main, footer {
+      width: min(860px, calc(100% - 40px));
+      margin: auto;
+    }
+    header {
+      padding: 28px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #252a29;
+    }
+    .brand {
+      color: white;
+      text-decoration: none;
+      font-weight: 750;
+      letter-spacing: 2px;
+    }
+    button {
+      background: #171d1b;
+      border: 1px solid #35443d;
+      border-radius: 9px;
+      color: #d7f5df;
+      padding: 9px 14px;
+      cursor: pointer;
+    }
+    main { padding: 65px 0 90px; }
+    .eyebrow {
+      color: #86d6a0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+    h1 {
+      font-size: clamp(36px, 7vw, 56px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+    }
+    h2 { margin-top: 42px; font-size: 21px; }
+    p { color: #aeb8b4; }
+    a { color: #9ce5b2; }
+    .contact {
+      margin-top: 28px;
+      padding: 24px;
+      border: 1px solid #303a34;
+      background: #101512;
+      border-radius: 14px;
+    }
+    .contact p { margin: 5px 0; }
+    .updated { color: #75817b; font-size: 13px; }
+    footer {
+      border-top: 1px solid #252a29;
+      padding: 25px 0 40px;
+      color: #75817b;
+      font-size: 13px;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">DANGLUCO</a>
+  <button id="lang" type="button" onclick="toggleLanguage()">Deutsch</button>
+</header>
+
+<main>
+<section id="en">
+  <div class="eyebrow">Legal information</div>
+  <h1>Impressum</h1>
+  <p class="updated">Last updated: 6 December 2026</p>
+
+  <h2>Information pursuant to applicable German law</h2>
+  <p>Provider of this website and the DANGLUCO project:</p>
+
+  <div class="contact">
+    <p><strong>Daniil Andrieiev</strong></p>
+    <p>Gänsweide 43</p>
+    <p>35580 Wetzlar</p>
+    <p>Germany</p>
+    <p>Email: <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a></p>
+  </div>
+
+  <h2>Responsible for content</h2>
+  <p>
+    Daniil Andrieiev<br>
+    Gänsweide 43<br>
+    35580 Wetzlar, Germany
+  </p>
+
+  <h2>About DANGLUCO</h2>
+  <p>
+    DANGLUCO is an independent software project.
+    It is not affiliated with, authorized by, endorsed by or sponsored by Abbott or any of its subsidiaries.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions concerning this website or the DANGLUCO project, please contact:
+    <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.
+  </p>
+</section>
+
+<section id="de" hidden>
+  <div class="eyebrow">Rechtliche Informationen</div>
+  <h1>Impressum</h1>
+  <p class="updated">Letzte Aktualisierung: 6. Dezember 2026</p>
+
+  <h2>Angaben nach den anwendbaren deutschen Rechtsvorschriften</h2>
+  <p>Anbieter dieser Website und des Projekts DANGLUCO:</p>
+
+  <div class="contact">
+    <p><strong>Daniil Andrieiev</strong></p>
+    <p>Gänsweide 43</p>
+    <p>35580 Wetzlar</p>
+    <p>Deutschland</p>
+    <p>E-Mail: <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a></p>
+  </div>
+
+  <h2>Verantwortlich für den Inhalt</h2>
+  <p>
+    Daniil Andrieiev<br>
+    Gänsweide 43<br>
+    35580 Wetzlar, Deutschland
+  </p>
+
+  <h2>Über DANGLUCO</h2>
+  <p>
+    DANGLUCO ist ein unabhängiges Softwareprojekt.
+    Es steht in keiner Verbindung zu Abbott oder seinen Tochtergesellschaften und ist weder von ihnen autorisiert noch unterstützt oder gesponsert.
+  </p>
+
+  <h2>Kontakt</h2>
+  <p>
+    Bei Fragen zu dieser Website oder zum Projekt DANGLUCO wenden Sie sich bitte an:
+    <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.
+  </p>
+</section>
+</main>
+
+<footer>
+  © 2026 DANGLUCO · <a href="index.html">Home</a> ·
+  <a href="privacy.html">Privacy</a> ·
+  <a href="terms.html">Terms</a>
+</footer>
+
+<script>
+  let language = "en";
+
+  function toggleLanguage() {
+    language = language === "en" ? "de" : "en";
+
+    document.getElementById("en").hidden = language !== "en";
+    document.getElementById("de").hidden = language !== "de";
+    document.getElementById("lang").textContent =
+      language === "en" ? "Deutsch" : "English";
+
+    document.documentElement.lang = language;
+    document.title = language === "en"
+      ? "Impressum — DANGLUCO"
+      : "Impressum — DANGLUCO";
+  }
+</script>
+</body>
+</html>
