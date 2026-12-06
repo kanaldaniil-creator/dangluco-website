@@ -4,13 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Complete DANGLUCO installation guide: set up LibreLinkUp, connect your FreeStyle Libre account and install DANGLUCO on macOS.">
+  <meta name="description" content="Complete DANGLUCO installation guide. Set up LibreLinkUp, connect FreeStyle Libre and install DANGLUCO on macOS.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#080909">
   <title>Installation Guide — DANGLUCO</title>
 
   <style>
     * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 25px;
+    }
 
     body {
       margin: 0;
@@ -50,13 +55,9 @@
       font-size: 14px;
     }
 
-    button:hover {
-      background: #202a24;
-    }
+    button:hover { background: #202a24; }
 
-    main {
-      padding: 65px 0 90px;
-    }
+    main { padding: 65px 0 90px; }
 
     .eyebrow {
       color: #86d6a0;
@@ -84,18 +85,14 @@
       color: #e5eee8;
     }
 
-    p, li {
-      color: #aeb8b4;
-    }
+    p, li { color: #aeb8b4; }
 
     a {
       color: #9ce5b2;
       text-decoration: none;
     }
 
-    a:hover {
-      text-decoration: underline;
-    }
+    a:hover { text-decoration: underline; }
 
     .updated {
       color: #75817b;
@@ -110,12 +107,61 @@
       margin: 28px 0;
     }
 
-    .notice strong {
-      color: #d7f5df;
+    .notice strong { color: #d7f5df; }
+    .notice p:last-child { margin-bottom: 0; }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 30px 0;
     }
 
-    .notice p:last-child {
-      margin-bottom: 0;
+    .choice {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 22px;
+      border: 1px solid #303a34;
+      border-radius: 15px;
+      background: #101512;
+    }
+
+    .choice.primary {
+      border-color: #426b50;
+      background: #111a14;
+    }
+
+    .choice h3 { margin: 8px 0; }
+    .choice p { margin: 0; font-size: 14px; }
+
+    .choice-tag {
+      color: #86d6a0;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .choice a, .skip-link {
+      display: inline-block;
+      padding: 11px 14px;
+      border: 1px solid #426b50;
+      border-radius: 9px;
+      background: #17231b;
+      color: #b8edc8;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .choice a:hover, .skip-link:hover {
+      background: #203328;
+      text-decoration: none;
+    }
+
+    .skip-link {
+      margin: 18px 0 25px;
+      background: #111713;
     }
 
     .step {
@@ -124,13 +170,8 @@
       margin: 30px 0;
     }
 
-    .step h3 {
-      margin-top: 0;
-    }
-
-    .step p:last-child {
-      margin-bottom: 0;
-    }
+    .step h3 { margin-top: 0; }
+    .step p:last-child { margin-bottom: 0; }
 
     .app-link {
       display: inline-block;
@@ -156,18 +197,16 @@
       font-size: 13px;
     }
 
-    [hidden] {
-      display: none !important;
-    }
+    [hidden] { display: none !important; }
 
     @media (max-width: 600px) {
-      main {
-        padding-top: 45px;
-      }
+      main { padding-top: 45px; }
+      h2 { font-size: 21px; }
+      .choice-grid { grid-template-columns: 1fr; }
+    }
 
-      h2 {
-        font-size: 21px;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
@@ -181,7 +220,7 @@
 
 <main>
 
-<!-- ENGLISH VERSION -->
+<!-- ENGLISH -->
 
 <section id="en">
 
@@ -190,100 +229,125 @@
   <p class="updated">Last updated: 6 December 2026</p>
 
   <p>
-    Follow this guide to set up LibreLinkUp, connect your FreeStyle Libre account
+    Set up LibreLinkUp, connect your FreeStyle Libre account
     and start using DANGLUCO on your Mac.
   </p>
 
   <div class="notice">
-    <strong>Download not available yet</strong>
+    <strong>DANGLUCO download coming soon</strong>
     <p>
-      DANGLUCO is being prepared for its first public release.
-      The official download link and final system requirements will be published
-      here when the application is ready.
+      The application is being prepared for its first public release.
+      The official download link and final system requirements
+      will appear here when the application is ready.
     </p>
   </div>
 
-  <h2>Part 1 — Set up LibreLinkUp</h2>
+  <h2>Choose your installation path</h2>
 
   <p>
-    Before using DANGLUCO, you need a LibreLinkUp account connected to your
-    FreeStyle Libre account.
+    Already using LibreLinkUp? You don't need to repeat the setup.
+    Choose the option that applies to you.
   </p>
 
+  <div class="choice-grid">
+
+    <div class="choice">
+      <div>
+        <div class="choice-tag">Option 1 · Full setup</div>
+        <h3>I'm new to LibreLinkUp</h3>
+        <p>
+          Start from the beginning. Install LibreLinkUp,
+          create an account and connect your FreeStyle Libre data.
+        </p>
+      </div>
+      <a href="#en-librelinkup">Start complete setup →</a>
+    </div>
+
+    <div class="choice primary">
+      <div>
+        <div class="choice-tag">Option 2 · Quick setup</div>
+        <h3>I already have LibreLinkUp</h3>
+        <p>
+          Skip the LibreLinkUp instructions and go directly
+          to DANGLUCO installation.
+        </p>
+      </div>
+      <a href="#en-dangluco">Install DANGLUCO →</a>
+    </div>
+
+  </div>
+
+  <h2 id="en-librelinkup">Part 1 — Set up LibreLinkUp</h2>
+
   <div class="notice">
-    <strong>Important: These are two different applications.</strong>
+    <strong>Two different applications</strong>
     <p>
-      <strong>FreeStyle Libre 3</strong> is the main application used with your glucose sensor.
-      <strong>LibreLinkUp</strong> is a separate application that allows another account
-      to receive shared glucose information.
+      <strong>FreeStyle Libre 3</strong> is the main application
+      used with your glucose sensor.
+      <strong>LibreLinkUp</strong> is a separate application
+      that receives glucose information shared with it.
     </p>
     <p>
-      DANGLUCO uses your LibreLinkUp account to access the information shared with it.
+      DANGLUCO uses your LibreLinkUp account to access
+      the information shared with that account.
     </p>
   </div>
 
   <h3>Step 1 — Install LibreLinkUp</h3>
 
   <p>
-    Install LibreLinkUp on your iPhone or Android smartphone.
+    Install the official LibreLinkUp application on your smartphone.
   </p>
 
-  <p>
-    <a class="app-link"
-       href="https://apps.apple.com/de/app/librelinkup/id1234323923"
-       target="_blank" rel="noopener noreferrer">
-      Download for iPhone
-    </a>
+  <a class="app-link"
+     href="https://apps.apple.com/de/app/librelinkup/id1234323923"
+     target="_blank" rel="noopener noreferrer">
+    Download for iPhone
+  </a>
 
-    <a class="app-link"
-       href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp"
-       target="_blank" rel="noopener noreferrer">
-      Download for Android
-    </a>
-  </p>
-
-  <p>
-    Make sure you download the official LibreLinkUp application published by Abbott.
-  </p>
+  <a class="app-link"
+     href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp"
+     target="_blank" rel="noopener noreferrer">
+    Download for Android
+  </a>
 
   <h3>Step 2 — Create a LibreLinkUp account</h3>
 
   <div class="step">
-    <p>1. Open the LibreLinkUp application.</p>
+    <p>1. Open LibreLinkUp.</p>
     <p>2. Select the option to get started or create an account.</p>
     <p>3. Select your country or region.</p>
     <p>4. Enter your name and email address.</p>
-    <p>5. Create a password and complete the registration.</p>
+    <p>5. Create a password and complete registration.</p>
     <p>6. Verify your email address if requested.</p>
   </div>
 
   <p>
-    Remember the email address and password you used.
-    You will need these credentials later when connecting DANGLUCO.
+    Remember your email address and password.
+    You will need them when connecting DANGLUCO.
   </p>
 
-  <h3>Step 3 — Open your FreeStyle Libre 3 application</h3>
+  <h3>Step 3 — Open FreeStyle Libre 3</h3>
 
   <p>
-    Take the smartphone on which you use the FreeStyle Libre 3 application
-    connected to your sensor.
+    On the smartphone connected to your glucose sensor,
+    open the FreeStyle Libre 3 application.
   </p>
 
   <div class="step">
-    <p>1. Open the FreeStyle Libre 3 application.</p>
-    <p>2. Open your Profile or Menu.</p>
-    <p>3. Find the Connected Apps or LibreLinkUp section.</p>
-    <p>4. Select the option to add a connection or invite another user.</p>
+    <p>1. Open your Profile or Menu.</p>
+    <p>2. Find the Connected Apps or LibreLinkUp section.</p>
+    <p>3. Choose the option to add a connection or invite another user.</p>
   </div>
 
   <p>
-    The exact menu names may differ depending on your country and application version.
+    Menu names may vary depending on your country and application version.
   </p>
 
   <h3>Step 4 — Send an invitation</h3>
 
   <p>
-    Enter the details of the LibreLinkUp account you created:
+    Enter the details of the LibreLinkUp account you just created:
   </p>
 
   <ul>
@@ -292,33 +356,35 @@
     <li>Email address used for LibreLinkUp registration</li>
   </ul>
 
-  <p>
-    Send the invitation.
-  </p>
+  <p>Send the invitation.</p>
 
   <div class="notice">
     <strong>Make sure the email address matches.</strong>
     <p>
-      The invitation must be sent to the same email address you used
-      when creating your LibreLinkUp account.
+      The invitation must be sent to the same email address
+      you used when creating your LibreLinkUp account.
     </p>
   </div>
 
-  <h3>Step 5 — Accept the invitation in LibreLinkUp</h3>
+  <h3>Step 5 — Accept the invitation</h3>
 
   <div class="step">
-    <p>1. Open LibreLinkUp on your smartphone.</p>
-    <p>2. Sign in using your newly created account.</p>
+    <p>1. Open LibreLinkUp.</p>
+    <p>2. Sign in with your newly created account.</p>
     <p>3. Find the incoming invitation.</p>
     <p>4. Accept the invitation.</p>
   </div>
 
   <p>
-    Once the invitation is accepted, your LibreLinkUp account should be connected
+    Once accepted, your LibreLinkUp account should be connected
     to the glucose data shared by your FreeStyle Libre account.
   </p>
 
-  <h2>Part 2 — Install DANGLUCO on your Mac</h2>
+  <a class="skip-link" href="#en-dangluco">
+    LibreLinkUp is ready — Skip to DANGLUCO →
+  </a>
+
+  <h2 id="en-dangluco">Part 2 — Install DANGLUCO on your Mac</h2>
 
   <h3>System requirements</h3>
 
@@ -329,25 +395,22 @@
   </ul>
 
   <p>
-    The exact minimum macOS version will be specified with the first public release.
+    The exact minimum macOS version will be announced with the first release.
   </p>
 
   <h3>Step 1 — Download DANGLUCO</h3>
 
   <p>
-    When the first release is available, download DANGLUCO from the official
-    website or its linked official release page.
-  </p>
-
-  <p>
-    Do not download installation files from unknown websites or unofficial mirrors.
+    When available, download DANGLUCO from the official website
+    or its linked official release page.
+    Do not use unofficial download mirrors.
   </p>
 
   <h3>Step 2 — Open the installation file</h3>
 
   <p>
     Open the downloaded <code>.dmg</code> file.
-    A Finder window should appear with the application.
+    A Finder window should appear.
   </p>
 
   <h3>Step 3 — Move DANGLUCO to Applications</h3>
@@ -367,9 +430,7 @@
 
   <div class="step">
     <h3>Step 1 — Open DANGLUCO</h3>
-    <p>
-      Start the application on your Mac.
-    </p>
+    <p>Start the application on your Mac.</p>
   </div>
 
   <div class="step">
@@ -379,7 +440,7 @@
       that accepted the invitation.
     </p>
     <p>
-      Do not enter your macOS password or your Apple Account credentials.
+      Do not enter your macOS password or Apple Account credentials.
     </p>
   </div>
 
@@ -395,27 +456,27 @@
   <div class="notice">
     <strong>You're ready!</strong>
     <p>
-      Once the connection is successful, DANGLUCO can display the glucose
-      information available through your LibreLinkUp account.
+      DANGLUCO can now display the glucose information available
+      through your LibreLinkUp account.
     </p>
   </div>
 
   <h2>Part 4 — macOS security warning</h2>
 
   <p>
-    Depending on how the application is signed and notarized, macOS may display
-    a security warning when you first open it.
+    Depending on how the application is signed and notarized,
+    macOS may display a security warning when you first open it.
   </p>
 
   <p>
-    Only proceed if you downloaded the application from the official DANGLUCO
-    release page and have verified that the file is authentic.
+    Only proceed if you downloaded the application from the official
+    DANGLUCO release page and verified that the file is authentic.
   </p>
 
   <p>
     If macOS blocks the application, check
     <strong>System Settings → Privacy & Security</strong>
-    for the available options.
+    for available options.
     Do not disable macOS security protections globally.
   </p>
 
@@ -428,44 +489,39 @@
 
   <p>
     The application communicates with third-party LibreLinkUp infrastructure.
-    DANGLUCO does not operate its own server or cloud database for receiving
-    glucose readings.
+    DANGLUCO does not operate its own server or cloud database
+    for receiving glucose readings.
   </p>
 
   <p>
-    Read our <a href="privacy.html">Privacy Policy</a> for more information.
+    Read our <a href="privacy.html">Privacy Policy</a>
+    for more information.
   </p>
 
   <h2>Part 6 — Troubleshooting</h2>
 
   <h3>LibreLinkUp invitation is not visible</h3>
-
   <p>
     Check that the invitation was sent to the correct email address.
     Make sure you are signed in to the correct LibreLinkUp account.
-    If necessary, ask the person using the FreeStyle Libre application
-    to check the connection settings.
+    Ask the person using FreeStyle Libre to check the connection settings if needed.
   </p>
 
   <h3>Unable to sign in to DANGLUCO</h3>
-
   <p>
     Check your LibreLinkUp email address and password.
-    Make sure your account is active and that the invitation has been accepted.
-    Also check your internet connection.
+    Make sure your account is active and the invitation has been accepted.
+    Check your internet connection.
   </p>
 
   <h3>Glucose readings are not updating</h3>
-
   <p>
     Check your internet connection and the availability of LibreLinkUp.
-    The phone running the FreeStyle Libre application needs internet access
-    to share readings.
+    The phone running FreeStyle Libre needs internet access to share readings.
     Information may be delayed or unavailable because of third-party service interruptions.
   </p>
 
   <h3>DANGLUCO does not open</h3>
-
   <p>
     Check your macOS version and make sure you downloaded the latest official release.
     Review any security warnings before proceeding.
@@ -493,7 +549,7 @@
 </section>
 
 
-<!-- GERMAN VERSION -->
+<!-- DEUTSCHE VERSION -->
 
 <section id="de" hidden>
 
@@ -502,113 +558,135 @@
   <p class="updated">Letzte Aktualisierung: 6. Dezember 2026</p>
 
   <p>
-    Diese Anleitung erklärt, wie Sie LibreLinkUp einrichten,
-    Ihr FreeStyle-Libre-Konto verbinden und DANGLUCO auf Ihrem Mac verwenden.
+    Richten Sie LibreLinkUp ein, verbinden Sie Ihr FreeStyle-Libre-Konto
+    und verwenden Sie DANGLUCO auf Ihrem Mac.
   </p>
 
   <div class="notice">
-    <strong>Download noch nicht verfügbar</strong>
+    <strong>DANGLUCO-Download folgt in Kürze</strong>
     <p>
-      DANGLUCO wird derzeit für die erste öffentliche Veröffentlichung vorbereitet.
+      Die Anwendung wird derzeit für die erste öffentliche Veröffentlichung vorbereitet.
       Der offizielle Download-Link und die endgültigen Systemanforderungen
       werden hier veröffentlicht, sobald die Anwendung bereit ist.
     </p>
   </div>
 
-  <h2>Teil 1 — LibreLinkUp einrichten</h2>
+  <h2>Wählen Sie Ihren Installationsweg</h2>
 
   <p>
-    Bevor Sie DANGLUCO verwenden, benötigen Sie ein LibreLinkUp-Konto,
-    das mit Ihrem FreeStyle-Libre-Konto verbunden ist.
+    Sie verwenden LibreLinkUp bereits?
+    Dann müssen Sie die Einrichtung nicht wiederholen.
+    Wählen Sie den passenden Weg.
   </p>
 
+  <div class="choice-grid">
+
+    <div class="choice">
+      <div>
+        <div class="choice-tag">Option 1 · Komplette Einrichtung</div>
+        <h3>Ich habe noch kein LibreLinkUp</h3>
+        <p>
+          Beginnen Sie von vorne. Installieren Sie LibreLinkUp,
+          erstellen Sie ein Konto und verbinden Sie Ihre FreeStyle-Libre-Daten.
+        </p>
+      </div>
+      <a href="#de-librelinkup">Einrichtung starten →</a>
+    </div>
+
+    <div class="choice primary">
+      <div>
+        <div class="choice-tag">Option 2 · Schnelle Einrichtung</div>
+        <h3>Ich habe bereits LibreLinkUp</h3>
+        <p>
+          Überspringen Sie die LibreLinkUp-Anleitung
+          und gehen Sie direkt zur DANGLUCO-Installation.
+        </p>
+      </div>
+      <a href="#de-dangluco">DANGLUCO installieren →</a>
+    </div>
+
+  </div>
+
+  <h2 id="de-librelinkup">Teil 1 — LibreLinkUp einrichten</h2>
+
   <div class="notice">
-    <strong>Wichtig: Dies sind zwei unterschiedliche Anwendungen.</strong>
+    <strong>Zwei unterschiedliche Anwendungen</strong>
     <p>
       <strong>FreeStyle Libre 3</strong> ist die Hauptanwendung,
       die mit Ihrem Glukosesensor verwendet wird.
       <strong>LibreLinkUp</strong> ist eine separate Anwendung,
-      über die ein anderes Konto freigegebene Glukoseinformationen empfangen kann.
+      die freigegebene Glukoseinformationen empfangen kann.
     </p>
     <p>
-      DANGLUCO verwendet Ihr LibreLinkUp-Konto, um auf die dort freigegebenen
-      Informationen zuzugreifen.
+      DANGLUCO verwendet Ihr LibreLinkUp-Konto,
+      um auf die dort freigegebenen Informationen zuzugreifen.
     </p>
   </div>
 
   <h3>Schritt 1 — LibreLinkUp installieren</h3>
 
   <p>
-    Installieren Sie LibreLinkUp auf Ihrem iPhone oder Android-Smartphone.
+    Installieren Sie die offizielle LibreLinkUp-Anwendung auf Ihrem Smartphone.
   </p>
 
-  <p>
-    <a class="app-link"
-       href="https://apps.apple.com/de/app/librelinkup/id1234323923"
-       target="_blank" rel="noopener noreferrer">
-      Für iPhone herunterladen
-    </a>
+  <a class="app-link"
+     href="https://apps.apple.com/de/app/librelinkup/id1234323923"
+     target="_blank" rel="noopener noreferrer">
+    Für iPhone herunterladen
+  </a>
 
-    <a class="app-link"
-       href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp"
-       target="_blank" rel="noopener noreferrer">
-      Für Android herunterladen
-    </a>
-  </p>
-
-  <p>
-    Achten Sie darauf, die offizielle LibreLinkUp-Anwendung von Abbott herunterzuladen.
-  </p>
+  <a class="app-link"
+     href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp"
+     target="_blank" rel="noopener noreferrer">
+    Für Android herunterladen
+  </a>
 
   <h3>Schritt 2 — LibreLinkUp-Konto erstellen</h3>
 
   <div class="step">
-    <p>1. Öffnen Sie die LibreLinkUp-Anwendung.</p>
-    <p>2. Wählen Sie „Erste Schritte“ oder die Option zur Kontoerstellung.</p>
+    <p>1. Öffnen Sie LibreLinkUp.</p>
+    <p>2. Wählen Sie „Erste Schritte“ oder die Kontoerstellung.</p>
     <p>3. Wählen Sie Ihr Land oder Ihre Region.</p>
     <p>4. Geben Sie Ihren Namen und Ihre E-Mail-Adresse ein.</p>
     <p>5. Erstellen Sie ein Passwort und schließen Sie die Registrierung ab.</p>
-    <p>6. Bestätigen Sie Ihre E-Mail-Adresse, falls Sie dazu aufgefordert werden.</p>
+    <p>6. Bestätigen Sie Ihre E-Mail-Adresse, falls erforderlich.</p>
   </div>
 
   <p>
-    Merken Sie sich die verwendete E-Mail-Adresse und das Passwort.
-    Diese Zugangsdaten benötigen Sie später für DANGLUCO.
+    Merken Sie sich Ihre E-Mail-Adresse und Ihr Passwort.
+    Sie benötigen diese Daten später für DANGLUCO.
   </p>
 
   <h3>Schritt 3 — FreeStyle Libre 3 öffnen</h3>
 
   <p>
-    Nehmen Sie das Smartphone, auf dem Sie die mit Ihrem Sensor verbundene
-    FreeStyle Libre 3 App verwenden.
+    Öffnen Sie auf dem Smartphone, das mit Ihrem Glukosesensor verbunden ist,
+    die FreeStyle Libre 3 App.
   </p>
 
   <div class="step">
-    <p>1. Öffnen Sie die FreeStyle Libre 3 App.</p>
-    <p>2. Öffnen Sie Ihr Profil oder Menü.</p>
-    <p>3. Suchen Sie den Bereich „Verbundene Apps“ oder „LibreLinkUp“.</p>
-    <p>4. Wählen Sie die Option zum Hinzufügen einer Verbindung oder zum Einladen eines weiteren Nutzers.</p>
+    <p>1. Öffnen Sie Ihr Profil oder Menü.</p>
+    <p>2. Suchen Sie den Bereich „Verbundene Apps“ oder „LibreLinkUp“.</p>
+    <p>3. Wählen Sie die Option zum Hinzufügen einer Verbindung oder zum Einladen eines weiteren Nutzers.</p>
   </div>
 
   <p>
-    Die genauen Menübezeichnungen können je nach Land und App-Version abweichen.
+    Die Menübezeichnungen können je nach Land und App-Version abweichen.
   </p>
 
   <h3>Schritt 4 — Einladung senden</h3>
 
   <p>
-    Geben Sie die Daten des zuvor erstellten LibreLinkUp-Kontos ein:
+    Geben Sie die Daten des gerade erstellten LibreLinkUp-Kontos ein:
   </p>
 
   <ul>
     <li>Vorname</li>
     <li>Nachname</li>
-    <li>E-Mail-Adresse, die für die LibreLinkUp-Registrierung verwendet wurde</li>
+    <li>E-Mail-Adresse der LibreLinkUp-Registrierung</li>
   </ul>
 
-  <p>
-    Senden Sie die Einladung.
-  </p>
+  <p>Senden Sie die Einladung.</p>
 
   <div class="notice">
     <strong>Auf die richtige E-Mail-Adresse achten.</strong>
@@ -618,21 +696,25 @@
     </p>
   </div>
 
-  <h3>Schritt 5 — Einladung in LibreLinkUp annehmen</h3>
+  <h3>Schritt 5 — Einladung annehmen</h3>
 
   <div class="step">
-    <p>1. Öffnen Sie LibreLinkUp auf Ihrem Smartphone.</p>
+    <p>1. Öffnen Sie LibreLinkUp.</p>
     <p>2. Melden Sie sich mit Ihrem neu erstellten Konto an.</p>
     <p>3. Suchen Sie die eingegangene Einladung.</p>
     <p>4. Nehmen Sie die Einladung an.</p>
   </div>
 
   <p>
-    Nach Annahme der Einladung sollte Ihr LibreLinkUp-Konto mit den
-    von Ihrem FreeStyle-Libre-Konto freigegebenen Glukosedaten verbunden sein.
+    Nach Annahme der Einladung sollte Ihr LibreLinkUp-Konto
+    mit den freigegebenen Glukosedaten verbunden sein.
   </p>
 
-  <h2>Teil 2 — DANGLUCO auf dem Mac installieren</h2>
+  <a class="skip-link" href="#de-dangluco">
+    LibreLinkUp ist eingerichtet — Weiter zu DANGLUCO →
+  </a>
+
+  <h2 id="de-dangluco">Teil 2 — DANGLUCO auf dem Mac installieren</h2>
 
   <h3>Systemanforderungen</h3>
 
@@ -643,27 +725,22 @@
   </ul>
 
   <p>
-    Die genaue Mindestversion von macOS wird mit der ersten öffentlichen
-    Veröffentlichung bekannt gegeben.
+    Die genaue Mindestversion von macOS wird mit der ersten Veröffentlichung bekannt gegeben.
   </p>
 
   <h3>Schritt 1 — DANGLUCO herunterladen</h3>
 
   <p>
-    Sobald die erste Version verfügbar ist, laden Sie DANGLUCO über die
-    offizielle Website oder die dort verlinkte offizielle Release-Seite herunter.
-  </p>
-
-  <p>
-    Laden Sie Installationsdateien nicht von unbekannten Websites
-    oder inoffiziellen Download-Portalen herunter.
+    Sobald verfügbar, laden Sie DANGLUCO über die offizielle Website
+    oder die dort verlinkte offizielle Release-Seite herunter.
+    Verwenden Sie keine inoffiziellen Download-Portale.
   </p>
 
   <h3>Schritt 2 — Installationsdatei öffnen</h3>
 
   <p>
     Öffnen Sie die heruntergeladene <code>.dmg</code>-Datei.
-    Ein Finder-Fenster mit der Anwendung sollte erscheinen.
+    Ein Finder-Fenster sollte erscheinen.
   </p>
 
   <h3>Schritt 3 — DANGLUCO in „Programme“ verschieben</h3>
@@ -683,9 +760,7 @@
 
   <div class="step">
     <h3>Schritt 1 — DANGLUCO öffnen</h3>
-    <p>
-      Starten Sie die Anwendung auf Ihrem Mac.
-    </p>
+    <p>Starten Sie die Anwendung auf Ihrem Mac.</p>
   </div>
 
   <div class="step">
@@ -711,8 +786,8 @@
   <div class="notice">
     <strong>Fertig!</strong>
     <p>
-      Nach erfolgreicher Verbindung kann DANGLUCO die über Ihr LibreLinkUp-Konto
-      verfügbaren Glukoseinformationen anzeigen.
+      DANGLUCO kann nun die über Ihr LibreLinkUp-Konto verfügbaren
+      Glukoseinformationen anzeigen.
     </p>
   </div>
 
@@ -725,7 +800,7 @@
 
   <p>
     Fahren Sie nur fort, wenn Sie die Anwendung von der offiziellen
-    DANGLUCO-Release-Seite heruntergeladen und die Echtheit der Datei überprüft haben.
+    DANGLUCO-Release-Seite heruntergeladen und die Echtheit überprüft haben.
   </p>
 
   <p>
@@ -756,16 +831,13 @@
   <h2>Teil 6 — Fehlerbehebung</h2>
 
   <h3>Die LibreLinkUp-Einladung ist nicht sichtbar</h3>
-
   <p>
     Überprüfen Sie, ob die Einladung an die richtige E-Mail-Adresse gesendet wurde.
     Stellen Sie sicher, dass Sie mit dem richtigen LibreLinkUp-Konto angemeldet sind.
-    Bitten Sie gegebenenfalls die Person, die die FreeStyle-Libre-App verwendet,
-    die Verbindungseinstellungen zu überprüfen.
+    Prüfen Sie gegebenenfalls die Verbindungseinstellungen in der FreeStyle-Libre-App.
   </p>
 
   <h3>Anmeldung bei DANGLUCO nicht möglich</h3>
-
   <p>
     Überprüfen Sie Ihre LibreLinkUp-E-Mail-Adresse und Ihr Passwort.
     Stellen Sie sicher, dass Ihr Konto aktiv ist und die Einladung angenommen wurde.
@@ -773,17 +845,15 @@
   </p>
 
   <h3>Glukosewerte werden nicht aktualisiert</h3>
-
   <p>
     Überprüfen Sie Ihre Internetverbindung und die Verfügbarkeit von LibreLinkUp.
     Das Smartphone mit der FreeStyle Libre App benötigt Internetzugang,
     um Messwerte freizugeben.
-    Aufgrund von Störungen bei Drittanbietern können Informationen verzögert
+    Informationen können aufgrund von Störungen bei Drittanbietern verzögert
     oder nicht verfügbar sein.
   </p>
 
   <h3>DANGLUCO lässt sich nicht öffnen</h3>
-
   <p>
     Überprüfen Sie Ihre macOS-Version und stellen Sie sicher,
     dass Sie die aktuelle offizielle Version heruntergeladen haben.
@@ -841,6 +911,9 @@
     document.title = language === "en"
       ? "Installation Guide — DANGLUCO"
       : "Installationsanleitung — DANGLUCO";
+
+    history.replaceState(null, "", language === "de" ? "#de" : location.pathname);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 </script>
 
