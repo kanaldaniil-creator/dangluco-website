@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to download, install and use DANGLUCO on macOS.">
+  <meta name="robots" content="index, follow">
+  <title>Installation Guide — DANGLUCO</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #080909;
+      color: #e9eeee;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    header, main, footer {
+      width: min(860px, calc(100% - 40px));
+      margin: auto;
+    }
+    header {
+      padding: 28px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #252a29;
+    }
+    .brand {
+      color: white;
+      text-decoration: none;
+      font-weight: 750;
+      letter-spacing: 2px;
+    }
+    button {
+      background: #171d1b;
+      border: 1px solid #35443d;
+      border-radius: 9px;
+      color: #d7f5df;
+      padding: 9px 14px;
+      cursor: pointer;
+    }
+    main { padding: 65px 0 90px; }
+    .eyebrow {
+      color: #86d6a0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+    h1 {
+      font-size: clamp(36px, 7vw, 56px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+    }
+    h2 { margin-top: 42px; font-size: 21px; }
+    h3 { margin-top: 25px; font-size: 17px; }
+    p, li { color: #aeb8b4; }
+    a { color: #9ce5b2; }
+    .updated { color: #75817b; font-size: 13px; }
+    .notice {
+      border: 1px solid #303a34;
+      background: #101512;
+      border-radius: 14px;
+      padding: 20px;
+      margin: 28px 0;
+    }
+    .step {
+      border-left: 2px solid #426b50;
+      padding: 2px 0 2px 20px;
+      margin: 28px 0;
+    }
+    .step h3 { margin-top: 0; }
+    code {
+      background: #171d1b;
+      color: #c9e8d2;
+      padding: 3px 6px;
+      border-radius: 5px;
+      font-size: .9em;
+    }
+    footer {
+      border-top: 1px solid #252a29;
+      padding: 25px 0 40px;
+      color: #75817b;
+      font-size: 13px;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">DANGLUCO</a>
+  <button id="lang" type="button" onclick="toggleLanguage()">Deutsch</button>
+</header>
+
+<main>
+<section id="en">
+  <div class="eyebrow">Getting started</div>
+  <h1>Installation Guide</h1>
+  <p class="updated">Last updated: 6 December 2026</p>
+
+  <div class="notice">
+    <strong>Download not available yet</strong>
+    <p>
+      DANGLUCO is being prepared for its first public release.
+      The official download link and final system requirements will be published here when the application is ready.
+    </p>
+  </div>
+
+  <h2>1. System requirements</h2>
+  <ul>
+    <li>A Mac running a compatible version of macOS.</li>
+    <li>An active internet connection.</li>
+    <li>A valid LibreLinkUp account with access to the relevant glucose data.</li>
+  </ul>
+  <p>
+    The exact minimum macOS version will be specified with the first public release.
+  </p>
+
+  <h2>2. Download DANGLUCO</h2>
+  <p>
+    When the first release is available, download the application only from the official DANGLUCO website or its linked official release page.
+  </p>
+  <p>
+    Do not download installation files from unknown websites or unofficial mirrors.
+  </p>
+
+  <h2>3. Install the application</h2>
+  <div class="step">
+    <h3>Step 1 — Open the downloaded file</h3>
+    <p>
+      Open the downloaded <code>.dmg</code> installation file.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Step 2 — Move the app</h3>
+    <p>
+      Drag <strong>DANGLUCO.app</strong> into the Applications folder if the installer window provides this option.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Step 3 — Launch DANGLUCO</h3>
+    <p>
+      Open the Applications folder and launch DANGLUCO.
+    </p>
+  </div>
+
+  <h2>4. macOS security warning</h2>
+  <p>
+    Depending on how the application is signed and notarized, macOS may display a security warning when you first open it.
+  </p>
+  <p>
+    Only proceed if you downloaded the application from the official DANGLUCO release page and have verified that the file is authentic.
+  </p>
+  <p>
+    If macOS blocks the application, check System Settings → Privacy & Security for the available options. Do not disable macOS security protections globally.
+  </p>
+
+  <h2>5. Connect LibreLinkUp</h2>
+  <div class="step">
+    <h3>Step 1 — Open settings</h3>
+    <p>
+      Open the account or connection settings in DANGLUCO.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Step 2 — Enter your credentials</h3>
+    <p>
+      Enter the credentials associated with your LibreLinkUp account.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Step 3 — Connect</h3>
+    <p>
+      Follow the application's connection flow. Once connected, DANGLUCO can retrieve the glucose information made available through LibreLinkUp.
+    </p>
+  </div>
+
+  <h2>6. Data and privacy</h2>
+  <p>
+    DANGLUCO is designed to store glucose history locally on your Mac.
+    Account credentials are designed to be stored in macOS Keychain.
+  </p>
+  <p>
+    The application communicates with third-party LibreLinkUp infrastructure. DANGLUCO does not operate its own server or cloud database for receiving glucose readings.
+  </p>
+  <p>
+    Read our <a href="privacy.html">Privacy Policy</a> for more information.
+  </p>
+
+  <h2>7. Troubleshooting</h2>
+  <h3>Unable to sign in</h3>
+  <p>
+    Check your LibreLinkUp credentials, internet connection and account availability. Make sure the official service is working.
+  </p>
+
+  <h3>Glucose readings are not updating</h3>
+  <p>
+    Check your internet connection and LibreLinkUp availability. Information may be delayed or unavailable because of third-party service interruptions.
+  </p>
+
+  <h3>The application does not open</h3>
+  <p>
+    Check your macOS version and make sure you downloaded the latest official release. Review any security warnings before proceeding.
+  </p>
+
+  <h2>8. Important medical information</h2>
+  <p>
+    DANGLUCO is an independent data-viewing application. It is not intended for diagnosis, treatment, insulin dosing or emergency monitoring.
+  </p>
+  <p>
+    Never rely on DANGLUCO as your only source of glucose information. Continue using your prescribed medical devices and official applications.
+  </p>
+
+  <h2>9. Support</h2>
+  <p>
+    For questions or technical issues, contact:
+    <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.
+  </p>
+</section>
+
+<section id="de" hidden>
+  <div class="eyebrow">Erste Schritte</div>
+  <h1>Installationsanleitung</h1>
+  <p class="updated">Letzte Aktualisierung: 6. Dezember 2026</p>
+
+  <div class="notice">
+    <strong>Download noch nicht verfügbar</strong>
+    <p>
+      DANGLUCO wird derzeit für die erste öffentliche Veröffentlichung vorbereitet.
+      Der offizielle Download-Link und die endgültigen Systemanforderungen werden hier veröffentlicht, sobald die Anwendung bereit ist.
+    </p>
+  </div>
+
+  <h2>1. Systemanforderungen</h2>
+  <ul>
+    <li>Ein Mac mit einer kompatiblen macOS-Version.</li>
+    <li>Eine aktive Internetverbindung.</li>
+    <li>Ein gültiges LibreLinkUp-Konto mit Zugriff auf die entsprechenden Glukosedaten.</li>
+  </ul>
+  <p>
+    Die genaue Mindestversion von macOS wird mit der ersten öffentlichen Veröffentlichung bekannt gegeben.
+  </p>
+
+  <h2>2. DANGLUCO herunterladen</h2>
+  <p>
+    Sobald die erste Version verfügbar ist, laden Sie die Anwendung ausschließlich über die offizielle DANGLUCO-Website oder die dort verlinkte offizielle Release-Seite herunter.
+  </p>
+  <p>
+    Laden Sie Installationsdateien nicht von unbekannten Websites oder inoffiziellen Download-Portalen herunter.
+  </p>
+
+  <h2>3. Anwendung installieren</h2>
+  <div class="step">
+    <h3>Schritt 1 — Heruntergeladene Datei öffnen</h3>
+    <p>
+      Öffnen Sie die heruntergeladene Installationsdatei <code>.dmg</code>.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Schritt 2 — App verschieben</h3>
+    <p>
+      Ziehen Sie <strong>DANGLUCO.app</strong> in den Ordner „Programme“, sofern das Installationsfenster diese Möglichkeit anbietet.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Schritt 3 — DANGLUCO starten</h3>
+    <p>
+      Öffnen Sie den Ordner „Programme“ und starten Sie DANGLUCO.
+    </p>
+  </div>
+
+  <h2>4. macOS-Sicherheitshinweis</h2>
+  <p>
+    Je nachdem, wie die Anwendung signiert und notarisiert ist, kann macOS beim ersten Öffnen eine Sicherheitswarnung anzeigen.
+  </p>
+  <p>
+    Fahren Sie nur fort, wenn Sie die Anwendung von der offiziellen DANGLUCO-Release-Seite heruntergeladen und die Echtheit der Datei überprüft haben.
+  </p>
+  <p>
+    Wenn macOS die Anwendung blockiert, prüfen Sie unter Systemeinstellungen → Datenschutz & Sicherheit, welche Optionen verfügbar sind. Deaktivieren Sie nicht pauschal die macOS-Sicherheitsfunktionen.
+  </p>
+
+  <h2>5. Mit LibreLinkUp verbinden</h2>
+  <div class="step">
+    <h3>Schritt 1 — Einstellungen öffnen</h3>
+    <p>
+      Öffnen Sie die Konto- oder Verbindungseinstellungen in DANGLUCO.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Schritt 2 — Zugangsdaten eingeben</h3>
+    <p>
+      Geben Sie die Zugangsdaten Ihres LibreLinkUp-Kontos ein.
+    </p>
+  </div>
+  <div class="step">
+    <h3>Schritt 3 — Verbindung herstellen</h3>
+    <p>
+      Folgen Sie dem Verbindungsablauf der Anwendung. Nach erfolgreicher Verbindung kann DANGLUCO die über LibreLinkUp bereitgestellten Glukoseinformationen abrufen.
+    </p>
+  </div>
+
+  <h2>6. Daten und Datenschutz</h2>
+  <p>
+    DANGLUCO ist dafür vorgesehen, den Glukoseverlauf lokal auf Ihrem Mac zu speichern.
+    Kontozugangsdaten sollen im macOS-Schlüsselbund gespeichert werden.
+  </p>
+  <p>
+    Die Anwendung kommuniziert mit der Infrastruktur des Drittanbieters LibreLinkUp. DANGLUCO betreibt keinen eigenen Server und keine Cloud-Datenbank zum Empfang von Glukosewerten.
+  </p>
+  <p>
+    Weitere Informationen finden Sie in unserer <a href="privacy.html">Datenschutzerklärung</a>.
+  </p>
+
+  <h2>7. Fehlerbehebung</h2>
+  <h3>Anmeldung nicht möglich</h3>
+  <p>
+    Überprüfen Sie Ihre LibreLinkUp-Zugangsdaten, Ihre Internetverbindung und die Verfügbarkeit Ihres Kontos. Prüfen Sie, ob der offizielle Dienst funktioniert.
+  </p>
+
+  <h3>Glukosewerte werden nicht aktualisiert</h3>
+  <p>
+    Überprüfen Sie Ihre Internetverbindung und die Verfügbarkeit von LibreLinkUp. Aufgrund von Störungen bei Drittanbietern können Informationen verzögert oder nicht verfügbar sein.
+  </p>
+
+  <h3>Die Anwendung lässt sich nicht öffnen</h3>
+  <p>
+    Überprüfen Sie Ihre macOS-Version und stellen Sie sicher, dass Sie die aktuelle offizielle Version heruntergeladen haben. Beachten Sie angezeigte Sicherheitshinweise.
+  </p>
+
+  <h2>8. Wichtige medizinische Hinweise</h2>
+  <p>
+    DANGLUCO ist eine unabhängige Anwendung zur Datenanzeige. Sie ist nicht für Diagnose, Behandlung, Insulindosierung oder Notfallüberwachung vorgesehen.
+  </p>
+  <p>
+    Verlassen Sie sich niemals ausschließlich auf DANGLUCO als Quelle für Glukoseinformationen. Verwenden Sie weiterhin Ihre verordneten medizinischen Geräte und offiziellen Anwendungen.
+  </p>
+
+  <h2>9. Support</h2>
+  <p>
+    Bei Fragen oder technischen Problemen kontaktieren Sie uns unter:
+    <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.
+  </p>
+</section>
+</main>
+
+<footer>
+  © 2026 DANGLUCO · <a href="index.html">Home</a> ·
+  <a href="privacy.html">Privacy</a> ·
+  <a href="terms.html">Terms</a> ·
+  <a href="impressum.html">Impressum</a>
+</footer>
+
+<script>
+  let language = "en";
+
+  function toggleLanguage() {
+    language = language === "en" ? "de" : "en";
+
+    document.getElementById("en").hidden = language !== "en";
+    document.getElementById("de").hidden = language !== "de";
+    document.getElementById("lang").textContent =
+      language === "en" ? "Deutsch" : "English";
+
+    document.documentElement.lang = language;
+    document.title = language === "en"
+      ? "Installation Guide — DANGLUCO"
+      : "Installationsanleitung — DANGLUCO";
+  }
+</script>
+</body>
+</html>
