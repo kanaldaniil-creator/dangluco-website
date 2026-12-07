@@ -1,15 +1,47 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Impressum — DANGLUCO</title>
-  <meta name="description" content="Legal provider information and contact details for the independent DANGLUCO project.">
+
+  <meta name="description"
+    content="Legal provider information and contact details for the independent DANGLUCO macOS software project.">
+
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#080b09">
-  <link rel="canonical" href="https://dangluco-website.pages.dev/impressum.html">
+  <meta name="author" content="Daniil Andrieiev">
+
+  <link rel="canonical"
+    href="https://dangluco-website.pages.dev/impressum.html">
+
+  <!-- Language alternatives -->
+  <link rel="alternate" hreflang="en"
+    href="https://dangluco-website.pages.dev/impressum.html">
+  <link rel="alternate" hreflang="de"
+    href="https://dangluco-website.pages.dev/de/impressum.html">
+  <link rel="alternate" hreflang="x-default"
+    href="https://dangluco-website.pages.dev/impressum.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DANGLUCO">
+  <meta property="og:title" content="Impressum — DANGLUCO">
+  <meta property="og:description"
+    content="Legal provider information and contact details for the independent DANGLUCO project.">
+  <meta property="og:url"
+    content="https://dangluco-website.pages.dev/impressum.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Impressum — DANGLUCO">
+  <meta name="twitter:description"
+    content="Legal provider information and contact details for DANGLUCO.">
 
   <style>
     :root {
@@ -43,6 +75,11 @@
       text-decoration: underline;
     }
 
+    a:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 4px;
+    }
+
     .container {
       width: min(820px, calc(100% - 40px));
       margin: 0 auto;
@@ -71,26 +108,23 @@
       color: var(--green);
     }
 
-    .lang {
-      display: flex;
-      gap: 7px;
+    .language {
+      display: inline-flex;
       align-items: center;
-    }
-
-    .lang button {
+      justify-content: center;
       background: transparent;
       border: 1px solid var(--line);
       border-radius: 20px;
       padding: 7px 13px;
       color: var(--muted);
-      cursor: pointer;
       font-size: 12px;
+      transition: border-color .2s ease, color .2s ease;
     }
 
-    .lang button.active {
-      background: rgba(164,230,173,.12);
+    .language:hover {
+      border-color: var(--green);
       color: var(--green);
-      border-color: rgba(164,230,173,.3);
+      text-decoration: none;
     }
 
     main {
@@ -185,10 +219,6 @@
       gap: 18px;
     }
 
-    [hidden] {
-      display: none !important;
-    }
-
     @media (max-width: 600px) {
       main {
         padding-top: 44px;
@@ -206,27 +236,33 @@
 
 <header>
   <div class="container nav">
-    <a class="brand" href="index.html">DAN<span>GLUCO</span></a>
+    <a class="brand" href="/" aria-label="DANGLUCO homepage">
+      DAN<span>GLUCO</span>
+    </a>
 
-    <div class="lang" aria-label="Language selection">
-      <button id="enBtn" class="active" type="button" onclick="setLanguage('en')">EN</button>
-      <button id="deBtn" type="button" onclick="setLanguage('de')">DE</button>
-    </div>
+    <a class="language" href="/de/impressum.html"
+      lang="de" hreflang="de" aria-label="Deutsche Version">
+      DE
+    </a>
   </div>
 </header>
 
 <main class="container">
 
-  <section id="english">
+  <section aria-labelledby="page-title">
+
     <div class="eyebrow">Legal information</div>
-    <h1>Impressum</h1>
+
+    <h1 id="page-title">Impressum</h1>
 
     <p class="intro">
       Provider identification and legal contact information
       for the DANGLUCO website and project.
     </p>
 
-    <div class="updated">Last updated: 6 December 2026</div>
+    <div class="updated">
+      Last updated: 6 December 2026
+    </div>
 
     <h2>Service provider</h2>
 
@@ -291,121 +327,26 @@
         DANGLUCO is an independent information display project.
       </p>
     </div>
-  </section>
 
-
-  <section id="german" hidden>
-    <div class="eyebrow">Rechtliche Informationen</div>
-    <h1>Impressum</h1>
-
-    <p class="intro">
-      Anbieterkennzeichnung und rechtliche Kontaktinformationen
-      für die Website und das Projekt DANGLUCO.
-    </p>
-
-    <div class="updated">Stand: 6. Dezember 2026</div>
-
-    <h2>Diensteanbieter</h2>
-
-    <p>
-      Die Website und das unabhängige Softwareprojekt DANGLUCO
-      werden betrieben von:
-    </p>
-
-    <div class="contact">
-      <p><strong>Daniil Andrieiev</strong></p>
-      <p>Gänsweide 43</p>
-      <p>35580 Wetzlar</p>
-      <p>Deutschland</p>
-      <p>
-        E-Mail:
-        <a href="mailto:dshsuebjsbdj@gmail.com">
-          dshsuebjsbdj@gmail.com
-        </a>
-      </p>
-    </div>
-
-    <h2>Rechtliche Angaben</h2>
-
-    <p>
-      Diese Website wird als unabhängiges Softwareprojekt betrieben.
-      Der Anbieter ist eine natürliche Person und handelt nicht
-      im Namen einer Gesellschaft oder juristischen Person.
-    </p>
-
-    <p>
-      Die hier bereitgestellten Angaben dienen der Identifizierung
-      des Anbieters und ermöglichen eine direkte Kontaktaufnahme.
-    </p>
-
-    <h2>Über DANGLUCO</h2>
-
-    <p>
-      DANGLUCO ist ein unabhängiges Softwareprojekt für macOS.
-    </p>
-
-    <p>
-      DANGLUCO steht in keiner Verbindung zu Abbott oder seinen
-      Tochtergesellschaften und wird von diesen weder autorisiert
-      noch gesponsert oder unterstützt.
-      FreeStyle Libre und LibreLinkUp sind Marken ihrer jeweiligen Inhaber.
-    </p>
-
-    <h2>Kontakt</h2>
-
-    <p>
-      Bei Fragen zu dieser Website oder zum Projekt DANGLUCO
-      kannst du dich an folgende E-Mail-Adresse wenden:
-      <a href="mailto:dshsuebjsbdj@gmail.com">
-        dshsuebjsbdj@gmail.com
-      </a>.
-    </p>
-
-    <div class="note">
-      <p>
-        Diese Website bietet keine medizinische Beratung.
-        DANGLUCO ist ein unabhängiges Projekt zur Anzeige von Informationen.
-      </p>
-    </div>
   </section>
 
 </main>
 
 <footer>
   <div class="container footer-inner">
+
     <span>© 2026 DANGLUCO</span>
 
-    <div class="footer-links">
-      <a href="index.html">Home</a>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/">Home</a>
       <a href="installation.html">Installation</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
-      <a href="impressum.html">Impressum</a>
-    </div>
+      <a href="impressum.html" aria-current="page">Impressum</a>
+    </nav>
+
   </div>
 </footer>
-
-<script>
-  function setLanguage(language) {
-    const isEnglish = language === 'en';
-
-    document.getElementById('english').hidden = !isEnglish;
-    document.getElementById('german').hidden = isEnglish;
-
-    document.getElementById('enBtn').classList.toggle('active', isEnglish);
-    document.getElementById('deBtn').classList.toggle('active', !isEnglish);
-
-    document.documentElement.lang = language;
-
-    document.title = isEnglish
-      ? 'Impressum — DANGLUCO'
-      : 'Impressum — DANGLUCO';
-
-    document.querySelector('meta[name="description"]').content = isEnglish
-      ? 'Legal provider information and contact details for the independent DANGLUCO project.'
-      : 'Anbieterkennzeichnung und rechtliche Kontaktinformationen für das unabhängige Projekt DANGLUCO.';
-  }
-</script>
 
 </body>
 </html>
