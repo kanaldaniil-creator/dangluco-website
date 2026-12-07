@@ -6,15 +6,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>DANGLUCO for Mac — Glucose Monitoring with LibreLinkUp</title>
+  <title>DANGLUCO for Mac — Glucose, clearly.</title>
 
   <meta name="description"
-    content="Discover DANGLUCO, an independent macOS companion for viewing glucose readings from LibreLinkUp. A clear, privacy-focused glucose overview on your Mac.">
+    content="DANGLUCO is an independent macOS companion for viewing glucose readings from LibreLinkUp. Explore your glucose data in a clear, privacy-focused overview on your Mac.">
 
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#08090b">
+  <meta name="author" content="Daniil Andrieiev">
 
   <link rel="canonical" href="https://dangluco-website.pages.dev/">
+
+  <!-- Language alternatives -->
+  <link rel="alternate" hreflang="en"
+    href="https://dangluco-website.pages.dev/">
+  <link rel="alternate" hreflang="de"
+    href="https://dangluco-website.pages.dev/de/">
+  <link rel="alternate" hreflang="x-default"
+    href="https://dangluco-website.pages.dev/">
 
   <!-- Google Search Console verification -->
   <meta name="google-site-verification"
@@ -26,7 +35,7 @@
   <meta property="og:title"
     content="DANGLUCO for Mac — Glucose, clearly.">
   <meta property="og:description"
-    content="An independent macOS companion for viewing glucose readings from LibreLinkUp.">
+    content="An independent macOS companion for viewing glucose readings from LibreLinkUp. A clear, privacy-focused glucose overview on your Mac.">
   <meta property="og:url"
     content="https://dangluco-website.pages.dev/">
   <meta property="og:locale" content="en_US">
@@ -40,7 +49,6 @@
     content="An independent macOS companion for viewing glucose readings from LibreLinkUp.">
 
   <style>
-
     * {
       box-sizing: border-box;
       margin: 0;
@@ -57,6 +65,10 @@
       --border: rgba(255,255,255,.09);
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       background: var(--background);
       color: var(--text);
@@ -70,13 +82,19 @@
       text-decoration: none;
     }
 
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
     .container {
       width: min(1120px, calc(100% - 48px));
       margin: auto;
     }
 
     header {
-      height: 76px;
+      min-height: 76px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -97,7 +115,8 @@
       font-size: 14px;
     }
 
-    nav a:hover, footer a:hover {
+    nav a:hover,
+    footer a:hover {
       color: var(--text);
     }
 
@@ -107,7 +126,11 @@
       color: var(--text);
       border-radius: 20px;
       padding: 7px 12px;
-      cursor: pointer;
+      transition: border-color .2s ease;
+    }
+
+    .language:hover {
+      border-color: var(--accent);
     }
 
     .hero {
@@ -152,6 +175,12 @@
       font-size: 14px;
       font-weight: 650;
       display: inline-block;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      opacity: .9;
     }
 
     .primary {
@@ -293,18 +322,6 @@
       flex-wrap: wrap;
     }
 
-    [data-lang="de"] {
-      display: none;
-    }
-
-    body.german [data-lang="en"] {
-      display: none;
-    }
-
-    body.german [data-lang="de"] {
-      display: inline;
-    }
-
     @media (max-width: 700px) {
       .hero {
         padding: 85px 0 65px;
@@ -315,7 +332,7 @@
       }
 
       nav {
-        gap: 12px;
+        gap: 16px;
       }
 
       nav .nav-link {
@@ -338,169 +355,176 @@
         font-size: 29px;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
   </style>
 </head>
 
 <body>
   <div class="container">
-    <header>
-      <a class="logo" href="#">DANGLUCO</a>
 
-      <nav>
-        <a class="nav-link" href="#features">
-          <span data-lang="en">Features</span>
-          <span data-lang="de">Funktionen</span>
-        </a>
+    <header>
+      <a class="logo" href="/" aria-label="DANGLUCO homepage">
+        DANGLUCO
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="installation.html">Installation</a>
         <a class="nav-link" href="privacy.html">Privacy</a>
-        <button class="language" onclick="toggleLanguage()">DE / EN</button>
+        <a class="language" href="/de/" lang="de" hreflang="de">
+          DE
+        </a>
       </nav>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero" aria-labelledby="main-heading">
         <p class="eyebrow">Independent macOS application</p>
 
-        <h1>
-          <span data-lang="en">Glucose,<br>clearly.</span>
-          <span data-lang="de">Glukose.<br>Klar im Blick.</span>
+        <h1 id="main-heading">
+          Glucose,<br>clearly.
         </h1>
 
         <p class="subtitle">
-          <span data-lang="en">
-            Your glucose data, beautifully presented on your Mac.
-            Simple, focused and designed for everyday use.
-          </span>
-          <span data-lang="de">
-            Deine Glukosedaten übersichtlich auf deinem Mac.
-            Einfach, fokussiert und für den Alltag entwickelt.
-          </span>
+          Your glucose data, beautifully presented on your Mac.
+          Simple, focused and designed for everyday use.
         </p>
 
         <div class="actions">
-          <a class="button primary" href="#download">
-            <span data-lang="en">Download for macOS</span>
-            <span data-lang="de">Für macOS herunterladen</span>
+          <a class="button primary" href="installation.html">
+            Explore installation
           </a>
+
           <a class="button secondary" href="#features">
-            <span data-lang="en">Explore DANGLUCO</span>
-            <span data-lang="de">DANGLUCO entdecken</span>
+            Discover DANGLUCO
           </a>
         </div>
       </section>
 
-      <section class="preview" aria-label="Illustrative application preview">
+      <section class="preview"
+        aria-label="Illustrative DANGLUCO application preview">
+
         <div class="window">
-          <div class="window-top">
+          <div class="window-top" aria-hidden="true">
             <span class="dot"></span>
             <span class="dot"></span>
             <span class="dot"></span>
           </div>
 
           <p class="glucose-label">
-            <span data-lang="en">Current glucose · Illustrative preview</span>
-            <span data-lang="de">Aktueller Glukosewert · Beispielansicht</span>
+            Current glucose · Illustrative preview
           </p>
 
-          <div class="glucose-value">6.8 <span>mmol/L</span></div>
+          <div class="glucose-value">
+            6.8 <span>mmol/L</span>
+          </div>
 
-          <div class="graph">
-            <svg viewBox="0 0 700 110" preserveAspectRatio="none">
+          <div class="graph" aria-hidden="true">
+            <svg viewBox="0 0 700 110"
+              preserveAspectRatio="none">
               <defs>
                 <linearGradient id="line" x1="0" x2="1">
-                  <stop offset="0%" stop-color="#75e0a1" stop-opacity=".25"/>
+                  <stop offset="0%" stop-color="#75e0a1"
+                    stop-opacity=".25"/>
                   <stop offset="100%" stop-color="#75e0a1"/>
                 </linearGradient>
               </defs>
-              <path d="M0 75 C60 70 80 50 130 58 S220 82 270 55 S350 30 400 48 S480 70 530 42 S620 35 700 18"
-                fill="none" stroke="url(#line)" stroke-width="3"
+
+              <path
+                d="M0 75 C60 70 80 50 130 58 S220 82 270 55 S350 30 400 48 S480 70 530 42 S620 35 700 18"
+                fill="none"
+                stroke="url(#line)"
+                stroke-width="3"
                 stroke-linecap="round"/>
             </svg>
           </div>
         </div>
       </section>
 
-      <section class="features" id="features">
-        <h2 class="section-heading">
-          <span data-lang="en">Everything in one place.</span>
-          <span data-lang="de">Alles an einem Ort.</span>
+      <section class="features" id="features"
+        aria-labelledby="features-heading">
+
+        <h2 class="section-heading" id="features-heading">
+          Everything in one place.
         </h2>
 
         <div class="cards">
+
           <article class="card">
-            <h3>
-              <span data-lang="en">Live overview</span>
-              <span data-lang="de">Aktuelle Übersicht</span>
-            </h3>
+            <h3>Live overview</h3>
             <p>
-              <span data-lang="en">Keep an eye on your latest glucose readings and trends.</span>
-              <span data-lang="de">Behalte deine aktuellen Glukosewerte und Trends im Blick.</span>
+              Keep an eye on your latest glucose readings
+              and trends in a clear macOS interface.
             </p>
           </article>
 
           <article class="card">
-            <h3>
-              <span data-lang="en">Glucose history</span>
-              <span data-lang="de">Glukoseverlauf</span>
-            </h3>
+            <h3>Glucose history</h3>
             <p>
-              <span data-lang="en">Explore your readings through a clear, visual chart.</span>
-              <span data-lang="de">Entdecke deine Messwerte in einer übersichtlichen Grafik.</span>
+              Explore your readings through a clear,
+              visual glucose chart.
             </p>
           </article>
 
           <article class="card">
-            <h3>
-              <span data-lang="en">Privacy focused</span>
-              <span data-lang="de">Datenschutz im Fokus</span>
-            </h3>
+            <h3>Privacy focused</h3>
             <p>
-              <span data-lang="en">Designed to keep your readings on your own Mac.</span>
-              <span data-lang="de">Entwickelt, um deine Messwerte lokal auf deinem Mac zu speichern.</span>
+              Designed to keep your glucose readings
+              locally on your Mac.
             </p>
           </article>
+
         </div>
       </section>
 
-      <section class="notice" id="download">
-        <p data-lang="en">
+      <section class="notice" id="download"
+        aria-label="Important application information">
+
+        <p>
           DANGLUCO is an independent, unofficial application.
           It is not affiliated with or endorsed by Abbott or
           FreeStyle Libre. It is not a medical device and does
           not provide medical advice.
         </p>
-        <p data-lang="de">
-          DANGLUCO ist eine unabhängige, inoffizielle Anwendung.
-          Sie ist nicht mit Abbott oder FreeStyle Libre verbunden
-          und wird von diesen nicht unterstützt. Sie ist kein
-          Medizinprodukt und bietet keine medizinische Beratung.
-        </p>
+
         <br>
+
         <strong>
-          <span data-lang="en">macOS release coming soon.</span>
-          <span data-lang="de">macOS-Version folgt in Kürze.</span>
+          macOS release coming soon.
         </strong>
       </section>
     </main>
 
     <footer>
       <div class="footer-inner">
+
         <span>© 2026 DANGLUCO</span>
-        <div class="footer-links">
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="installation.html">Installation</a>
           <a href="privacy.html">Privacy</a>
           <a href="terms.html">Terms</a>
           <a href="impressum.html">Impressum</a>
-          <a href="https://github.com/kanaldaniil-creator/dangluco-website">GitHub</a>
-        </div>
+          <a href="https://github.com/kanaldaniil-creator/dangluco-website"
+            target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </nav>
+
       </div>
     </footer>
-  </div>
 
-  <script>
-    function toggleLanguage() {
-      document.body.classList.toggle("german");
-      document.documentElement.lang =
-        document.body.classList.contains("german") ? "de" : "en";
-    }
-  </script>
+  </div>
 </body>
 </html>
