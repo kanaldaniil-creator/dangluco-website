@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Nutzungsbedingungen für DANGLUCO, eine unabhängige macOS-Anwendung zur Anzeige von Glukoseinformationen über LibreLinkUp.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080b09">
+
+  <link rel="canonical" href="https://dangluco-website.pages.dev/de/terms.html">
+  <link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/terms.html">
+  <link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/terms.html">
+  <link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/terms.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nutzungsbedingungen — DANGLUCO">
+  <meta property="og:description" content="Die Nutzungsbedingungen für die unabhängige macOS-Anwendung DANGLUCO.">
+  <meta property="og:url" content="https://dangluco-website.pages.dev/de/terms.html">
+  <meta property="og:site_name" content="DANGLUCO">
+  <meta property="og:locale" content="de_DE">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nutzungsbedingungen — DANGLUCO">
+  <meta name="twitter:description" content="Nutzungsbedingungen für DANGLUCO.">
+
+  <title>Nutzungsbedingungen — DANGLUCO</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b09;
+      --panel: #101612;
+      --text: #edf2ee;
+      --muted: #9aa79e;
+      --green: #a4e6ad;
+      --line: rgba(255,255,255,.09);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: min(820px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 22px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 19px;
+      font-weight: 750;
+      letter-spacing: -.7px;
+      color: var(--text);
+    }
+
+    .brand span { color: var(--green); }
+
+    .lang {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .lang a {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 7px 13px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .lang a.active {
+      background: rgba(164,230,173,.12);
+      color: var(--green);
+      border-color: rgba(164,230,173,.3);
+    }
+
+    main { padding: 64px 0 90px; }
+
+    .eyebrow {
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(36px, 7vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin: 12px 0;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 650px;
+      margin-bottom: 18px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 42px;
+    }
+
+    h2 {
+      font-size: 20px;
+      letter-spacing: -.4px;
+      margin: 36px 0 10px;
+    }
+
+    p, li {
+      color: #b8c2bb;
+      font-size: 14px;
+    }
+
+    ul { padding-left: 22px; }
+
+    li { margin: 7px 0; }
+
+    .notice {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 20px 22px;
+      margin: 25px 0;
+    }
+
+    .notice p { margin: 0; }
+
+    .notice strong { color: var(--green); }
+
+    .contact {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 20px 22px;
+      margin-top: 18px;
+    }
+
+    .contact p { margin: 5px 0; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    @media (max-width: 600px) {
+      main { padding-top: 44px; }
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="/de/">DAN<span>GLUCO</span></a>
+
+    <div class="lang" aria-label="Sprachauswahl">
+      <a href="/terms.html" lang="en">EN</a>
+      <a href="/de/terms.html" class="active" aria-current="page">DE</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section>
+    <div class="eyebrow">Rechtliche Informationen</div>
+
+    <h1>Nutzungsbedingungen</h1>
+
+    <p class="intro">
+      Diese Nutzungsbedingungen regeln die Verwendung von DANGLUCO
+      sowie der über die Website bereitgestellten Informationen und Angebote.
+    </p>
+
+    <div class="updated">Stand: 6. Dezember 2026</div>
+
+    <h2>1. Anbieter</h2>
+
+    <p>
+      DANGLUCO ist ein unabhängiges Softwareprojekt, betrieben von:
+    </p>
+
+    <div class="contact">
+      <p><strong>Daniil Andrieiev</strong></p>
+      <p>Gänsweide 43</p>
+      <p>35580 Wetzlar, Deutschland</p>
+      <p>
+        E-Mail:
+        <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>
+      </p>
+    </div>
+
+    <h2>2. Über DANGLUCO</h2>
+
+    <p>
+      DANGLUCO ist eine unabhängige macOS-Anwendung zur Anzeige von
+      Glukoseinformationen, die über ein LibreLinkUp-Konto bereitgestellt werden.
+      Es handelt sich nicht um ein offizielles Produkt von Abbott oder FreeStyle.
+    </p>
+
+    <p>
+      DANGLUCO wird weder von Abbott noch von verbundenen Unternehmen
+      entwickelt, gesponsert, genehmigt oder unterstützt.
+      Die Bezeichnungen FreeStyle Libre und LibreLinkUp sind Marken
+      ihrer jeweiligen Inhaber und dienen ausschließlich der Beschreibung
+      kompatibler Drittanbieterdienste.
+    </p>
+
+    <h2>3. Voraussetzungen</h2>
+
+    <p>
+      Für die Nutzung der Anwendung können folgende Voraussetzungen erforderlich sein:
+    </p>
+
+    <ul>
+      <li>Ein kompatibler Mac mit einer unterstützten macOS-Version.</li>
+      <li>Eine aktive Internetverbindung.</li>
+      <li>Ein gültiges LibreLinkUp-Konto.</li>
+      <li>Zugriff auf Glukoseinformationen über den jeweiligen Drittanbieterdienst.</li>
+    </ul>
+
+    <p>
+      Du bist selbst dafür verantwortlich, dass du zur Nutzung des Kontos
+      und der damit verbundenen Informationen berechtigt bist.
+    </p>
+
+    <h2>4. Kostenlose Nutzung</h2>
+
+    <p>
+      DANGLUCO wird derzeit kostenlos bereitgestellt. Die Anwendung
+      erfordert kein Abonnement und enthält keine Werbung oder kostenpflichtigen Funktionen.
+    </p>
+
+    <p>
+      Für die Nutzung der vom Anbieter bereitgestellten Version ist keine
+      Zahlung erforderlich. Der Anbieter behält sich vor, das zukünftige
+      Vertriebsmodell zu ändern, sofern dies mit geltendem Recht vereinbar ist
+      und bereits eingeräumte Rechte nicht rückwirkend entzogen werden.
+    </p>
+
+    <h2>5. Medizinischer Hinweis</h2>
+
+    <div class="notice">
+      <p>
+        <strong>DANGLUCO ist ein Informationsanzeigewerkzeug und kein medizinischer Dienst.</strong>
+        Die Anwendung ist nicht dazu bestimmt, Krankheiten zu diagnostizieren,
+        zu behandeln, zu heilen oder zu verhindern oder Empfehlungen zur
+        Insulindosierung oder zu anderen Therapieentscheidungen zu geben.
+      </p>
+    </div>
+
+    <p>
+      Die in DANGLUCO angezeigten Glukosewerte können aufgrund technischer
+      Probleme, der Netzwerkverbindung, von Sensorbeschränkungen oder
+      Unterbrechungen bei Drittanbietern verzögert, unvollständig,
+      nicht verfügbar oder ungenau sein.
+    </p>
+
+    <p>
+      Verlasse dich nicht ausschließlich auf DANGLUCO als Quelle deiner
+      Glukoseinformationen. Verwende weiterhin deine offiziellen
+      Überwachungsgeräte und Anwendungen gemäß deren Gebrauchsanweisungen.
+    </p>
+
+    <p>
+      Alle medizinischen Entscheidungen, insbesondere zu Insulin,
+      Medikamenten, Ernährung, körperlicher Aktivität und Behandlung,
+      liegen in deiner Verantwortung und sollten entsprechend den
+      Empfehlungen deiner medizinischen Fachkräfte getroffen werden.
+    </p>
+
+    <p>
+      Bei Anzeichen eines möglichen Glukose-Notfalls befolge deinen
+      bestehenden medizinischen Notfallplan. Warte nicht darauf,
+      dass DANGLUCO einen neuen Wert anzeigt.
+    </p>
+
+    <h2>6. Drittanbieterdienste und Verfügbarkeit</h2>
+
+    <p>
+      DANGLUCO ist auf Dienste und technische Infrastruktur von Drittanbietern
+      angewiesen, insbesondere auf LibreLinkUp. Diese Dienste liegen außerhalb
+      der Kontrolle des Anbieters.
+    </p>
+
+    <p>
+      Drittanbieter können ihre Systeme, Schnittstellen, Zugangsbedingungen
+      oder Verfügbarkeit jederzeit ändern. Dadurch können einzelne oder
+      sämtliche Funktionen der Anwendung beeinträchtigt werden oder ausfallen.
+    </p>
+
+    <p>
+      Der Anbieter garantiert keine ununterbrochene Verfügbarkeit,
+      dauerhafte Kompatibilität, Echtzeitaktualisierungen oder einen
+      permanenten Zugang zu Drittanbieterdiensten.
+    </p>
+
+    <p>
+      Du bist dafür verantwortlich, die geltenden Nutzungsbedingungen
+      der von dir verwendeten Drittanbieterdienste einzuhalten.
+    </p>
+
+    <h2>7. Daten und Kontosicherheit</h2>
+
+    <p>
+      DANGLUCO ist so konzipiert, dass die Kommunikation direkt mit dem
+      jeweiligen Drittanbieterdienst erfolgt. Der Anbieter betreibt keinen
+      DANGLUCO-Server und keine Cloud-Datenbank, die dazu bestimmt ist,
+      Glukosewerte der Nutzer zu empfangen und zu speichern.
+    </p>
+
+    <p>
+      Anwendungsdaten sollen lokal auf deinem Mac gespeichert werden.
+      Zugangsdaten sollen über den macOS-Schlüsselbund (Keychain)
+      gespeichert werden.
+    </p>
+
+    <p>
+      Du bist selbst dafür verantwortlich, deinen Mac und deine
+      Drittanbieterkonten vor unbefugtem Zugriff zu schützen.
+      Teile deine Zugangsdaten nicht mit anderen Personen.
+    </p>
+
+    <p>
+      Weitere Informationen zur Datenverarbeitung findest du in der
+      <a href="/de/privacy.html">Datenschutzerklärung</a>.
+    </p>
+
+    <h2>8. Geistiges Eigentum</h2>
+
+    <p>
+      Der Name DANGLUCO, das Website-Design, die Benutzeroberfläche
+      und die ursprünglichen Softwarebestandteile sind Eigentum
+      der jeweiligen Rechteinhaber. Alle nicht ausdrücklich eingeräumten
+      Rechte bleiben vorbehalten.
+    </p>
+
+    <p>
+      Diese Nutzungsbedingungen übertragen dir kein Eigentum an der Software
+      und berechtigen dich nicht dazu, DANGLUCO als offizielles Produkt
+      von Abbott oder FreeStyle darzustellen.
+    </p>
+
+    <p>
+      Namen, Marken und Dienste Dritter bleiben Eigentum ihrer jeweiligen Inhaber.
+    </p>
+
+    <h2>9. Nutzungspflichten</h2>
+
+    <p>
+      Du verpflichtest dich, DANGLUCO ausschließlich zu rechtmäßigen Zwecken
+      sowie im Einklang mit diesen Nutzungsbedingungen und den geltenden
+      Bedingungen der Drittanbieter zu verwenden.
+    </p>
+
+    <p>
+      Die Anwendung darf nicht dazu verwendet werden, unbefugten Zugriff
+      auf Konten oder Informationen anderer Personen zu erlangen oder
+      Drittanbieterdienste zu beeinträchtigen.
+    </p>
+
+    <h2>10. Haftung</h2>
+
+    <p>
+      Der Anbieter haftet unbeschränkt für Schäden, die vorsätzlich oder
+      grob fahrlässig verursacht wurden, für Schäden aus der Verletzung
+      des Lebens, des Körpers oder der Gesundheit sowie in allen weiteren
+      Fällen, in denen eine Haftungsbeschränkung gesetzlich unzulässig ist.
+    </p>
+
+    <p>
+      Bei leicht fahrlässigen Pflichtverletzungen richtet sich die Haftung
+      nach den gesetzlichen Vorschriften. Soweit gesetzlich zulässig,
+      ist die Haftung bei der Verletzung einer wesentlichen Vertragspflicht
+      auf den vorhersehbaren, vertragstypischen Schaden begrenzt.
+    </p>
+
+    <p>
+      Nichts in diesen Nutzungsbedingungen schließt eine Haftung aus oder
+      beschränkt sie, soweit dies nach geltendem Recht unzulässig ist.
+      Zwingende gesetzliche Verbraucherrechte bleiben unberührt.
+    </p>
+
+    <p>
+      Insbesondere übernimmt der Anbieter keine Garantie für die Richtigkeit,
+      Vollständigkeit oder Verfügbarkeit von Informationen, die von
+      Drittanbieterdiensten bereitgestellt werden. Eine gesetzlich
+      nicht ausschließbare Haftung bleibt hiervon unberührt.
+    </p>
+
+    <h2>11. Änderungen und Einstellung</h2>
+
+    <p>
+      Der Anbieter kann DANGLUCO oder Teile der Website aus sachlichen
+      Gründen aktualisieren, ändern, vorübergehend aussetzen oder einstellen,
+      soweit dies mit geltendem Recht vereinbar ist.
+    </p>
+
+    <p>
+      Diese Nutzungsbedingungen können ebenfalls von Zeit zu Zeit aktualisiert
+      werden. Die jeweils aktuelle Fassung wird auf dieser Seite mit
+      dem entsprechenden Aktualisierungsdatum veröffentlicht.
+    </p>
+
+    <h2>12. Anwendbares Recht</h2>
+
+    <p>
+      Es gilt das Recht der Bundesrepublik Deutschland, soweit eine solche
+      Rechtswahl gesetzlich zulässig ist.
+    </p>
+
+    <p>
+      Wenn du Verbraucher bist und in einem anderen Land wohnst, bleiben
+      zwingende Verbraucherschutzvorschriften deines Wohnsitzlandes
+      unberührt, soweit diese anwendbar sind.
+    </p>
+
+    <h2>13. Kontakt</h2>
+
+    <p>
+      Bei Fragen zu diesen Nutzungsbedingungen kannst du dich an folgende
+      E-Mail-Adresse wenden:
+      <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 DANGLUCO</span>
+
+    <div class="footer-links">
+      <a href="/de/">Startseite</a>
+      <a href="/de/installation.html">Installation</a>
+      <a href="/de/privacy.html">Datenschutz</a>
+      <a href="/de/terms.html">Nutzungsbedingungen</a>
+      <a href="/de/impressum.html">Impressum</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
