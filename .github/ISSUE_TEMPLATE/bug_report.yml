@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a problem with DANGLUCO for macOS
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem.
+
+        **Privacy:** Do not include LibreLinkUp passwords, account details, glucose readings, screenshots containing personal medical information, or other sensitive data.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: DANGLUCO version
+      description: For example, 1.5.6
+      placeholder: 1.5.6
+    validations:
+      required: true
+
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS version
+      description: For example, macOS 15.2
+      placeholder: macOS version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mac_type
+    attributes:
+      label: Mac type
+      options:
+        - Apple silicon (M1 / M2 / M3 / M4 / M5)
+        - Intel
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Describe the problem
+      description: What happened?
+      placeholder: A clear description of the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem.
+      placeholder: |
+        1. Open DANGLUCO.
+        2. Open ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Add any other technical details that may help investigate the issue. Remove personal or sensitive information first.
+    validations:
+      required: false
