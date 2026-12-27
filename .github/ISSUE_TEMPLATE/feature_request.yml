@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an improvement or a new feature for DANGLUCO
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea for DANGLUCO.
+
+        **Privacy:** Do not include LibreLinkUp passwords, account details, glucose readings, screenshots containing personal medical information, or other sensitive data.
+
+        DANGLUCO is a glucose data viewer, not a medical device. Feature requests must not be treated as medical advice or insulin-dosing recommendations.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this feature solve?
+      description: Describe the situation or limitation you would like DANGLUCO to address.
+      placeholder: I would find it useful if...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the feature you would like
+      description: Explain how you imagine the feature working.
+      placeholder: I would like DANGLUCO to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you tried another way to achieve this?
+      placeholder: Optional
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area does this relate to?
+      options:
+        - Glucose display and trends
+        - Charts and history
+        - Analytics and Smart Insights
+        - Menu bar and widgets
+        - Notifications
+        - Data export
+        - Localization and accessibility
+        - Appearance and usability
+        - Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add any other details, examples, or references that may help explain the idea.
+      placeholder: Optional
+    validations:
+      required: false
