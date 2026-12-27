@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and community support
+    url: https://github.com/kanaldaniil-creator/dangluco-website/discussions
+    about: Ask questions about installation, setup, and using DANGLUCO.
+  - name: Installation guide
+    url: https://dangluco-website.pages.dev/installation.html
+    about: Read the installation instructions before reporting an installation problem.
+  - name: Contact the developer
+    url: mailto:dshsuebjsbdj@gmail.com
+    about: Contact the developer privately. Do not send passwords or sensitive medical information.
