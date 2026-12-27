@@ -1,544 +1,309 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
   <title>DANGLUCO for Mac — Glucose, clearly.</title>
-
-  <meta name="description"
-    content="DANGLUCO is an independent macOS companion for viewing glucose readings from LibreLinkUp. Explore your glucose data in a clear, privacy-focused overview on your Mac.">
-
+  <meta name="description" content="DANGLUCO is an independent macOS companion for viewing glucose readings from LibreLinkUp. Explore your glucose data in a clear, privacy-focused overview on your Mac.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#08090b">
   <meta name="author" content="Daniil Andrieiev">
-
   <link rel="canonical" href="https://dangluco-website.pages.dev/">
-
-  <!-- Language alternatives -->
-  <link rel="alternate" hreflang="en"
-    href="https://dangluco-website.pages.dev/">
-  <link rel="alternate" hreflang="de"
-    href="https://dangluco-website.pages.dev/de/">
-  <link rel="alternate" hreflang="x-default"
-    href="https://dangluco-website.pages.dev/">
-
-  <!-- Google Search Console verification -->
-  <meta name="google-site-verification"
-    content="wiA4RDQ_Ke4SFPgAqMumaUMpZGCdvYugNT3Vppfq47U">
-
-  <!-- Open Graph -->
+  <link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/">
+  <link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/">
+  <link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DANGLUCO">
-  <meta property="og:title"
-    content="DANGLUCO for Mac — Glucose, clearly.">
-  <meta property="og:description"
-    content="An independent macOS companion for viewing glucose readings from LibreLinkUp. A clear, privacy-focused glucose overview on your Mac.">
-  <meta property="og:url"
-    content="https://dangluco-website.pages.dev/">
+  <meta property="og:title" content="DANGLUCO for Mac — Glucose, clearly.">
+  <meta property="og:description" content="An independent macOS companion for viewing glucose readings from LibreLinkUp. A clear, privacy-focused glucose overview on your Mac.">
+  <meta property="og:url" content="https://dangluco-website.pages.dev/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="de_DE">
-
-  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title"
-    content="DANGLUCO for Mac — Glucose, clearly.">
-  <meta name="twitter:description"
-    content="An independent macOS companion for viewing glucose readings from LibreLinkUp.">
-
+  <meta name="twitter:title" content="DANGLUCO for Mac — Glucose, clearly.">
+  <meta name="twitter:description" content="An independent macOS companion for viewing glucose readings from LibreLinkUp.">
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
     :root {
       color-scheme: dark;
-      --background: #08090b;
-      --surface: #111317;
-      --text: #f5f5f7;
-      --muted: #92959e;
-      --accent: #75e0a1;
-      --border: rgba(255,255,255,.09);
+      --bg: #08090d;
+      --surface: rgba(255,255,255,.055);
+      --surface-strong: rgba(255,255,255,.085);
+      --text: #f5f6fa;
+      --muted: #a0a5b2;
+      --subtle: #737987;
+      --line: rgba(255,255,255,.11);
+      --green: #83e6ad;
+      --blue: #8db9ff;
+      --radius: 28px;
+      --glass: saturate(180%) blur(24px);
     }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      background: var(--background);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
-        "Segoe UI", sans-serif;
-      line-height: 1.5;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 4px;
-    }
-
-    .container {
-      width: min(1120px, calc(100% - 48px));
-      margin: auto;
-    }
-
-    header {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .logo {
-      font-size: 19px;
-      font-weight: 750;
-      letter-spacing: 2px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    nav a:hover,
-    footer a:hover {
-      color: var(--text);
-    }
-
-    .language {
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--text);
-      border-radius: 20px;
-      padding: 7px 12px;
-      transition: border-color .2s ease;
-    }
-
-    .language:hover {
-      border-color: var(--accent);
-    }
-
-    .hero {
-      text-align: center;
-      padding: 115px 0 90px;
-    }
-
-    .eyebrow {
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 2.5px;
-      font-size: 12px;
-      font-weight: 650;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-size: clamp(52px, 9vw, 92px);
-      letter-spacing: -5px;
-      line-height: 1.03;
-      font-weight: 750;
-    }
-
-    .subtitle {
-      max-width: 590px;
-      margin: 25px auto 0;
-      color: var(--muted);
-      font-size: 19px;
-    }
-
-    .actions {
-      display: flex;
-      justify-content: center;
-      gap: 13px;
-      margin-top: 36px;
-      flex-wrap: wrap;
-    }
-
-    .button {
-      padding: 13px 23px;
-      border-radius: 30px;
-      font-size: 14px;
-      font-weight: 650;
-      display: inline-block;
-      transition: transform .2s ease, opacity .2s ease;
-    }
-
-    .button:hover {
-      transform: translateY(-2px);
-      opacity: .9;
-    }
-
-    .primary {
-      background: var(--text);
-      color: #08090b;
-    }
-
-    .secondary {
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .preview {
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 35px;
-      border: 1px solid var(--border);
-      border-radius: 24px;
+      min-width: 320px;
       background:
-        radial-gradient(ellipse at 50% 0%, rgba(117,224,161,.10), transparent 60%),
-        var(--surface);
-      box-shadow: 0 30px 100px rgba(0,0,0,.4);
+        radial-gradient(ellipse at 50% 4%, rgba(80,115,180,.20), transparent 34rem),
+        radial-gradient(ellipse at 85% 40%, rgba(72,160,125,.09), transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-
-    .window {
-      border: 1px solid var(--border);
-      background: #0b0d10;
-      border-radius: 15px;
-      padding: 25px;
-      text-align: left;
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 5px; border-radius: 8px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 12px; z-index: 20;
+      width: min(1120px, calc(100% - 32px)); margin: 12px auto 0;
+      border: 1px solid rgba(255,255,255,.13); border-radius: 22px;
+      background: rgba(20,22,29,.66); backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass);
+      box-shadow: 0 12px 40px rgba(0,0,0,.22);
     }
-
-    .window-top {
-      display: flex;
-      gap: 7px;
-      margin-bottom: 30px;
+    .nav { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 22px; }
+    .brand { font-size: 16px; font-weight: 780; letter-spacing: 2.4px; white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: 27px; color: #c1c5cf; font-size: 13px; }
+    .navlinks a { transition: color .2s ease; }
+    .navlinks a:hover { color: white; }
+    .lang { padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); }
+    .hero { text-align: center; padding: 112px 0 70px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 7px 13px; border: 1px solid rgba(131,230,173,.22); border-radius: 999px;
+      background: rgba(131,230,173,.07); color: var(--green);
+      font-size: 11px; font-weight: 700; letter-spacing: 1.55px; text-transform: uppercase;
     }
-
-    .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: #45484e;
+    .eyebrow:before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px var(--green); }
+    h1 { margin-top: 27px; font-size: clamp(58px, 9.5vw, 104px); line-height: .98; letter-spacing: -.075em; font-weight: 760; }
+    h1 span { color: transparent; background: linear-gradient(100deg,#f8fbff 12%,#b7c9e8 52%,#82e4b0 100%); background-clip: text; -webkit-background-clip: text; }
+    .lead { max-width: 650px; margin: 26px auto 0; color: var(--muted); font-size: clamp(17px,2.1vw,20px); line-height: 1.65; }
+    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 22px; border-radius: 999px; font-size: 14px; font-weight: 680; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .primary { color: #07110b; background: linear-gradient(180deg,#c8f6d9,#83e6ad); box-shadow: 0 8px 30px rgba(111,221,158,.2), inset 0 1px rgba(255,255,255,.8); }
+    .primary:hover { box-shadow: 0 12px 38px rgba(111,221,158,.3); }
+    .secondary { border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.055); backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass); }
+    .secondary:hover { background: rgba(255,255,255,.10); }
+    .microcopy { margin-top: 17px; color: var(--subtle); font-size: 12px; }
+    .showcase { position: relative; max-width: 940px; margin: 12px auto 0; padding: 1px; border-radius: 32px; background: linear-gradient(135deg,rgba(255,255,255,.25),rgba(255,255,255,.025) 45%,rgba(131,230,173,.20)); box-shadow: 0 35px 100px rgba(0,0,0,.48); }
+    .showcase-inner { overflow: hidden; border: 1px solid rgba(255,255,255,.10); border-radius: 31px; padding: 14px; background: linear-gradient(145deg,rgba(31,35,45,.96),rgba(13,15,20,.98)); }
+    .app-window { min-height: 360px; overflow: hidden; border: 1px solid rgba(255,255,255,.09); border-radius: 21px; background: radial-gradient(ellipse at 70% 0%,rgba(80,130,160,.12),transparent 50%),#0d1016; }
+    .windowbar { height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 19px; border-bottom: 1px solid rgba(255,255,255,.07); color: #8f96a5; font-size: 11px; }
+    .traffic { display: flex; gap: 7px; }
+    .traffic i { width: 8px; height: 8px; border-radius: 50%; background: #515661; }
+    .window-content { display: grid; grid-template-columns: 1.05fr .95fr; gap: 16px; padding: 24px; }
+    .metric, .chart-card, .mini-card { border: 1px solid rgba(255,255,255,.08); border-radius: 17px; background: rgba(255,255,255,.035); }
+    .metric { padding: 22px; }
+    .metric-label { color: #9299a8; font-size: 12px; }
+    .metric-value { margin-top: 7px; color: var(--green); font-size: clamp(48px,7vw,72px); font-weight: 650; letter-spacing: -.065em; line-height: 1.1; }
+    .metric-value small { color: #a9b0bd; font-size: 17px; font-weight: 500; letter-spacing: 0; }
+    .trend { display: inline-flex; gap: 7px; align-items: center; margin-top: 9px; color: #aab4c3; font-size: 11px; }
+    .trend b { color: var(--green); font-weight: 600; }
+    .chart-card { padding: 18px; }
+    .chart-head { display: flex; justify-content: space-between; gap: 10px; color: #a4abba; font-size: 11px; }
+    .chart { width: 100%; height: 150px; margin-top: 12px; }
+    .chart svg { width: 100%; height: 100%; }
+    .mini-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; padding: 0 24px 24px; }
+    .mini-card { padding: 14px 16px; }
+    .mini-card span { display: block; color: #858d9b; font-size: 10px; }
+    .mini-card strong { display: block; margin-top: 5px; color: #e8ebf2; font-size: 14px; font-weight: 600; }
+    .section { padding: 108px 0 0; }
+    .section-kicker { color: var(--green); text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
+    .section-title { max-width: 720px; margin: 12px auto 15px; text-align: center; font-size: clamp(34px,5vw,52px); line-height: 1.08; letter-spacing: -.055em; }
+    .section-intro { max-width: 620px; margin: 0 auto 42px; color: var(--muted); text-align: center; font-size: 16px; }
+    .features { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .feature { min-height: 220px; padding: 27px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)); box-shadow: inset 0 1px rgba(255,255,255,.05); }
+    .feature-icon { width: 42px; height: 42px; display: grid; place-items: center; margin-bottom: 24px; border: 1px solid rgba(131,230,173,.2); border-radius: 14px; background: rgba(131,230,173,.08); color: var(--green); font-size: 19px; }
+    .feature h3 { margin-bottom: 9px; font-size: 18px; letter-spacing: -.02em; }
+    .feature p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .privacy-panel { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; margin-top: 90px; padding: 42px; border: 1px solid rgba(141,185,255,.17); border-radius: 30px; background: radial-gradient(ellipse at 0% 50%,rgba(91,140,210,.13),transparent 60%),rgba(255,255,255,.035); }
+    .privacy-panel h2 { font-size: clamp(30px,4vw,43px); line-height: 1.1; letter-spacing: -.05em; }
+    .privacy-panel p { margin-top: 15px; color: var(--muted); font-size: 14px; }
+    .privacy-points { display: grid; gap: 13px; }
+    .privacy-point { display: flex; align-items: center; gap: 12px; color: #dce1ea; font-size: 14px; }
+    .check { width: 23px; height: 23px; display: grid; flex: 0 0 23px; place-items: center; border-radius: 50%; background: rgba(131,230,173,.12); color: var(--green); font-size: 12px; }
+    .download-panel { margin: 90px 0 80px; padding: 54px 25px; border: 1px solid rgba(255,255,255,.15); border-radius: 32px; text-align: center; background: radial-gradient(ellipse at 50% 0%,rgba(131,230,173,.12),transparent 65%),linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)); }
+    .download-panel h2 { font-size: clamp(32px,5vw,48px); letter-spacing: -.055em; }
+    .download-panel p { max-width: 580px; margin: 13px auto 0; color: var(--muted); font-size: 14px; }
+    .download-panel .actions { margin-top: 25px; }
+    .disclaimer { max-width: 800px; margin: 0 auto 75px; color: var(--subtle); text-align: center; font-size: 12px; line-height: 1.8; }
+    footer { border-top: 1px solid var(--line); padding: 27px 0 36px; color: var(--subtle); font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 21px; }
+    .footer-links a:hover { color: var(--text); }
+    @media (max-width: 760px) {
+      .nav { padding: 0 16px; }
+      .navlinks { gap: 15px; }
+      .navlinks .nav-link { display: none; }
+      .hero { padding: 88px 0 52px; }
+      .showcase-inner { padding: 8px; }
+      .app-window { min-height: auto; }
+      .window-content { grid-template-columns: 1fr; padding: 14px; }
+      .chart { height: 125px; }
+      .mini-row { padding: 0 14px 14px; gap: 7px; }
+      .mini-card { padding: 11px; }
+      .mini-card strong { font-size: 12px; }
+      .features { grid-template-columns: 1fr; }
+      .feature { min-height: 0; }
+      .privacy-panel { grid-template-columns: 1fr; gap: 25px; padding: 28px; }
+      .section { padding-top: 78px; }
+      .download-panel { margin: 70px 0 55px; padding: 42px 20px; }
     }
-
-    .glucose-label {
-      color: var(--muted);
-      font-size: 13px;
+    @media (max-width: 420px) {
+      .wrap { width: min(100% - 32px,1120px); }
+      .brand { font-size: 14px; }
+      .lang { padding: 6px 10px; }
+      .hero { padding-top: 76px; }
+      h1 { font-size: 58px; }
+      .button { width: 100%; }
+      .mini-row { grid-template-columns: 1fr; }
+      .mini-card { display: flex; justify-content: space-between; align-items: center; }
+      .mini-card strong { margin-top: 0; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
     }
-
-    .glucose-value {
-      color: var(--accent);
-      font-size: clamp(58px, 10vw, 86px);
-      font-weight: 700;
-      letter-spacing: -4px;
-      margin-top: 5px;
-    }
-
-    .glucose-value span {
-      font-size: 24px;
-      letter-spacing: 0;
-      font-weight: 500;
-    }
-
-    .graph {
-      width: 100%;
-      height: 110px;
-      margin-top: 20px;
-    }
-
-    .graph svg {
-      width: 100%;
-      height: 100%;
-      overflow: visible;
-    }
-
-    .features {
-      padding: 80px 0 100px;
-    }
-
-    .section-heading {
-      text-align: center;
-      font-size: 36px;
-      letter-spacing: -1.5px;
-      margin-bottom: 40px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 27px;
-    }
-
-    .card h3 {
-      font-size: 18px;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .notice {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 80px;
-      padding: 25px;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 30px 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    @media (max-width: 700px) {
-      .hero {
-        padding: 85px 0 65px;
-      }
-
-      h1 {
-        letter-spacing: -3px;
-      }
-
-      nav {
-        gap: 16px;
-      }
-
-      nav .nav-link {
-        display: none;
-      }
-
-      .preview {
-        padding: 13px;
-      }
-
-      .window {
-        padding: 18px;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .section-heading {
-        font-size: 29px;
-      }
-    }
-
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *,
-      *::before,
-      *::after {
-        transition-duration: .01ms !important;
-      }
+      html { scroll-behavior: auto; }
+      *,*::before,*::after { transition-duration: .01ms !important; }
     }
   </style>
 </head>
-
 <body>
-  <div class="container">
-
-    <header>
-      <a class="logo" href="/" aria-label="DANGLUCO homepage">
-        DANGLUCO
-      </a>
-
-      <nav aria-label="Main navigation">
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="DANGLUCO home">DANGLUCO</a>
+      <div class="navlinks">
         <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="installation.html">Installation</a>
         <a class="nav-link" href="privacy.html">Privacy</a>
-        <a class="language" href="/de/" lang="de" hreflang="de">
-          DE
-        </a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero" aria-labelledby="main-heading">
-        <p class="eyebrow">Independent macOS application</p>
-
-        <h1 id="main-heading">
-          Glucose,<br>clearly.
-        </h1>
-
-        <p class="subtitle">
-          Your glucose data, beautifully presented on your Mac.
-          Simple, focused and designed for everyday use.
-        </p>
-
-        <div class="actions">
-          <a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">
-            Download for macOS
-          </a>
-
-          <a class="button secondary" href="installation.html">
-            Installation guide
-          </a>
-        </div>
-      </section>
-
-      <section class="preview"
-        aria-label="Illustrative DANGLUCO application preview">
-
-        <div class="window">
-          <div class="window-top" aria-hidden="true">
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-          </div>
-
-          <p class="glucose-label">
-            Current glucose · Illustrative preview
-          </p>
-
-          <div class="glucose-value">
-            6.8 <span>mmol/L</span>
-          </div>
-
-          <div class="graph" aria-hidden="true">
-            <svg viewBox="0 0 700 110"
-              preserveAspectRatio="none">
-              <defs>
-                <linearGradient id="line" x1="0" x2="1">
-                  <stop offset="0%" stop-color="#75e0a1"
-                    stop-opacity=".25"/>
-                  <stop offset="100%" stop-color="#75e0a1"/>
-                </linearGradient>
-              </defs>
-
-              <path
-                d="M0 75 C60 70 80 50 130 58 S220 82 270 55 S350 30 400 48 S480 70 530 42 S620 35 700 18"
-                fill="none"
-                stroke="url(#line)"
-                stroke-width="3"
-                stroke-linecap="round"/>
-            </svg>
-          </div>
-        </div>
-      </section>
-
-      <section class="features" id="features"
-        aria-labelledby="features-heading">
-
-        <h2 class="section-heading" id="features-heading">
-          Everything in one place.
-        </h2>
-
-        <div class="cards">
-
-          <article class="card">
-            <h3>Live overview</h3>
-            <p>
-              Keep an eye on your latest glucose readings
-              and trends in a clear macOS interface.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Glucose history</h3>
-            <p>
-              Explore your readings through a clear,
-              visual glucose chart.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Privacy focused</h3>
-            <p>
-              Designed to keep your glucose readings
-              locally on your Mac.
-            </p>
-          </article>
-
-        </div>
-      </section>
-
-      <section class="notice" id="download"
-        aria-label="Important application information">
-
-        <p>
-          DANGLUCO is an independent, unofficial application.
-          It is not affiliated with or endorsed by Abbott or
-          FreeStyle Libre. It is not a medical device and does
-          not provide medical advice.
-        </p>
-
-        <br>
-
-        <strong>
-          DANGLUCO 1.5.6 is now available.
-        </strong>
-        <p style="margin-top: 10px;">
-          <a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg" style="color: var(--accent); text-decoration: underline;">
-            Download DANGLUCO 1.5.6 for macOS
-          </a>
-          ·
-          <a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.5.6"
-             style="color: var(--accent); text-decoration: underline;">
-            View release notes
-          </a>
-        </p>
-        <p style="margin-top: 10px;">
-          Signed with an Apple Development certificate. Not notarized;
-          macOS may require manual approval in Privacy &amp; Security.
-        </p>
-      </section>
-    </main>
-
-    <footer>
-      <div class="footer-inner">
-
-        <span>© 2026 DANGLUCO</span>
-
-        <nav class="footer-links" aria-label="Footer navigation">
-          <a href="installation.html">Installation</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms</a>
-          <a href="impressum.html">Impressum</a>
-          <a href="https://github.com/kanaldaniil-creator/dangluco-website"
-            target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </nav>
-
+        <a class="lang" href="/de/" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
       </div>
-    </footer>
+    </nav>
+  </header>
 
-  </div>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">An independent macOS companion</p>
+      <h1 id="hero-title">Glucose,<br><span>clearly.</span></h1>
+      <p class="lead">Your glucose data, thoughtfully presented on your Mac. A calm, focused way to keep an eye on your readings and trends throughout the day.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Download for macOS <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="installation.html">Explore installation</a>
+      </div>
+      <p class="microcopy">Version 1.5.6 · macOS 14 or later · Apple silicon and Intel</p>
+    </section>
+
+    <section class="showcase wrap" aria-label="Illustrative DANGLUCO application preview">
+      <div class="showcase-inner">
+        <div class="app-window">
+          <div class="windowbar">
+            <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>DANGLUCO · Overview</span>
+            <span>Illustrative preview</span>
+          </div>
+          <div class="window-content">
+            <div class="metric">
+              <p class="metric-label">Current glucose</p>
+              <div class="metric-value">6.8 <small>mmol/L</small></div>
+              <p class="trend"><b>↗</b> Example reading · not live data</p>
+            </div>
+            <div class="chart-card">
+              <div class="chart-head"><span>Glucose history</span><span>Last hours</span></div>
+              <div class="chart" aria-hidden="true">
+                <svg viewBox="0 0 520 150" preserveAspectRatio="none">
+                  <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83e6ad" stop-opacity=".24"/><stop offset="1" stop-color="#83e6ad" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0 104 C38 99 53 73 91 81 S145 119 181 94 S236 50 273 65 S327 100 364 72 S421 62 451 48 S490 39 520 27 L520 150 L0 150Z" fill="url(#area)"/>
+                  <path d="M0 104 C38 99 53 73 91 81 S145 119 181 94 S236 50 273 65 S327 100 364 72 S421 62 451 48 S490 39 520 27" fill="none" stroke="#83e6ad" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M0 45 H520 M0 95 H520" stroke="rgba(255,255,255,.08)" stroke-dasharray="4 6"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="mini-row">
+            <div class="mini-card"><span>Interface</span><strong>macOS native</strong></div>
+            <div class="mini-card"><span>Data history</span><strong>On your Mac</strong></div>
+            <div class="mini-card"><span>Export</span><strong>CSV</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <p class="section-kicker">Made for your Mac</p>
+      <h2 class="section-title" id="features-title">A clearer view of your glucose.</h2>
+      <p class="section-intro">The information you want to see, arranged in a focused desktop experience.</p>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">⌁</div>
+          <h3>Live glucose overview</h3>
+          <p>View the latest glucose reading and trend from your connected LibreLinkUp account.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">◷</div>
+          <h3>Charts and history</h3>
+          <p>Explore recorded readings over time and keep a local history on your Mac.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">▦</div>
+          <h3>At a glance</h3>
+          <p>Use the menu bar and macOS widgets to check your latest information more conveniently.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">✧</div>
+          <h3>Smart Insights</h3>
+          <p>See locally generated summaries that help you explore patterns in your recorded data.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">⇧</div>
+          <h3>CSV export</h3>
+          <p>Export your locally stored readings as a CSV file for your own records.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">◎</div>
+          <h3>Your language</h3>
+          <p>Choose from 32 interface languages, including right-to-left support for Arabic.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="privacy-panel wrap" aria-labelledby="privacy-title">
+      <div>
+        <p class="section-kicker" style="text-align:left">Privacy by design</p>
+        <h2 id="privacy-title">Your data stays yours.</h2>
+        <p>DANGLUCO does not operate its own cloud service for storing glucose readings. App history and analytics are processed locally on your Mac.</p>
+      </div>
+      <div class="privacy-points">
+        <div class="privacy-point"><span class="check">✓</span><span>No DANGLUCO account required</span></div>
+        <div class="privacy-point"><span class="check">✓</span><span>No advertising or tracking analytics</span></div>
+        <div class="privacy-point"><span class="check">✓</span><span>Local history and insights</span></div>
+        <div class="privacy-point"><span class="check">✓</span><span>No cloud database operated by DANGLUCO</span></div>
+        <a href="privacy.html" style="color:var(--blue);font-size:13px;margin-top:5px">Read the privacy policy →</a>
+      </div>
+    </section>
+
+    <section class="download-panel wrap" aria-labelledby="download-title">
+      <p class="section-kicker">DANGLUCO 1.5.6</p>
+      <h2 id="download-title">A little more clarity.<br>Right on your Mac.</h2>
+      <p>Download the current release and follow the installation guide to get started with your LibreLinkUp connection.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Download DANGLUCO <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.5.6">Release notes</a>
+      </div>
+    </section>
+
+    <p class="disclaimer wrap">DANGLUCO is an independent, unofficial application. It is not affiliated with, endorsed by, or sponsored by Abbott or FreeStyle Libre. DANGLUCO is not a medical device and does not provide medical advice, diagnosis, treatment recommendations, insulin dosing, or emergency monitoring. It is signed with an Apple Development certificate and is not notarized; macOS may require manual approval in Privacy &amp; Security.</p>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <span>© 2026 DANGLUCO · Made independently</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="installation.html">Installation</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="https://github.com/kanaldaniil-creator/dangluco-website" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
