@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <title>隐私政策 — DANGLUCO</title>
+  <meta name="description" content="了解 DANGLUCO 网站和 macOS 应用如何处理个人信息、血糖读数、账户凭据及技术数据。">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Daniil Andrieiev">
+  <link rel="canonical" href="https://dangluco-website.pages.dev/zh-cn/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/zh-cn/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/privacy.html">
+  <link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/privacy.html">
+  <link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/privacy.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/zh-cn/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DANGLUCO">
+  <meta property="og:title" content="隐私政策 — DANGLUCO">
+  <meta property="og:description" content="How DANGLUCO handles personal data, glucose readings and account information.">
+  <meta property="og:url" content="https://dangluco-website.pages.dev/zh-cn/privacy.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="隐私政策 — DANGLUCO">
+  <meta name="twitter:description" content="Privacy information for the DANGLUCO app and website.">
+  <style>
+    :root{color-scheme:dark;--bg:#08090d;--text:#f5f6fa;--muted:#a0a5b2;--subtle:#737987;--line:rgba(255,255,255,.11);--green:#83e6ad;--blue:#8db9ff;--glass:saturate(180%) blur(24px)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:105px}
+    body{min-width:320px;background:radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),radial-gradient(ellipse at 90% 44%,rgba(72,160,125,.075),transparent 32rem),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--green);outline-offset:5px;border-radius:8px}
+    .topbar{position:sticky;top:12px;z-index:20;width:min(1120px,calc(100% - 32px));margin:12px auto 0;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:rgba(20,22,29,.66);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+    .nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 22px}
+    .brand{font-size:16px;font-weight:780;letter-spacing:2.4px;white-space:nowrap}
+    .navlinks{display:flex;align-items:center;gap:23px;color:#c1c5cf;font-size:13px}.navlinks a:hover,.footer-links a:hover{color:white}
+    .lang{padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--text)}
+    .wrap{width:min(900px,calc(100% - 48px));margin-inline:auto}
+    .hero{text-align:center;padding:94px 0 42px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(131,230,173,.22);border-radius:999px;background:rgba(131,230,173,.07);color:var(--green);font-size:11px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    h1{margin-top:24px;font-size:clamp(46px,8vw,76px);line-height:1.04;letter-spacing:-.065em;font-weight:760}
+    h1 span{color:transparent;background:linear-gradient(100deg,#f8fbff 12%,#b7c9e8 52%,#82e4b0 100%);background-clip:text;-webkit-background-clip:text}
+    .lead{max-width:670px;margin:20px auto 0;color:var(--muted);font-size:clamp(16px,2vw,18px)}
+    .updated{margin-top:14px;color:var(--subtle);font-size:12px}
+    .notice{margin:0 0 34px;padding:23px 25px;border:1px solid rgba(131,230,173,.2);border-radius:22px;background:radial-gradient(ellipse at 0% 50%,rgba(131,230,173,.10),transparent 70%),rgba(255,255,255,.035);color:#dce7e0;font-size:14px}
+    .document{padding:0 0 88px}
+    .doc-section{padding:27px 0;border-bottom:1px solid rgba(255,255,255,.075)}
+    .doc-section:last-child{border-bottom:0}
+    h2{margin-bottom:12px;font-size:21px;letter-spacing:-.025em}
+    p{margin:10px 0;color:var(--muted);font-size:14px}
+    .doc-section a{color:var(--green);text-decoration:underline;text-decoration-color:rgba(131,230,173,.35);text-underline-offset:3px}
+    .footer{border-top:1px solid var(--line);padding:27px 0 36px;color:var(--subtle);font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-links{display:flex;flex-wrap:wrap;gap:21px}
+    @media(max-width:700px){.nav{padding:0 16px}.navlinks{gap:12px}.navlinks .nav-link{display:none}.hero{padding:78px 0 34px}.notice{padding:19px}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:420px){.wrap{width:calc(100% - 32px)}.brand{font-size:14px}.lang{padding:6px 9px}h1{font-size:48px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="DANGLUCO home">DANGLUCO</a>
+      <div class="navlinks">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/zh-cn/installation.html">Installation</a>
+        <a class="nav-link" href="/#features">Features</a>
+        <a class="lang" href="/de/privacy.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+        <a class="lang" href="/ru/privacy.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+      <a class="lang" href="/uk/privacy.html" lang="uk" hreflang="uk" aria-label="Українська">UA</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">隐私与数据</p>
+      <h1 id="page-title">Your data.<br><span>Your control.</span></h1>
+      <p class="lead">说明 DANGLUCO 网站和 macOS 应用如何处理相关信息。</p>
+      <p class="updated">最后更新：2026 年 12 月 28 日</p>
+    </section>
+    <div class="notice">DANGLUCO 是一款独立的 macOS 应用。它不使用由开发者运营的后台服务处理血糖数据，也不会有意收集或向开发者传输用户的血糖读数。</div>
+    <div class="document">
+      <section class="doc-section">
+        <h2>1. 数据控制者</h2>
+        <p>本网站及 DANGLUCO 项目的负责人：<br>Daniil Andrieiev<br>Gänsweide 43<br>35580 Wetzlar, Germany<br>Email: <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a></p>
+      </section>
+      <section class="doc-section">
+        <h2>2. 网站托管与技术数据</h2>
+        <p>本网站使用 Cloudflare Pages 托管，源代码保存在 GitHub 仓库中。访问网站时，托管和基础设施服务商可能会处理部分技术信息，例如 IP 地址、访问日期和时间、请求的 URL、浏览器与设备信息，以及技术日志数据。</p>
+        <p>处理这些信息可能是为了提供网站服务、维护安全、防止滥用和排查技术问题。服务商可能依据各自的隐私条款，以数据处理者或独立控制者的身份处理这些信息。</p>
+      </section>
+      <section class="doc-section">
+        <h2>3. Cookie 与分析工具</h2>
+        <p>本网站未设置广告跟踪器、分析服务、嵌入式社交媒体组件或有意放置的跟踪 Cookie。语言切换功能不需要使用语言偏好 Cookie。基础设施服务商可能会使用保障安全和提供服务所必需的技术机制。</p>
+      </section>
+      <section class="doc-section">
+        <h2>4. DANGLUCO 应用处理的数据</h2>
+        <p>DANGLUCO 是原生 macOS 应用。其设计架构是在用户的 Mac 本地处理血糖读数。应用使用用户的账户凭据直接连接 LibreLinkUp 服务。</p>
+        <p>为实现应用功能，应用可能会处理血糖读数、时间戳、账户标识符、连接信息和应用设置。血糖历史记录保存在 Mac 本地，账户凭据使用 macOS 钥匙串存储。</p>
+        <p>开发者不运营用于接收用户血糖读数的服务器或云数据库，也不会通过应用有意收集血糖读数、账户凭据或健康记录。</p>
+      </section>
+      <section class="doc-section">
+        <h2>5. 第三方服务</h2>
+        <p>为获取数据，DANGLUCO 会直接与 Abbott 或其服务提供商运营的 LibreLinkUp 基础设施通信。相关通信受这些服务适用的条款和隐私政策约束。</p>
+        <p>DANGLUCO 是一款独立的非官方应用，与 Abbott 或其子公司没有隶属、背书或赞助关系。LibreLinkUp 和 FreeStyle Libre 是其各自所有者的商标。</p>
+      </section>
+      <section class="doc-section">
+        <h2>6. 数据保留与删除</h2>
+        <p>应用数据设计为保留在用户的 Mac 上。用户可以通过应用提供的设置清除本地历史记录或断开账户连接。账户断开功能也可能会从 macOS 钥匙串中移除凭据。</p>
+        <p>仅卸载应用可能不会删除所有本地文件或钥匙串项目。请使用应用内提供的删除和断开连接功能。</p>
+      </section>
+      <section class="doc-section">
+        <h2>7. 数据安全</h2>
+        <p>应用使用 macOS 钥匙串保存账户凭据，并在与远程服务通信时使用加密的 HTTPS 连接。任何软件或互联网传输都无法保证绝对安全。</p>
+      </section>
+      <section class="doc-section">
+        <h2>8. 你的权利</h2>
+        <p>在 GDPR 适用的情况下，你可能享有访问、更正、删除、限制处理、数据可携带和反对处理等权利。你也可以向有管辖权的数据保护监管机构提出投诉。</p>
+        <p>如有隐私相关问题，请联系： <a href="mailto:dshsuebjsbdj@gmail.com">dshsuebjsbdj@gmail.com</a>.</p>
+      </section>
+      <section class="doc-section">
+        <h2>9. 本政策的变更</h2>
+        <p>当网站或应用发生变化时，本政策可能会更新。最新版本及修订日期将发布在本页面。</p>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner wrap">
+      <span>© 2026 DANGLUCO · 独立开发项目</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/">Home</a><a href="/installation.html">Installation</a><a href="/zh-cn/privacy.html" aria-current="page">Privacy</a><a href="/zh-cn/terms.html">Terms</a><a href="/zh-cn/impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
