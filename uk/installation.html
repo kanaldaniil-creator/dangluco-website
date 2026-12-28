@@ -6,10 +6,68 @@ a{color:inherit;text-decoration:none}a:hover{color:white}.wrap{width:min(900px,c
 main{padding:76px 0 90px}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}.hero{text-align:center;padding:35px 0 50px}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;letter-spacing:-.055em;margin:16px 0}.lead{max-width:700px;margin:0 auto;color:var(--muted);font-size:17px}.updated{color:#737987;font-size:12px;margin-top:16px}
 h2{font-size:22px;letter-spacing:-.025em;margin:34px 0 10px}h3{font-size:17px;margin:20px 0 7px}p,li{color:var(--muted);font-size:14px}li{margin:7px 0}.doc-section{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.075)}.notice,.panel{padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.035);margin:18px 0}.notice{border-color:rgba(131,230,173,.2)}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:25px 0}.button{display:inline-flex;padding:12px 20px;border-radius:99px;background:linear-gradient(180deg,#c8f6d9,#83e6ad);color:#07110b;font-size:14px;font-weight:700}.button.secondary{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--text)}.step{padding:15px 0;border-bottom:1px solid var(--line)}.step h3{margin-top:8px}.tag{color:var(--green);font-size:12px}footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#737987;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a{font-size:12px}
 @media(max-width:650px){.nav{padding:0 12px}.languages{gap:4px}.languages a{padding:5px 7px}.footer-inner{flex-direction:column}main{padding-top:45px}}
+
+/* Shared DANGLUCO installation-page design */
+:root{--surface:rgba(255,255,255,.055);--surface-strong:rgba(255,255,255,.085);--subtle:#737987;--blue:#8db9ff;--radius:24px}
+html{scroll-padding-top:105px}
+body{background:radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),radial-gradient(ellipse at 90% 44%,rgba(72,160,125,.075),transparent 32rem);line-height:1.65}
+.wrap{width:min(1000px,calc(100% - 48px))}
+.topbar{border-color:rgba(255,255,255,.13);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+.nav{min-height:62px;gap:24px;padding:0 22px}
+.brand{font-size:16px;letter-spacing:2.4px;white-space:nowrap}
+.languages{align-items:center;gap:8px}
+.languages a{padding:7px 12px;border-color:var(--line);background:rgba(255,255,255,.025);font-size:12px;font-weight:650;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.languages a:hover{background:rgba(255,255,255,.08);color:#fff}
+.languages a[aria-current=page]{color:var(--green);border-color:rgba(131,230,173,.4);background:rgba(131,230,173,.07)}
+main.wrap{padding-top:0;padding-bottom:30px}
+.hero{padding:94px 0 58px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(131,230,173,.22);border-radius:999px;background:rgba(131,230,173,.07);font-size:11px;letter-spacing:1.55px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.hero h1{margin:24px 0 0;font-size:clamp(48px,8vw,82px);line-height:1;letter-spacing:-.07em;font-weight:760}
+.hero h1 span{color:transparent;background:linear-gradient(100deg,#f8fbff 12%,#b7c9e8 52%,#82e4b0 100%);background-clip:text;-webkit-background-clip:text}
+.lead{max-width:660px;margin:22px auto 0;color:var(--muted);font-size:clamp(16px,2vw,19px)}
+.updated{margin-top:15px;color:var(--subtle);font-size:12px}
+.actions{gap:12px;margin:27px 0 0}
+.button{min-height:47px;align-items:center;justify-content:center;gap:9px;padding:0 21px;border-radius:999px;font-size:14px;font-weight:680;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.button:hover{transform:translateY(-2px)}
+.button:not(.secondary){color:#07110b;background:linear-gradient(180deg,#c8f6d9,#83e6ad);box-shadow:0 8px 30px rgba(111,221,158,.18),inset 0 1px rgba(255,255,255,.8)}
+.button.secondary{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass)}
+main>section:not(.hero){padding-top:72px}
+main>section>h2{margin:9px 0 12px;font-size:clamp(29px,4.5vw,43px);line-height:1.12;letter-spacing:-.055em}
+main>section>p{max-width:760px;font-size:15px}
+.panel{padding:27px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.045);transition:transform .2s ease,border-color .2s ease}
+.panel:hover{transform:translateY(-2px);border-color:rgba(131,230,173,.22)}
+.panel h3{margin-top:12px;font-size:21px;letter-spacing:-.035em}
+.panel p{margin-top:8px;font-size:14px}
+.panel>a{display:inline-block;margin-top:18px;color:var(--green);font-size:13px;font-weight:650}
+.tag{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.notice{margin:24px 0;padding:22px 24px;border-color:rgba(141,185,255,.19);border-radius:19px;background:radial-gradient(ellipse at 0% 50%,rgba(91,140,210,.10),transparent 70%),rgba(255,255,255,.035)}
+.notice strong{color:#e8edf7}
+.notice p{margin-top:7px;font-size:14px}
+.step{position:relative;margin:12px 0;padding:22px 24px 22px 78px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.02))}
+.step:before{counter-increment:installstep;content:counter(installstep,decimal-leading-zero);position:absolute;left:22px;top:21px;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(131,230,173,.22);border-radius:14px;background:rgba(131,230,173,.08);color:var(--green);font-size:13px;font-weight:700}
+#librelinkup,#install,#connect,#security,#privacy,#troubleshooting{counter-reset:installstep}
+.step h3{margin:0 0 6px;font-size:17px;letter-spacing:-.02em}
+.step p,.step li{font-size:14px}
+.step p{margin-top:6px}
+.step ol,.step ul{margin:10px 0 0 19px}
+.step li{margin:5px 0}
+.step a,main>section>a{color:var(--blue);text-decoration:underline;text-decoration-color:rgba(141,185,255,.35);text-underline-offset:3px}
+code{padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.06);color:#e8edf7}
+footer{margin-top:80px;padding:27px 0 36px}
+.footer-inner{align-items:center;gap:20px}
+.footer-links{gap:21px}
+.footer-links a{transition:color .2s ease}
+.footer-links a:hover{color:var(--text)}
+@media(max-width:760px){.nav{padding:0 16px}.hero{padding:75px 0 42px}main>section:not(.hero){padding-top:62px}}
+@media(max-width:650px){.languages{gap:4px}.languages a{padding:5px 7px}.footer-inner{flex-direction:column;align-items:flex-start}}
+@media(max-width:520px){.wrap{width:calc(100% - 32px)}.brand{font-size:14px}.hero{padding-top:65px}.hero h1{font-size:51px}.step{padding:66px 17px 18px}.step:before{left:17px;top:16px}.panel{padding:22px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+
 </style></head><body>
 <header class="topbar"><nav class="nav" aria-label="Основна навігація"><a class="brand" href="/uk/">DANGLUCO</a><div class="languages" aria-label="Вибір мови"><a href="/installation.html" lang="en">EN</a><a href="/de/installation.html" lang="de">DE</a><a href="/ru/installation.html" lang="ru">RU</a><a href="/uk/installation.html" lang="uk" aria-current="page">UA</a></div></nav></header>
 <main class="wrap">
-<section class="hero"><p class="eyebrow">Початок роботи</p><h1>Встановлення —<br>крок за кроком.</h1><p class="lead">Ця інструкція допоможе налаштувати LibreLinkUp, встановити DANGLUCO та переглядати дані глюкози на Mac.</p><p class="updated">DANGLUCO 1.5.6 · macOS 14 або новіша · Оновлено: 27 грудня 2026 року</p><div class="actions"><a class="button" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO ↓</a><a class="button secondary" href="#quick-start">Перейти до інструкції</a></div></section>
+<section class="hero"><p class="eyebrow">Початок роботи</p><h1>Встановлення —<br><span>крок за кроком.</span></h1><p class="lead">Ця інструкція допоможе налаштувати LibreLinkUp, встановити DANGLUCO та переглядати дані глюкози на Mac.</p><p class="updated">DANGLUCO 1.5.6 · macOS 14 або новіша · Оновлено: 27 грудня 2026 року</p><div class="actions"><a class="button" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO ↓</a><a class="button secondary" href="#quick-start">Перейти до інструкції</a></div></section>
 <section id="quick-start"><h2>З чого почати?</h2><p>Якщо у вас уже є обліковий запис LibreLinkUp і ви прийняли запрошення на отримання даних, переходьте відразу до встановлення DANGLUCO.</p><div class="panel"><span class="tag">Повне налаштування</span><h3>Я ще не користуюся LibreLinkUp</h3><p>Встановіть застосунок-компаньйон, створіть обліковий запис і підключіть його до облікового запису FreeStyle Libre, який отримує показники сенсора.</p><a href="#librelinkup">Налаштувати LibreLinkUp →</a></div><div class="panel"><span class="tag">Швидкий варіант</span><h3>У мене вже є LibreLinkUp</h3><p>Переходьте до встановлення на Mac і увійдіть у наявний обліковий запис LibreLinkUp.</p><a href="#install">Перейти до встановлення на Mac →</a></div></section>
 <section id="librelinkup"><p class="eyebrow">Частина 1</p><h2>Налаштування LibreLinkUp</h2><p>DANGLUCO отримує дані глюкози через LibreLinkUp. Переконайтеся, що обліковий запис LibreLinkUp підключено до облікового запису, який використовується з вашим сенсором.</p><div class="notice"><strong>FreeStyle Libre 3 і LibreLinkUp — різні застосунки.</strong><p>FreeStyle Libre 3 — основний застосунок для роботи із сенсором. LibreLinkUp — окремий застосунок-компаньйон, якому можна надати доступ до даних. DANGLUCO підключається саме до облікового запису LibreLinkUp.</p></div>
 <div class="step"><h3>01. Встановіть LibreLinkUp на телефон</h3><p>Скористайтеся офіційним посиланням для свого пристрою: <a href="https://apps.apple.com/de/app/librelinkup/id1234323923">iPhone (App Store) ↗</a> · <a href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp">Android (Google Play) ↗</a>.</p></div>
