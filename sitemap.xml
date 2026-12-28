@@ -65,6 +65,15 @@
   </url>
 
   <url>
+    <loc>https://dangluco-website.pages.dev/ru/privacy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/privacy.html"/>
+  </url>
+
+  <url>
     <loc>https://dangluco-website.pages.dev/de/privacy.html</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/privacy.html"/>
@@ -81,6 +90,15 @@
   </url>
 
   <url>
+    <loc>https://dangluco-website.pages.dev/ru/terms.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/terms.html"/>
+  </url>
+
+  <url>
     <loc>https://dangluco-website.pages.dev/de/terms.html</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/terms.html"/>
@@ -93,6 +111,15 @@
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/impressum.html"/>
+  </url>
+
+  <url>
+    <loc>https://dangluco-website.pages.dev/ru/impressum.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/impressum.html"/>
   </url>
 
