@@ -1,83 +1,196 @@
 <!doctype html>
 <html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090d"><title>Встановлення DANGLUCO — покрокова інструкція</title><meta name="description" content="Як налаштувати LibreLinkUp, встановити DANGLUCO на Mac і підключити обліковий запис."><meta name="author" content="Daniil Andrieiev"><meta name="robots" content="index,follow"><link rel="canonical" href="https://dangluco-website.pages.dev/uk/installation.html"><link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/installation.html"><link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/installation.html"><link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/installation.html"><link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/installation.html"><link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/installation.html"><meta property="og:type" content="website"><meta property="og:site_name" content="DANGLUCO"><meta property="og:title" content="Встановлення DANGLUCO — покрокова інструкція"><meta property="og:description" content="Як налаштувати LibreLinkUp, встановити DANGLUCO на Mac і підключити обліковий запис."><meta property="og:url" content="https://dangluco-website.pages.dev/uk/installation.html"><meta property="og:locale" content="uk_UA"><style>
-:root{color-scheme:dark;--bg:#08090d;--text:#f5f6fa;--muted:#a0a5b2;--line:rgba(255,255,255,.11);--green:#83e6ad;--glass:saturate(180%) blur(24px)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}a:hover{color:white}.wrap{width:min(900px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:12px;z-index:10;width:min(1120px,calc(100% - 32px));margin:12px auto 0;border:1px solid var(--line);border-radius:22px;background:rgba(20,22,29,.76);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass)}.nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 20px}.brand{font-weight:780;letter-spacing:2px}.languages{display:flex;gap:7px;flex-wrap:wrap}.languages a{padding:6px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:12px}.languages a[aria-current=page]{color:var(--green);border-color:rgba(131,230,173,.4)}
-main{padding:76px 0 90px}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}.hero{text-align:center;padding:35px 0 50px}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;letter-spacing:-.055em;margin:16px 0}.lead{max-width:700px;margin:0 auto;color:var(--muted);font-size:17px}.updated{color:#737987;font-size:12px;margin-top:16px}
-h2{font-size:22px;letter-spacing:-.025em;margin:34px 0 10px}h3{font-size:17px;margin:20px 0 7px}p,li{color:var(--muted);font-size:14px}li{margin:7px 0}.doc-section{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.075)}.notice,.panel{padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.035);margin:18px 0}.notice{border-color:rgba(131,230,173,.2)}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:25px 0}.button{display:inline-flex;padding:12px 20px;border-radius:99px;background:linear-gradient(180deg,#c8f6d9,#83e6ad);color:#07110b;font-size:14px;font-weight:700}.button.secondary{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--text)}.step{padding:15px 0;border-bottom:1px solid var(--line)}.step h3{margin-top:8px}.tag{color:var(--green);font-size:12px}footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#737987;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a{font-size:12px}
-@media(max-width:650px){.nav{padding:0 12px}.languages{gap:4px}.languages a{padding:5px 7px}.footer-inner{flex-direction:column}main{padding-top:45px}}
+    :root {
+      color-scheme: dark;
+      --bg: #08090d;
+      --surface: rgba(255,255,255,.055);
+      --surface-strong: rgba(255,255,255,.085);
+      --text: #f5f6fa;
+      --muted: #a0a5b2;
+      --subtle: #737987;
+      --line: rgba(255,255,255,.11);
+      --green: #83e6ad;
+      --blue: #8db9ff;
+      --radius: 24px;
+      --glass: saturate(180%) blur(24px);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 105px; }
+    body {
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),
+        radial-gradient(ellipse at 90% 44%,rgba(72,160,125,.075),transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 5px; border-radius: 8px; }
+    .wrap { width: min(1000px,calc(100% - 48px)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 12px; z-index: 20;
+      width: min(1120px,calc(100% - 32px)); margin: 12px auto 0;
+      border: 1px solid rgba(255,255,255,.13); border-radius: 22px;
+      background: rgba(20,22,29,.66); backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass);
+      box-shadow: 0 12px 40px rgba(0,0,0,.22);
+    }
+    .nav { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 22px; }
+    .brand { font-size: 16px; font-weight: 780; letter-spacing: 2.4px; white-space: nowrap; }
+    .navlinks { display: flex; align-items: center; gap: 27px; color: #c1c5cf; font-size: 13px; }
+    .navlinks a { transition: color .2s ease; }
+    .navlinks a:hover { color: white; }
+    .lang { padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); }
+    .hero { padding: 94px 0 55px; text-align: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px; padding: 7px 13px;
+      border: 1px solid rgba(131,230,173,.22); border-radius: 999px;
+      background: rgba(131,230,173,.07); color: var(--green);
+      font-size: 11px; font-weight: 700; letter-spacing: 1.55px; text-transform: uppercase;
+    }
+    .eyebrow:before { content:""; width:6px; height:6px; border-radius:50%; background:var(--green); box-shadow:0 0 12px var(--green); }
+    h1 { margin-top: 24px; font-size: clamp(48px,8vw,82px); line-height: 1; letter-spacing: -.07em; font-weight: 760; }
+    h1 span { color: transparent; background: linear-gradient(100deg,#f8fbff 12%,#b7c9e8 52%,#82e4b0 100%); background-clip:text; -webkit-background-clip:text; }
+    .lead { max-width: 660px; margin: 22px auto 0; color: var(--muted); font-size: clamp(16px,2vw,19px); }
+    .meta { margin-top: 15px; color: var(--subtle); font-size: 12px; }
+    .actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:27px; }
+    .button { min-height:47px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:0 21px; border-radius:999px; font-size:14px; font-weight:680; transition:transform .2s ease,background .2s ease,box-shadow .2s ease; }
+    .button:hover { transform:translateY(-2px); }
+    .primary { color:#07110b; background:linear-gradient(180deg,#c8f6d9,#83e6ad); box-shadow:0 8px 30px rgba(111,221,158,.18),inset 0 1px rgba(255,255,255,.8); }
+    .secondary { border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.055); backdrop-filter:var(--glass); -webkit-backdrop-filter:var(--glass); }
+    .panel { border:1px solid var(--line); border-radius:var(--radius); background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)); box-shadow:inset 0 1px rgba(255,255,255,.045); }
+    .download { display:grid; grid-template-columns:1fr auto; align-items:center; gap:25px; padding:27px 30px; border-color:rgba(131,230,173,.2); background:radial-gradient(ellipse at 0% 50%,rgba(131,230,173,.10),transparent 65%),rgba(255,255,255,.035); }
+    .download h2 { font-size:21px; letter-spacing:-.035em; }
+    .download p { margin-top:5px; color:var(--muted); font-size:13px; }
+    .download .actions { margin:0; }
+    .section { padding:76px 0 0; }
+    .section-kicker { color:var(--green); font-size:11px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; }
+    .section-title { margin-top:9px; font-size:clamp(29px,4.5vw,43px); line-height:1.12; letter-spacing:-.055em; }
+    .section-intro { max-width:700px; margin-top:12px; color:var(--muted); font-size:15px; }
+    .choice-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:15px; margin-top:28px; }
+    .choice { display:flex; flex-direction:column; align-items:flex-start; min-height:210px; padding:27px; }
+    .choice.primary-choice { border-color:rgba(131,230,173,.25); background:radial-gradient(ellipse at 0% 0%,rgba(131,230,173,.11),transparent 75%),linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025)); }
+    .tag { color:var(--green); font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; }
+    .choice h3 { margin-top:12px; font-size:21px; letter-spacing:-.035em; }
+    .choice p { margin-top:8px; color:var(--muted); font-size:14px; }
+    .text-link { margin-top:auto; padding-top:22px; color:var(--green); font-size:13px; font-weight:650; }
+    .notice { margin-top:24px; padding:22px 24px; border:1px solid rgba(141,185,255,.19); border-radius:19px; background:radial-gradient(ellipse at 0% 50%,rgba(91,140,210,.10),transparent 70%),rgba(255,255,255,.035); }
+    .notice.green { border-color:rgba(131,230,173,.2); background:radial-gradient(ellipse at 0% 50%,rgba(131,230,173,.09),transparent 70%),rgba(255,255,255,.035); }
+    .notice strong { color:#e8edf7; }
+    .notice p { margin-top:7px; color:var(--muted); font-size:14px; }
+    .notice p strong { color:#e6f4eb; }
+    .steps { display:grid; gap:12px; margin-top:25px; }
+    .step { display:grid; grid-template-columns:48px 1fr; gap:17px; padding:22px 24px; }
+    .number { width:40px; height:40px; display:grid; place-items:center; border:1px solid rgba(131,230,173,.22); border-radius:14px; background:rgba(131,230,173,.08); color:var(--green); font-size:14px; font-weight:700; }
+    .step h3 { font-size:17px; letter-spacing:-.02em; }
+    .step p,.step li { color:var(--muted); font-size:14px; }
+    .step p { margin-top:6px; }
+    .step ul,.step ol { margin:10px 0 0 19px; }
+    .step li { margin:5px 0; }
+    .step a,.body-copy a { color:var(--blue); text-decoration:underline; text-decoration-color:rgba(141,185,255,.35); text-underline-offset:3px; }
+    .app-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px; }
+    .app-link { display:inline-flex; align-items:center; min-height:40px; padding:0 15px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.045); color:#e5eaf4; font-size:13px; font-weight:600; }
+    .app-link:hover { background:rgba(255,255,255,.09); }
+    .requirements { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:24px; }
+    .requirement { padding:20px; }
+    .requirement strong { display:block; font-size:14px; }
+    .requirement span { display:block; margin-top:5px; color:var(--muted); font-size:12px; }
+    .body-copy { max-width:780px; margin-top:20px; color:var(--muted); font-size:14px; }
+    .body-copy p + p { margin-top:13px; }
+    .body-copy h3 { margin:25px 0 6px; color:var(--text); font-size:16px; }
+    .body-copy ul { margin:9px 0 0 20px; }
+    .body-copy li { margin:5px 0; }
+    .toc { display:flex; flex-wrap:wrap; gap:9px; margin-top:24px; }
+    .toc a { padding:8px 12px; border:1px solid var(--line); border-radius:999px; color:#c8ced9; background:rgba(255,255,255,.035); font-size:12px; }
+    .toc a:hover { border-color:rgba(131,230,173,.35); color:var(--green); }
+    .end-panel { margin-top:70px; padding:30px; text-align:center; }
+    .end-panel h2 { font-size:27px; letter-spacing:-.04em; }
+    .end-panel p { max-width:600px; margin:9px auto 0; color:var(--muted); font-size:14px; }
+    footer { margin-top:80px; border-top:1px solid var(--line); padding:27px 0 36px; color:var(--subtle); font-size:12px; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:21px; }
+    .footer-links a:hover { color:var(--text); }
+    @media(max-width:760px) {
+      .nav { padding:0 16px; }
+      .navlinks { gap:15px; }
+      .navlinks .nav-link { display:none; }
+      .hero { padding:75px 0 42px; }
+      .download { grid-template-columns:1fr; }
+      .download .actions { justify-content:flex-start; }
+      .requirements { grid-template-columns:1fr; }
+      .section { padding-top:62px; }
+    }
+    @media(max-width:520px) {
+      .wrap { width:calc(100% - 32px); }
+      .brand { font-size:14px; }
+      .lang { padding:6px 10px; }
+      .hero { padding-top:65px; }
+      h1 { font-size:51px; }
+      .choice-grid { grid-template-columns:1fr; }
+      .choice { min-height:0; }
+      .step { grid-template-columns:38px 1fr; gap:12px; padding:18px 16px; }
+      .number { width:34px; height:34px; border-radius:12px; }
+      .download { padding:23px 20px; }
+      .download .button { width:100%; }
+      .footer-inner { align-items:flex-start; flex-direction:column; }
+      .end-panel { padding:25px 20px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *,*::before,*::after { transition-duration:.01ms !important; }
+    }
+  
 
-/* Shared DANGLUCO installation-page design */
-:root{--surface:rgba(255,255,255,.055);--surface-strong:rgba(255,255,255,.085);--subtle:#737987;--blue:#8db9ff;--radius:24px}
-html{scroll-padding-top:105px}
-body{background:radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),radial-gradient(ellipse at 90% 44%,rgba(72,160,125,.075),transparent 32rem);line-height:1.65}
-.wrap{width:min(1000px,calc(100% - 48px))}
-.topbar{border-color:rgba(255,255,255,.13);box-shadow:0 12px 40px rgba(0,0,0,.22)}
-.nav{min-height:62px;gap:24px;padding:0 22px}
-.brand{font-size:16px;letter-spacing:2.4px;white-space:nowrap}
-.languages{align-items:center;gap:8px}
-.languages a{padding:7px 12px;border-color:var(--line);background:rgba(255,255,255,.025);font-size:12px;font-weight:650;transition:background .2s ease,border-color .2s ease,color .2s ease}
-.languages a:hover{background:rgba(255,255,255,.08);color:#fff}
-.languages a[aria-current=page]{color:var(--green);border-color:rgba(131,230,173,.4);background:rgba(131,230,173,.07)}
-main.wrap{padding-top:0;padding-bottom:30px}
-.hero{padding:94px 0 58px;text-align:center}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(131,230,173,.22);border-radius:999px;background:rgba(131,230,173,.07);font-size:11px;letter-spacing:1.55px}
-.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-.hero h1{margin:24px 0 0;font-size:clamp(48px,8vw,82px);line-height:1;letter-spacing:-.07em;font-weight:760}
-.hero h1 span{color:transparent;background:linear-gradient(100deg,#f8fbff 12%,#b7c9e8 52%,#82e4b0 100%);background-clip:text;-webkit-background-clip:text}
-.lead{max-width:660px;margin:22px auto 0;color:var(--muted);font-size:clamp(16px,2vw,19px)}
-.updated{margin-top:15px;color:var(--subtle);font-size:12px}
-.actions{gap:12px;margin:27px 0 0}
-.button{min-height:47px;align-items:center;justify-content:center;gap:9px;padding:0 21px;border-radius:999px;font-size:14px;font-weight:680;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
-.button:hover{transform:translateY(-2px)}
-.button:not(.secondary){color:#07110b;background:linear-gradient(180deg,#c8f6d9,#83e6ad);box-shadow:0 8px 30px rgba(111,221,158,.18),inset 0 1px rgba(255,255,255,.8)}
-.button.secondary{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass)}
-main>section:not(.hero){padding-top:72px}
-main>section>h2{margin:9px 0 12px;font-size:clamp(29px,4.5vw,43px);line-height:1.12;letter-spacing:-.055em}
-main>section>p{max-width:760px;font-size:15px}
-.panel{padding:27px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.045);transition:transform .2s ease,border-color .2s ease}
-.panel:hover{transform:translateY(-2px);border-color:rgba(131,230,173,.22)}
-.panel h3{margin-top:12px;font-size:21px;letter-spacing:-.035em}
-.panel p{margin-top:8px;font-size:14px}
-.panel>a{display:inline-block;margin-top:18px;color:var(--green);font-size:13px;font-weight:650}
-.tag{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
-.notice{margin:24px 0;padding:22px 24px;border-color:rgba(141,185,255,.19);border-radius:19px;background:radial-gradient(ellipse at 0% 50%,rgba(91,140,210,.10),transparent 70%),rgba(255,255,255,.035)}
-.notice strong{color:#e8edf7}
-.notice p{margin-top:7px;font-size:14px}
-.step{position:relative;margin:12px 0;padding:22px 24px 22px 78px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.02))}
-.step:before{counter-increment:installstep;content:counter(installstep,decimal-leading-zero);position:absolute;left:22px;top:21px;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(131,230,173,.22);border-radius:14px;background:rgba(131,230,173,.08);color:var(--green);font-size:13px;font-weight:700}
+/* Ukrainian content uses the same layout and component system as other locales */
+.updated{display:block;width:100%;max-width:100%;margin:15px auto 0;text-align:center;white-space:normal;line-height:1.6}
+main{padding:0 0 90px}
+main.wrap{width:auto;max-width:none;padding-top:0;padding-bottom:90px}
+.hero{width:min(1000px,calc(100% - 48px));margin-inline:auto}
+main>section[id]{width:min(1000px,calc(100% - 48px));margin-inline:auto;padding:76px 0 0}
+main>section[id]>h2{margin-top:9px;font-size:clamp(29px,4.5vw,43px);line-height:1.12;letter-spacing:-.055em}
+main>section[id]>p:not(.eyebrow){max-width:700px;margin-top:12px;color:var(--muted);font-size:15px}
+#quick-start>.panel{display:flex;flex-direction:column;align-items:flex-start;min-height:210px;margin-top:15px;padding:27px}
+#quick-start>.panel h3{margin-top:12px;font-size:21px;letter-spacing:-.035em}
+#quick-start>.panel p{margin-top:8px;color:var(--muted);font-size:14px}
+#quick-start>.panel>a{margin-top:auto;padding-top:22px;color:var(--green);font-size:13px;font-weight:650}
+.step{position:relative;display:block;margin-top:12px;padding:22px 24px 22px 88px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.045)}
+.step:before{counter-increment:installstep;content:counter(installstep,decimal-leading-zero);position:absolute;left:24px;top:22px;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(131,230,173,.22);border-radius:14px;background:rgba(131,230,173,.08);color:var(--green);font-size:14px;font-weight:700}
 #librelinkup,#install,#connect,#security,#privacy,#troubleshooting{counter-reset:installstep}
-.step h3{margin:0 0 6px;font-size:17px;letter-spacing:-.02em}
-.step p,.step li{font-size:14px}
-.step p{margin-top:6px}
+.step h3{margin:0;font-size:17px;letter-spacing:-.02em}
+.step p,.step li{color:var(--muted);font-size:14px}
+.step p{margin-top:7px}
 .step ol,.step ul{margin:10px 0 0 19px}
 .step li{margin:5px 0}
 .step a,main>section>a{color:var(--blue);text-decoration:underline;text-decoration-color:rgba(141,185,255,.35);text-underline-offset:3px}
-code{padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.06);color:#e8edf7}
-footer{margin-top:80px;padding:27px 0 36px}
-.footer-inner{align-items:center;gap:20px}
-.footer-links{gap:21px}
-.footer-links a{transition:color .2s ease}
-.footer-links a:hover{color:var(--text)}
-@media(max-width:760px){.nav{padding:0 16px}.hero{padding:75px 0 42px}main>section:not(.hero){padding-top:62px}}
-@media(max-width:650px){.languages{gap:4px}.languages a{padding:5px 7px}.footer-inner{flex-direction:column;align-items:flex-start}}
-@media(max-width:520px){.wrap{width:calc(100% - 32px)}.brand{font-size:14px}.hero{padding-top:65px}.hero h1{font-size:51px}.step{padding:66px 17px 18px}.step:before{left:17px;top:16px}.panel{padding:22px}.footer-inner{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
-
+.notice{margin-top:24px;padding:22px 24px;border:1px solid rgba(141,185,255,.19);border-radius:19px;background:radial-gradient(ellipse at 0% 50%,rgba(91,140,210,.10),transparent 70%),rgba(255,255,255,.035)}
+.notice strong{color:#e8edf7}
+.notice p{margin-top:7px;color:var(--muted);font-size:14px}
+#connect>ol{max-width:780px;margin:20px 0 0 22px;color:var(--muted);font-size:14px}
+#connect>ol li{margin:8px 0}
+#privacy>a{display:inline-block;margin-top:16px}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:27px 0 36px;color:var(--subtle);font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer-links{display:flex;flex-wrap:wrap;gap:21px}
+.footer-links a{font-size:12px}
+@media(max-width:760px){.hero{padding:75px 0 42px}main>section[id]{padding-top:62px}}
+@media(max-width:650px){.footer-inner{flex-direction:column;align-items:flex-start}}
+@media(max-width:520px){.hero{padding-top:65px}.step{padding:66px 17px 18px}.step:before{left:17px;top:16px}.footer-inner{align-items:flex-start;flex-direction:column}}
 </style></head><body>
-<header class="topbar"><nav class="nav" aria-label="Основна навігація"><a class="brand" href="/uk/">DANGLUCO</a><div class="languages" aria-label="Вибір мови"><a href="/installation.html" lang="en">EN</a><a href="/de/installation.html" lang="de">DE</a><a href="/ru/installation.html" lang="ru">RU</a><a href="/uk/installation.html" lang="uk" aria-current="page">UA</a></div></nav></header>
-<main class="wrap">
-<section class="hero"><p class="eyebrow">Початок роботи</p><h1>Встановлення —<br><span>крок за кроком.</span></h1><p class="lead">Ця інструкція допоможе налаштувати LibreLinkUp, встановити DANGLUCO та переглядати дані глюкози на Mac.</p><p class="updated">DANGLUCO 1.5.6 · macOS 14 або новіша · Оновлено: 27 грудня 2026 року</p><div class="actions"><a class="button" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO ↓</a><a class="button secondary" href="#quick-start">Перейти до інструкції</a></div></section>
-<section id="quick-start"><h2>З чого почати?</h2><p>Якщо у вас уже є обліковий запис LibreLinkUp і ви прийняли запрошення на отримання даних, переходьте відразу до встановлення DANGLUCO.</p><div class="panel"><span class="tag">Повне налаштування</span><h3>Я ще не користуюся LibreLinkUp</h3><p>Встановіть застосунок-компаньйон, створіть обліковий запис і підключіть його до облікового запису FreeStyle Libre, який отримує показники сенсора.</p><a href="#librelinkup">Налаштувати LibreLinkUp →</a></div><div class="panel"><span class="tag">Швидкий варіант</span><h3>У мене вже є LibreLinkUp</h3><p>Переходьте до встановлення на Mac і увійдіть у наявний обліковий запис LibreLinkUp.</p><a href="#install">Перейти до встановлення на Mac →</a></div></section>
-<section id="librelinkup"><p class="eyebrow">Частина 1</p><h2>Налаштування LibreLinkUp</h2><p>DANGLUCO отримує дані глюкози через LibreLinkUp. Переконайтеся, що обліковий запис LibreLinkUp підключено до облікового запису, який використовується з вашим сенсором.</p><div class="notice"><strong>FreeStyle Libre 3 і LibreLinkUp — різні застосунки.</strong><p>FreeStyle Libre 3 — основний застосунок для роботи із сенсором. LibreLinkUp — окремий застосунок-компаньйон, якому можна надати доступ до даних. DANGLUCO підключається саме до облікового запису LibreLinkUp.</p></div>
+<header class="topbar"><nav class="nav" aria-label="Основна навігація"><a class="brand" href="/uk/">DANGLUCO</a><div class="navlinks" aria-label="Вибір мови"><a class="lang" href="/installation.html" lang="en" hreflang="en" aria-label="English">EN</a><a class="lang" href="/de/installation.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a class="lang" href="/ru/installation.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a class="lang" href="/uk/installation.html" lang="uk" hreflang="uk" aria-label="Українська" aria-current="page">UA</a></div></nav></header>
+<main>
+<section class="hero wrap"><p class="eyebrow">Початок роботи</p><h1>Встановлення —<br><span>крок за кроком.</span></h1><p class="lead">Ця інструкція допоможе налаштувати LibreLinkUp, встановити DANGLUCO та переглядати дані глюкози на Mac.</p><p class="meta updated">DANGLUCO 1.5.6 · macOS 14 або новіша · Оновлено: 27 грудня 2026 року</p><div class="actions"><a class="button" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO ↓</a><a class="button secondary" href="#quick-start">Перейти до інструкції</a></div></section>
+<section class="section wrap" id="quick-start"><h2 class="section-title">З чого почати?</h2><p>Якщо у вас уже є обліковий запис LibreLinkUp і ви прийняли запрошення на отримання даних, переходьте відразу до встановлення DANGLUCO.</p><div class="panel"><span class="tag">Повне налаштування</span><h3>Я ще не користуюся LibreLinkUp</h3><p>Встановіть застосунок-компаньйон, створіть обліковий запис і підключіть його до облікового запису FreeStyle Libre, який отримує показники сенсора.</p><a href="#librelinkup">Налаштувати LibreLinkUp →</a></div><div class="panel"><span class="tag">Швидкий варіант</span><h3>У мене вже є LibreLinkUp</h3><p>Переходьте до встановлення на Mac і увійдіть у наявний обліковий запис LibreLinkUp.</p><a href="#install">Перейти до встановлення на Mac →</a></div></section>
+<section class="section wrap" id="librelinkup"><p class="section-kicker">Частина 1</p><h2 class="section-title">Налаштування LibreLinkUp</h2><p>DANGLUCO отримує дані глюкози через LibreLinkUp. Переконайтеся, що обліковий запис LibreLinkUp підключено до облікового запису, який використовується з вашим сенсором.</p><div class="notice"><strong>FreeStyle Libre 3 і LibreLinkUp — різні застосунки.</strong><p>FreeStyle Libre 3 — основний застосунок для роботи із сенсором. LibreLinkUp — окремий застосунок-компаньйон, якому можна надати доступ до даних. DANGLUCO підключається саме до облікового запису LibreLinkUp.</p></div>
 <div class="step"><h3>01. Встановіть LibreLinkUp на телефон</h3><p>Скористайтеся офіційним посиланням для свого пристрою: <a href="https://apps.apple.com/de/app/librelinkup/id1234323923">iPhone (App Store) ↗</a> · <a href="https://play.google.com/store/apps/details?id=org.nativescript.LibreLinkUp">Android (Google Play) ↗</a>.</p></div>
 <div class="step"><h3>02. Створіть обліковий запис LibreLinkUp</h3><ol><li>Відкрийте LibreLinkUp.</li><li>Оберіть початок роботи або створення облікового запису.</li><li>Укажіть країну або регіон.</li><li>Введіть ім’я та адресу електронної пошти.</li><li>Створіть пароль і завершіть реєстрацію.</li><li>За потреби підтвердьте адресу електронної пошти.</li></ol><p>Запам’ятайте адресу пошти та пароль — вони знадобляться під час підключення DANGLUCO.</p></div>
 <div class="step"><h3>03. Відкрийте FreeStyle Libre 3</h3><p>На телефоні, підключеному до сенсора, відкрийте FreeStyle Libre 3. Перейдіть до профілю або меню, знайдіть розділ підключених застосунків чи LibreLinkUp та оберіть додавання підключення або запрошення іншого користувача. Назви пунктів меню можуть відрізнятися залежно від країни та версії застосунку.</p></div>
 <div class="step"><h3>04. Надішліть запрошення</h3><p>Укажіть дані щойно створеного облікового запису LibreLinkUp: ім’я, прізвище та адресу електронної пошти. Потім надішліть запрошення.</p><p><strong>Уважно перевірте адресу електронної пошти.</strong> Запрошення має бути надіслане на ту саму адресу, яка вказана в обліковому записі LibreLinkUp.</p></div>
 <div class="step"><h3>05. Прийміть запрошення</h3><p>Відкрийте LibreLinkUp, увійдіть у створений обліковий запис, знайдіть вхідне запрошення та прийміть його. Тепер LibreLinkUp має отримувати дані глюкози, якими поділився обліковий запис FreeStyle Libre.</p></div></section>
-<section id="install"><p class="eyebrow">Частина 2</p><h2>Встановіть DANGLUCO на Mac</h2><p>Для встановлення потрібні macOS 14 або новіша версія, Mac з Apple silicon або Intel та підключення до інтернету.</p><div class="step"><h3>01. Завантажте інсталяційний файл</h3><p>Завантажте <strong>DANGLUCO-1.5.6.dmg</strong> за офіційним посиланням. Не завантажуйте застосунок зі сторонніх сайтів.</p><a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO 1.5.6 (.dmg) ↗</a></div><div class="step"><h3>02. Відкрийте образ диска</h3><p>Знайдіть завантажений файл <code>.dmg</code> і відкрийте його. Має з’явитися вікно Finder із вмістом образу.</p></div><div class="step"><h3>03. Перемістіть DANGLUCO до «Програм»</h3><p>Перетягніть <strong>DANGLUCO.app</strong> до папки «Програми» (Applications), якщо інсталяційне вікно пропонує такий варіант.</p></div><div class="step"><h3>04. Запустіть застосунок</h3><p>Відкрийте папку «Програми» та запустіть DANGLUCO. Якщо macOS покаже попередження безпеки, спершу прочитайте наступний розділ.</p></div></section>
-<section id="connect"><p class="eyebrow">Частина 3</p><h2>Підключіть обліковий запис LibreLinkUp</h2><ol><li>Запустіть DANGLUCO на Mac.</li><li>Введіть адресу електронної пошти та пароль облікового запису LibreLinkUp, у якому ви прийняли запрошення.</li><li>Дотримуйтесь підказок DANGLUCO. Після підключення застосунок зможе отримувати дані глюкози, доступні через LibreLinkUp.</li></ol><p class="notice"><strong>Готово!</strong> Тепер DANGLUCO може відображати дані глюкози, доступні вашому обліковому запису LibreLinkUp. Не вводьте пароль від macOS або дані Apple Account.</p></section>
-<section id="security"><p class="eyebrow">Частина 4</p><h2>Безпека macOS</h2><div class="notice"><strong>DANGLUCO підписаний, але не пройшов нотаріальну перевірку Apple.</strong><p>Поточна версія підписана сертифікатом Apple Development, але не notarized Apple. Тому macOS може показати попередження або попросити вручну підтвердити запуск застосунку.</p></div><p>Продовжуйте лише якщо завантажили DANGLUCO з офіційної сторінки релізу та переконалися, що це потрібна версія. Якщо macOS блокує застосунок, відкрийте <strong>Системні параметри → Приватність і безпека</strong> та перевірте доступні варіанти дозволу запуску. Не вимикайте Gatekeeper та інші засоби захисту macOS повністю.</p></section>
-<section id="privacy"><p class="eyebrow">Частина 5</p><h2>Дані та приватність</h2><p>DANGLUCO зберігає історію показників локально на вашому Mac. Дані для входу призначені для зберігання у Зв’язці ключів macOS (Keychain). Застосунок звертається до інфраструктури LibreLinkUp, щоб отримувати інформацію, якою поділилися з вашим обліковим записом. DANGLUCO не має власного сервера або хмарної бази даних для приймання та зберігання показників глюкози.</p><a href="/uk/privacy.html">Докладніше — у політиці приватності →</a></section>
-<section id="troubleshooting"><p class="eyebrow">Частина 6</p><h2>Щось не працює?</h2><div class="step"><h3>Запрошення LibreLinkUp не відображається</h3><p>Перевірте, чи на правильну адресу надіслано запрошення та чи в той обліковий запис LibreLinkUp ви увійшли. За потреби перевірте налаштування підключення у FreeStyle Libre.</p></div><div class="step"><h3>Не вдається увійти в DANGLUCO</h3><p>Перевірте адресу пошти й пароль LibreLinkUp. Переконайтеся, що обліковий запис активний, запрошення прийнято, а Mac підключений до інтернету.</p></div><div class="step"><h3>Показники глюкози не оновлюються</h3><p>Перевірте інтернет-з’єднання та доступність LibreLinkUp. Телефон із FreeStyle Libre має мати доступ до інтернету, щоб передавати показники. Через збої стороннього сервісу дані можуть надходити із затримкою або тимчасово не надходити.</p></div><div class="step"><h3>DANGLUCO не запускається</h3><p>Переконайтеся, що на Mac встановлено macOS 14 або новішу версію та завантажено останню версію з офіційної сторінки.</p></div></section>
-<div class="notice"><strong>Медичне застереження</strong><p>DANGLUCO — незалежний застосунок для перегляду даних. Він не призначений для діагностики, лікування, розрахунку доз інсуліну або екстреного моніторингу. Не використовуйте DANGLUCO як єдине джерело інформації про глюкозу. Продовжуйте користуватися призначеними медичними пристроями та офіційними застосунками.</p></div><section><h2>Потрібна допомога?</h2><p>Якщо у вас залишилися запитання або виникла технічна проблема, напишіть електронною поштою.</p><a href="mailto:dshsuebjsbdj@gmail.com">Зв’язатися з підтримкою ↗</a></section></main><footer><div class="footer-inner wrap"><span>© 2026 DANGLUCO · Незалежний проєкт</span><nav class="footer-links" aria-label="Навігація внизу сайту"><a href="/uk/">Головна</a><a href="/uk/installation.html">Встановлення</a><a href="/uk/privacy.html">Приватність</a><a href="/uk/terms.html">Умови використання</a><a href="/uk/impressum.html">Вихідні дані</a></nav></div></footer></body></html>
+<section class="section wrap" id="install"><p class="section-kicker">Частина 2</p><h2 class="section-title">Встановіть DANGLUCO на Mac</h2><p>Для встановлення потрібні macOS 14 або новіша версія, Mac з Apple silicon або Intel та підключення до інтернету.</p><div class="step"><h3>01. Завантажте інсталяційний файл</h3><p>Завантажте <strong>DANGLUCO-1.5.6.dmg</strong> за офіційним посиланням. Не завантажуйте застосунок зі сторонніх сайтів.</p><a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">Завантажити DANGLUCO 1.5.6 (.dmg) ↗</a></div><div class="step"><h3>02. Відкрийте образ диска</h3><p>Знайдіть завантажений файл <code>.dmg</code> і відкрийте його. Має з’явитися вікно Finder із вмістом образу.</p></div><div class="step"><h3>03. Перемістіть DANGLUCO до «Програм»</h3><p>Перетягніть <strong>DANGLUCO.app</strong> до папки «Програми» (Applications), якщо інсталяційне вікно пропонує такий варіант.</p></div><div class="step"><h3>04. Запустіть застосунок</h3><p>Відкрийте папку «Програми» та запустіть DANGLUCO. Якщо macOS покаже попередження безпеки, спершу прочитайте наступний розділ.</p></div></section>
+<section class="section wrap" id="connect"><p class="section-kicker">Частина 3</p><h2 class="section-title">Підключіть обліковий запис LibreLinkUp</h2><ol><li>Запустіть DANGLUCO на Mac.</li><li>Введіть адресу електронної пошти та пароль облікового запису LibreLinkUp, у якому ви прийняли запрошення.</li><li>Дотримуйтесь підказок DANGLUCO. Після підключення застосунок зможе отримувати дані глюкози, доступні через LibreLinkUp.</li></ol><p class="notice"><strong>Готово!</strong> Тепер DANGLUCO може відображати дані глюкози, доступні вашому обліковому запису LibreLinkUp. Не вводьте пароль від macOS або дані Apple Account.</p></section>
+<section class="section wrap" id="security"><p class="section-kicker">Частина 4</p><h2 class="section-title">Безпека macOS</h2><div class="notice"><strong>DANGLUCO підписаний, але не пройшов нотаріальну перевірку Apple.</strong><p>Поточна версія підписана сертифікатом Apple Development, але не notarized Apple. Тому macOS може показати попередження або попросити вручну підтвердити запуск застосунку.</p></div><p>Продовжуйте лише якщо завантажили DANGLUCO з офіційної сторінки релізу та переконалися, що це потрібна версія. Якщо macOS блокує застосунок, відкрийте <strong>Системні параметри → Приватність і безпека</strong> та перевірте доступні варіанти дозволу запуску. Не вимикайте Gatekeeper та інші засоби захисту macOS повністю.</p></section>
+<section class="section wrap" id="privacy"><p class="section-kicker">Частина 5</p><h2 class="section-title">Дані та приватність</h2><p>DANGLUCO зберігає історію показників локально на вашому Mac. Дані для входу призначені для зберігання у Зв’язці ключів macOS (Keychain). Застосунок звертається до інфраструктури LibreLinkUp, щоб отримувати інформацію, якою поділилися з вашим обліковим записом. DANGLUCO не має власного сервера або хмарної бази даних для приймання та зберігання показників глюкози.</p><a href="/uk/privacy.html">Докладніше — у політиці приватності →</a></section>
+<section class="section wrap" id="troubleshooting"><p class="section-kicker">Частина 6</p><h2 class="section-title">Щось не працює?</h2><div class="step"><h3>Запрошення LibreLinkUp не відображається</h3><p>Перевірте, чи на правильну адресу надіслано запрошення та чи в той обліковий запис LibreLinkUp ви увійшли. За потреби перевірте налаштування підключення у FreeStyle Libre.</p></div><div class="step"><h3>Не вдається увійти в DANGLUCO</h3><p>Перевірте адресу пошти й пароль LibreLinkUp. Переконайтеся, що обліковий запис активний, запрошення прийнято, а Mac підключений до інтернету.</p></div><div class="step"><h3>Показники глюкози не оновлюються</h3><p>Перевірте інтернет-з’єднання та доступність LibreLinkUp. Телефон із FreeStyle Libre має мати доступ до інтернету, щоб передавати показники. Через збої стороннього сервісу дані можуть надходити із затримкою або тимчасово не надходити.</p></div><div class="step"><h3>DANGLUCO не запускається</h3><p>Переконайтеся, що на Mac встановлено macOS 14 або новішу версію та завантажено останню версію з офіційної сторінки.</p></div></section>
+<div class="notice"><strong>Медичне застереження</strong><p>DANGLUCO — незалежний застосунок для перегляду даних. Він не призначений для діагностики, лікування, розрахунку доз інсуліну або екстреного моніторингу. Не використовуйте DANGLUCO як єдине джерело інформації про глюкозу. Продовжуйте користуватися призначеними медичними пристроями та офіційними застосунками.</p></div><section class="section wrap"><h2 class="section-title">Потрібна допомога?</h2><p>Якщо у вас залишилися запитання або виникла технічна проблема, напишіть електронною поштою.</p><a href="mailto:dshsuebjsbdj@gmail.com">Зв’язатися з підтримкою ↗</a></section></main><footer><div class="footer-inner wrap"><span>© 2026 DANGLUCO · Незалежний проєкт</span><nav class="footer-links" aria-label="Навігація внизу сайту"><a href="/uk/">Головна</a><a href="/uk/installation.html">Встановлення</a><a href="/uk/privacy.html">Приватність</a><a href="/uk/terms.html">Умови використання</a><a href="/uk/impressum.html">Вихідні дані</a></nav></div></footer></body></html>
