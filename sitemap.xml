@@ -7,6 +7,7 @@
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
 
@@ -15,6 +16,16 @@
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
+  </url>
+
+  <url>
+    <loc>https://dangluco-website.pages.dev/ru/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
 
@@ -23,6 +34,7 @@
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/installation.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/installation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/installation.html"/>
   </url>
 
@@ -31,6 +43,16 @@
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/installation.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/installation.html"/>
+  </url>
+
+  <url>
+    <loc>https://dangluco-website.pages.dev/ru/installation.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/installation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/installation.html"/>
   </url>
 
