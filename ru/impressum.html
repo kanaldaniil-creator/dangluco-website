@@ -20,6 +20,7 @@
   <meta property="og:description" content="Сведения об операторе и контактная информация проекта DANGLUCO.">
   <meta property="og:url" content="https://dangluco-website.pages.dev/ru/impressum.html">
   <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="de_DE">
   <meta name="twitter:card" content="summary">
@@ -50,7 +51,32 @@
     .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
     .footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--text)}
     @media(max-width:600px){main{padding-top:58px}.nav{padding:0 14px}.languages{gap:5px}.languages a{padding:6px 9px}.footer-inner{align-items:flex-start;flex-direction:column}}
-  </style>
+  
+
+/* Shared legal-page layout compatibility */
+.container{width:min(900px,calc(100% - 40px));margin:0 auto}
+header{position:sticky;top:12px;z-index:10;width:min(1120px,calc(100% - 32px));margin:12px auto 0;padding:0;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:rgba(20,22,29,.66);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+header .container{width:100%;padding:0 22px}
+header .nav{min-height:62px}
+.language,.lang a{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:12px}
+.language[aria-current="page"],.lang a.active{color:var(--green);border-color:rgba(131,230,173,.4);background:rgba(131,230,173,.07)}
+main{padding:70px 0 90px}
+main .eyebrow{margin-bottom:10px}
+main h1{margin:13px 0;font-size:clamp(38px,7vw,58px);line-height:1.08;letter-spacing:-.055em}
+.intro{max-width:680px;margin:0;color:var(--muted);font-size:17px}
+.updated{margin:22px 0 42px;color:#737987;font-size:12px}
+main h2{margin:34px 0 9px;font-size:20px;letter-spacing:-.025em}
+main p{color:#c0c5d0;font-size:14px}
+.contact{margin:20px 0;padding:23px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.contact p{margin:5px 0}.contact strong{color:var(--text)}.contact a{color:var(--green)}
+.note{margin:26px 0;padding:15px 19px;border:1px solid rgba(131,230,173,.16);border-left:2px solid var(--green);border-radius:0 13px 13px 0;background:rgba(131,230,173,.045)}
+.note p{margin:0}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#737987;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--text)}
+@media(max-width:700px){header .container{padding:0 12px}header .nav{gap:10px}.language,.lang a{padding:6px 8px}main{padding-top:48px}.footer-inner{align-items:flex-start;flex-direction:column}}
+
+</style>
 </head>
 <body>
   <header class="topbar">
