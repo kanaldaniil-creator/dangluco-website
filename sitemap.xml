@@ -7,6 +7,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
@@ -17,6 +18,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
@@ -27,6 +29,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
@@ -37,6 +40,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
@@ -207,6 +211,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
@@ -249,5 +254,16 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/impressum.html"/>
+  </url>
+  <url>
+    <loc>https://dangluco-website.pages.dev/ar/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dangluco-website.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dangluco-website.pages.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dangluco-website.pages.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://dangluco-website.pages.dev/uk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dangluco-website.pages.dev/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dangluco-website.pages.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dangluco-website.pages.dev/"/>
   </url>
 </urlset>
