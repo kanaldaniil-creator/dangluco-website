@@ -38,6 +38,7 @@
   <meta property="og:url"
     content="https://dangluco-website.pages.dev/impressum.html">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
   <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:locale:alternate" content="ru_RU">
 
@@ -48,192 +49,56 @@
     content="Legal provider information and contact details for DANGLUCO.">
 
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #080b09;
-      --panel: #101612;
-      --text: #edf2ee;
-      --muted: #9aa79e;
-      --green: #a4e6ad;
-      --line: rgba(255,255,255,.09);
-    }
+    :root{color-scheme:dark;--bg:#08090d;--panel:rgba(255,255,255,.045);--text:#f5f6fa;--muted:#a0a5b2;--line:rgba(255,255,255,.11);--green:#83e6ad;--glass:saturate(180%) blur(24px)}
+    *{box-sizing:border-box}
+    body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% 4%,rgba(80,115,180,.17),transparent 34rem),radial-gradient(ellipse at 90% 44%,rgba(72,160,125,.075),transparent 32rem),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:hover{color:white}a:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:6px}
+    .wrap{width:min(900px,calc(100% - 40px));margin:0 auto}
+    .topbar{position:sticky;top:12px;z-index:10;width:min(1120px,calc(100% - 32px));margin:12px auto 0;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:rgba(20,22,29,.66);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+    .nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 22px}
+    .brand{font-size:16px;font-weight:780;letter-spacing:2.4px;white-space:nowrap}
+    .languages{display:flex;gap:8px}.languages a{padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:12px}.languages a[aria-current=page]{border-color:rgba(131,230,173,.35);background:rgba(131,230,173,.09);color:var(--green)}
+    main{padding:84px 0 90px}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}
+    h1{margin:13px 0;font-size:clamp(38px,7vw,58px);line-height:1.08;letter-spacing:-.055em}
+    .intro{max-width:680px;margin:0;color:var(--muted);font-size:17px}
+    .updated{margin:22px 0 42px;color:#737987;font-size:12px}
+    h2{margin:34px 0 9px;font-size:20px;letter-spacing:-.025em}
+    p{color:#c0c5d0;font-size:14px}
+    .contact{margin:20px 0;padding:23px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.04)}
+    .contact p{margin:5px 0}.contact strong{color:var(--text)}
+    .contact a{color:var(--green)}
+    .note{margin:26px 0;padding:15px 19px;border:1px solid rgba(131,230,173,.16);border-left:2px solid var(--green);border-radius:0 13px 13px 0;background:rgba(131,230,173,.045)}
+    .note p{margin:0}
+    footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#737987;font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--text)}
+    @media(max-width:600px){main{padding-top:58px}.nav{padding:0 14px}.languages{gap:5px}.languages a{padding:6px 9px}.footer-inner{align-items:flex-start;flex-direction:column}}
+  
 
-    * {
-      box-sizing: border-box;
-    }
+/* Shared legal-page layout compatibility */
+.container{width:min(900px,calc(100% - 40px));margin:0 auto}
+header{position:sticky;top:12px;z-index:10;width:min(1120px,calc(100% - 32px));margin:12px auto 0;padding:0;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:rgba(20,22,29,.66);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+header .container{width:100%;padding:0 22px}
+header .nav{min-height:62px}
+.language,.lang a{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:12px}
+.language[aria-current="page"],.lang a.active{color:var(--green);border-color:rgba(131,230,173,.4);background:rgba(131,230,173,.07)}
+main{padding:70px 0 90px}
+main .eyebrow{margin-bottom:10px}
+main h1{margin:13px 0;font-size:clamp(38px,7vw,58px);line-height:1.08;letter-spacing:-.055em}
+.intro{max-width:680px;margin:0;color:var(--muted);font-size:17px}
+.updated{margin:22px 0 42px;color:#737987;font-size:12px}
+main h2{margin:34px 0 9px;font-size:20px;letter-spacing:-.025em}
+main p{color:#c0c5d0;font-size:14px}
+.contact{margin:20px 0;padding:23px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.contact p{margin:5px 0}.contact strong{color:var(--text)}.contact a{color:var(--green)}
+.note{margin:26px 0;padding:15px 19px;border:1px solid rgba(131,230,173,.16);border-left:2px solid var(--green);border-radius:0 13px 13px 0;background:rgba(131,230,173,.045)}
+.note p{margin:0}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#737987;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--text)}
+@media(max-width:700px){header .container{padding:0 12px}header .nav{gap:10px}.language,.lang a{padding:6px 8px}main{padding-top:48px}.footer-inner{align-items:flex-start;flex-direction:column}}
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--green);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--green);
-      outline-offset: 4px;
-    }
-
-    .container {
-      width: min(820px, calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    header {
-      border-bottom: 1px solid var(--line);
-      padding: 22px 0;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 19px;
-      font-weight: 750;
-      letter-spacing: -.7px;
-      color: var(--text);
-    }
-
-    .brand span {
-      color: var(--green);
-    }
-
-    .language {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: transparent;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 7px 13px;
-      color: var(--muted);
-      font-size: 12px;
-      transition: border-color .2s ease, color .2s ease;
-    }
-
-    .language:hover {
-      border-color: var(--green);
-      color: var(--green);
-      text-decoration: none;
-    }
-
-    main {
-      padding: 64px 0 90px;
-    }
-
-    .eyebrow {
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    h1 {
-      font-size: clamp(36px, 7vw, 52px);
-      line-height: 1.12;
-      letter-spacing: -2px;
-      margin: 12px 0;
-    }
-
-    .intro {
-      color: var(--muted);
-      font-size: 16px;
-      max-width: 650px;
-      margin-bottom: 18px;
-    }
-
-    .updated {
-      color: var(--muted);
-      font-size: 12px;
-      margin-bottom: 42px;
-    }
-
-    h2 {
-      font-size: 20px;
-      letter-spacing: -.4px;
-      margin: 36px 0 10px;
-    }
-
-    p {
-      color: #b8c2bb;
-      font-size: 14px;
-    }
-
-    .contact {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 15px;
-      padding: 22px;
-      margin: 20px 0;
-    }
-
-    .contact p {
-      margin: 5px 0;
-    }
-
-    .contact strong {
-      color: var(--text);
-    }
-
-    .note {
-      border-left: 2px solid var(--green);
-      padding: 12px 18px;
-      margin: 25px 0;
-      background: rgba(164,230,173,.04);
-      border-radius: 0 10px 10px 0;
-    }
-
-    .note p {
-      margin: 0;
-    }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 25px 0;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    @media (max-width: 600px) {
-      main {
-        padding-top: 44px;
-      }
-
-      .footer-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>
+</style>
 </head>
 
 <body>
@@ -267,8 +132,7 @@
     </p>
 
     <div class="updated">
-      Last updated: 6 December 2026
-    </div>
+      Last updated: 28 December 2026</div>
 
     <h2>Service provider</h2>
 
