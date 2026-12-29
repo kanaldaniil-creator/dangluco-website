@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b332a"/><stop offset=".42" stop-color="#202326"/><stop offset="1" stop-color="#15171b"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#344b43" stop-opacity=".92"/><stop offset="1" stop-color="#273833" stop-opacity=".92"/></linearGradient>
+ <linearGradient id="chartbg" x2="0" y2="1"><stop stop-color="#414650"/><stop offset="1" stop-color="#242831"/></linearGradient>
+ <linearGradient id="line" x2="1"><stop stop-color="#ffca38"/><stop offset=".18" stop-color="#ffca38"/><stop offset=".22" stop-color="#4bd878"/><stop offset="1" stop-color="#4bd878"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1600" height="1120" rx="38" fill="#121416"/>
+<rect width="1600" height="1120" rx="38" fill="url(#bg)" opacity=".8"/>
+<circle cx="110" cy="170" r="330" fill="#1e5838" opacity=".22" filter="url(#shadow)"/>
+<rect x="0" y="0" width="1600" height="74" fill="#202224" opacity=".92"/>
+<circle cx="34" cy="37" r="11" fill="#ff6058"/><circle cx="68" cy="37" r="11" fill="#ffbd2e"/><circle cx="102" cy="37" r="11" fill="#28c840"/>
+<rect x="137" y="12" width="52" height="50" rx="25" fill="#34473d" stroke="#60776a"/>
+<path d="M153 24h21v26h-21z M159 24v26" stroke="#d8e6de" stroke-width="2" fill="none"/>
+<text x="220" y="46" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#e5e9e6">Глюкоза</text>
+<rect x="1470" y="12" width="108" height="50" rx="25" fill="#3a3c40" stroke="#66696d"/>
+<path d="M1490 37a13 13 0 1 1 5 10 M1490 24v13h13" stroke="#e5e8e7" stroke-width="2.5" fill="none"/>
+<circle cx="1544" cy="37" r="11" stroke="#e5e8e7" stroke-width="2" fill="none"/><path d="M1544 20v5m0 24v5m-17-17h5m24 0h5m-29-12 4 4m16 16 4 4m0-24-4 4m-16 16-4 4" stroke="#e5e8e7" stroke-width="2"/>
+<rect x="350" y="112" width="900" height="352" rx="34" fill="url(#glass)" stroke="#4b655b" stroke-width="1.5"/>
+<text x="575" y="300" font-family="Arial,sans-serif" font-size="160" font-weight="600" letter-spacing="-8" fill="#4bd878">5,5</text>
+<text x="845" y="300" font-family="Arial,sans-serif" font-size="24" font-weight="600" fill="#4bd878">mmol/L</text>
+<path d="M958 270h64m-28-28 28 28-28 28" stroke="#4bd878" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="800" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#d8e0dc">Виміряно о 9:33 · щойно</text>
+<text x="800" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#4bd878">У цільовому діапазоні</text>
+<circle cx="650" cy="423" r="6" fill="#4bd878"/><text x="668" y="429" font-family="Arial,sans-serif" font-size="16" fill="#aebbb4">Синхронізовано о 9:34:35</text>
+<rect x="32" y="488" width="1536" height="140" rx="22" fill="url(#glass)" stroke="#53655e"/>
+<path d="M75 532l15-15 15 15-15 15z" fill="#4bd878"/><path d="M84 532l5 5 9-11" stroke="#173b28" stroke-width="3" fill="none"/>
+<text x="116" y="535" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#e3e9e5">Стабільно в діапазоні</text>
+<text x="116" y="565" font-family="Arial,sans-serif" font-size="18" fill="#d1d9d4">Глюкоза близько 10 год 11 хв залишається в цільовому діапазоні.</text>
+<rect x="55" y="580" width="55" height="31" rx="8" fill="#2eadd8"/><text x="82" y="602" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="white">OK</text>
+<rect x="122" y="580" width="225" height="31" rx="8" fill="#46514d"/><text x="140" y="602" font-family="Arial,sans-serif" font-size="15" fill="#e0e6e2">ⓘ  Чому я це бачу?</text>
+<text x="55" y="660" font-family="Arial,sans-serif" font-size="16" fill="#a8b0ad">⌄  Ще підказок: 1</text>
+<rect x="55" y="687" width="330" height="50" rx="25" fill="#33363a" stroke="#4b4e52"/>
+<text x="91" y="719" font-family="Arial,sans-serif" font-size="16" fill="#d4d7d5">3 год</text><text x="168" y="719" font-family="Arial,sans-serif" font-size="16" fill="#d4d7d5">6 год</text>
+<rect x="210" y="692" width="83" height="40" rx="20" fill="#45494e" stroke="#686d72"/><text x="251" y="719" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f3f2">12 год</text><text x="321" y="719" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#d4d7d5">24 год</text>
+<rect x="32" y="758" width="1536" height="330" rx="28" fill="url(#chartbg)" stroke="#555b65" stroke-width="1.5"/>
+<text x="56" y="810" font-family="Arial,sans-serif" font-size="16" fill="#c1c6cb">Наведіть курсор на графік, щоб побачити вимір</text>
+<text x="56" y="868" font-family="Arial,sans-serif" font-size="15" fill="#aeb5bd">mmol/L</text>
+<rect x="82" y="925" width="1460" height="142" fill="#1d8b54" opacity=".18"/>
+<path d="M82 895H1542 M82 925H1542 M82 1067H1542" stroke="#8b949e" stroke-opacity=".5" stroke-dasharray="4 7"/>
+<path d="M82 925H1542" stroke="#4bd878" stroke-opacity=".6" stroke-dasharray="5 6"/><path d="M82 825H1542" stroke="#e7a74b" stroke-opacity=".7" stroke-dasharray="4 7"/>
+<text x="53" y="831" font-family="Arial,sans-serif" font-size="15" fill="#d0d5d9">14,0</text><text x="53" y="930" font-family="Arial,sans-serif" font-size="15" fill="#d0d5d9">10,0</text><text x="53" y="1070" font-family="Arial,sans-serif" font-size="15" fill="#d0d5d9">4,0</text>
+<path d="M84 891 C112 879 125 855 151 855 S192 870 219 854 S259 844 281 855 S304 887 326 925 C340 947 351 972 376 985 S414 1017 444 1027 S473 1010 496 1005 S537 982 566 973 S601 965 626 976 S660 990 691 978 S721 979 748 982 S782 991 811 990 S844 1004 872 1007 S904 1010 930 1005 S963 1014 990 1010 S1017 1007 1043 1011 S1074 975 1098 971 S1125 968 1149 973 S1172 988 1200 987 S1235 998 1261 1000 S1290 1003 1315 1008 S1342 1016 1368 1013 S1398 1024 1424 1019 S1464 1022 1500 1021 S1525 1024 1540 1021" fill="none" stroke="url(#line)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370" y="1057" font-family="Arial,sans-serif" font-size="15" fill="#aeb5bd">00:00</text><text x="760" y="1057" font-family="Arial,sans-serif" font-size="15" fill="#aeb5bd">03:00</text><text x="1140" y="1057" font-family="Arial,sans-serif" font-size="15" fill="#aeb5bd">06:00</text><text x="1490" y="1057" font-family="Arial,sans-serif" font-size="15" fill="#aeb5bd">09:00</text>
+<text x="56" y="1078" font-family="Arial,sans-serif" font-size="13" fill="#9ba3aa">Отримано 241 вимір · 0 пропусків у даних</text>
+</svg>
