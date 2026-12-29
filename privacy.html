@@ -122,6 +122,11 @@ img, svg, video, iframe { max-width: 100%; }
   .lang { padding-inline: 7px; font-size: 10px; }
 }
 
+
+/* Consistent six-language Liquid Glass selector */
+.navlinks .lang,.navlinks .language,.languages a,.languages .lang,.languages .language{display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:34px;padding:6px 11px;white-space:nowrap;line-height:1;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.065);color:var(--text);text-decoration:none;font-size:11px;font-weight:650;letter-spacing:.35px;backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.navlinks .lang:hover,.languages a:hover{background:rgba(131,230,173,.13);border-color:rgba(131,230,173,.38);transform:translateY(-1px)}.navlinks .lang[aria-current="page"],.languages a[aria-current="page"]{background:rgba(131,230,173,.16);border-color:rgba(131,230,173,.42);color:var(--green)}
+@media(max-width:640px){.navlinks,.languages{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;min-width:0}.navlinks .lang,.languages a{min-height:30px;padding:5px 9px;font-size:10px}}
 </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -134,12 +139,12 @@ img, svg, video, iframe { max-width: 100%; }
         <a class="nav-link" href="/">Home</a>
         <a class="nav-link" href="/installation.html">Installation</a>
         <a class="nav-link" href="/#features">Features</a>
-        <a class="lang" href="/de/privacy.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
-        <a class="lang" href="/ru/privacy.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
-      <a class="lang" href="/uk/privacy.html" lang="uk" hreflang="uk" aria-label="Українська">UA</a>
-      <a class="language" href="/zh-cn/privacy.html" lang="zh-CN" hreflang="zh-CN" aria-label="简体中文">中文</a>
-      <a class="lang" href="/ar/privacy.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a>
-      </div>
+        
+        
+      
+      
+      
+      <a class="lang" href="/privacy.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a class="lang" href="/de/privacy.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a class="lang" href="/ru/privacy.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a class="lang" href="/uk/privacy.html" lang="uk" hreflang="uk" aria-label="Українська">UA</a><a class="lang" href="/zh-cn/privacy.html" lang="zh-CN" hreflang="zh-CN" aria-label="简体中文">中文</a><a class="lang" href="/ar/privacy.html" lang="ar" hreflang="ar" aria-label="العربية">AR</a></div>
     </nav>
   </header>
   <main class="wrap">
