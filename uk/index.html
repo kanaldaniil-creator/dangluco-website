@@ -19,9 +19,9 @@
   <meta property="og:site_name" content="DANGLUCO">
   <meta property="og:title" content="DANGLUCO для Mac — стежити за глюкозою простіше">
   <meta property="og:description" content="Дані LibreLinkUp, графіки та історія глюкози на вашому Mac.">
-  <meta property="og:url" content="https://dangluco-website.pages.dev/uk/">
+  <meta property="og:image" content="https://dangluco-website.pages.dev/images/dangluco-app-preview.svg">\n  <meta property="og:image:alt" content="DANGLUCO macOS interface with glucose reading, Smart Insights and glucose chart">\n  <meta property="og:url" content="https://dangluco-website.pages.dev/uk/">
   <meta property="og:locale" content="uk_UA">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="https://dangluco-website.pages.dev/images/dangluco-app-preview.svg">
   <meta name="twitter:title" content="DANGLUCO для Mac">
   <meta name="twitter:description" content="Дані глюкози з LibreLinkUp — на вашому Mac.">
   <style>
@@ -166,7 +166,11 @@
       html { scroll-behavior:auto; }
       *,*::before,*::after { transition-duration:.01ms !important; }
     }
-  </style>
+  .app-showcase { margin-top: 12px; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.15); border-radius: 30px; background: #202326; box-shadow: 0 35px 100px rgba(0,0,0,.48); }
+    .app-showcase img { display:block; width:100%; height:auto; }
+    .app-showcase figcaption { padding: 12px 18px 15px; color: #a7afb2; text-align:center; font-size:12px; background:#202326; }
+    @media(max-width:760px) { .app-showcase { border-radius:18px; } .app-showcase figcaption { font-size:11px; } }
+    </style>
 </head>
 <body>
   <header class="topbar">
@@ -198,40 +202,10 @@
       <p class="microcopy">Версія 1.5.6 · macOS 14 або новіша · Apple silicon та Intel</p>
     </section>
 
-    <section class="showcase wrap" aria-label="Приклад інтерфейсу DANGLUCO">
-      <div class="showcase-inner">
-        <div class="app-window">
-          <div class="windowbar">
-            <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span>DANGLUCO · Огляд</span>
-            <span>Приклад інтерфейсу</span>
-          </div>
-          <div class="window-content">
-            <div class="metric">
-              <p class="metric-label">Поточна глюкоза</p>
-              <div class="metric-value">6.8 <small>ммоль/л</small></div>
-              <p class="trend"><b>↗</b> Приклад показника · не реальні дані</p>
-            </div>
-            <div class="chart-card">
-              <div class="chart-head"><span>Історія глюкози</span><span>Останні години</span></div>
-              <div class="chart" aria-hidden="true">
-                <svg viewBox="0 0 520 150" preserveAspectRatio="none">
-                  <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83e6ad" stop-opacity=".24"/><stop offset="1" stop-color="#83e6ad" stop-opacity="0"/></linearGradient></defs>
-                  <path d="M0 104 C38 99 53 73 91 81 S145 119 181 94 S236 50 273 65 S327 100 364 72 S421 62 451 48 S490 39 520 27 L520 150 L0 150Z" fill="url(#area)"/>
-                  <path d="M0 104 C38 99 53 73 91 81 S145 119 181 94 S236 50 273 65 S327 100 364 72 S421 62 451 48 S490 39 520 27" fill="none" stroke="#83e6ad" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M0 45 H520 M0 95 H520" stroke="rgba(255,255,255,.08)" stroke-dasharray="4 6"/>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="mini-row">
-            <div class="mini-card"><span>Інтерфейс</span><strong>Нативний macOS</strong></div>
-            <div class="mini-card"><span>Історія даних</span><strong>На вашому Mac</strong></div>
-            <div class="mini-card"><span>Експорт</span><strong>CSV</strong></div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <figure class="showcase wrap app-showcase" aria-label="DANGLUCO application interface">
+      <img src="/images/dangluco-app-preview.svg" alt="DANGLUCO for macOS: current glucose reading, Smart Insights stability card and a 12-hour glucose chart." loading="eager" fetchpriority="high">
+      <figcaption>Справжній інтерфейс DANGLUCO · демонстраційні значення</figcaption>
+    </figure>
 
     <section class="section wrap" id="features" aria-labelledby="features-title">
       <p class="section-kicker">Створено для Mac</p>
