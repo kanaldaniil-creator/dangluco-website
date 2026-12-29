@@ -83,6 +83,16 @@ img, svg, video, iframe { max-width: 100%; }
 .topbar .navlinks .lang:hover{background:rgba(131,230,173,.13);border-color:rgba(131,230,173,.38);transform:translateY(-1px)}.topbar .navlinks .lang[aria-current="page"]{background:rgba(131,230,173,.16);border-color:rgba(131,230,173,.42);color:var(--green)}
 main.container,main.wrap,.container{width:min(920px,calc(100% - 40px));margin:56px auto 80px}.contact,.note,.panel{border:1px solid rgba(255,255,255,.11);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));box-shadow:0 18px 48px rgba(0,0,0,.16);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px)}.contact{padding:22px 24px}.contact p:last-child{margin-bottom:0}.note{padding:18px 22px}.note p{margin:0}
 @media(max-width:640px){.topbar{width:calc(100% - 20px);margin:8px auto 0;border-radius:18px}.topbar .nav{flex-direction:column;justify-content:center;gap:9px;padding:10px}.topbar .navlinks{justify-content:center;gap:5px}.topbar .navlinks .lang{min-height:30px;padding:5px 8px;font-size:10px}main.container,main.wrap,.container{width:calc(100% - 28px);margin:34px auto 56px}.contact{padding:18px}}
+
+/* Ukrainian Impressum: consistent Liquid Glass operator and contact panels */
+main.wrap>section{width:min(920px,calc(100% - 40px));margin:0 auto}
+main.wrap>section>.panel{display:block;width:100%;margin:20px 0 28px;padding:24px 26px;border:1px solid rgba(255,255,255,.13);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.035));box-shadow:0 18px 48px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.06);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px)}
+main.wrap>section>.panel p{margin:0;line-height:1.8;color:var(--text)}
+main.wrap>section>.panel strong{display:inline-block;margin-bottom:5px;color:var(--text);font-size:16px}
+main.wrap>section>h2{margin-top:30px;line-height:1.25;letter-spacing:-.025em}
+main.wrap>section>p{line-height:1.75}
+main.wrap>section>.notice{margin-top:26px;padding:20px 24px;border:1px solid rgba(141,185,255,.2);border-radius:20px;background:linear-gradient(145deg,rgba(141,185,255,.09),rgba(255,255,255,.035));backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px)}
+@media(max-width:640px){main.wrap>section{width:calc(100% - 28px)}main.wrap>section>.panel{padding:20px;border-radius:20px}}
 </style>  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head><body>
