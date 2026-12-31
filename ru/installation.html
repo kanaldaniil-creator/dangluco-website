@@ -203,6 +203,9 @@ img, svg, video, iframe { max-width: 100%; }
 .download.panel p{line-height:1.65;margin-top:8px}
 .download.panel .actions{gap:10px}
 @media(max-width:760px){.app-showcase{margin:18px auto 24px!important}.download.panel{gap:16px}}
+
+/* Windows installation guide cards */
+#windows-install .choice{display:flex;flex-direction:column;align-items:flex-start;gap:12px}#windows-install .choice .button{margin-top:auto}#windows-install .notice{margin:18px 0}
 </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -251,7 +254,8 @@ img, svg, video, iframe { max-width: 100%; }
       </div>
     </section>
 
-    <section class="section wrap" id="quick-start" aria-labelledby="choose-title">
+    <section class="section wrap" id="windows-install" aria-labelledby="windows-install-title"><p class="section-kicker">Windows · Version 1.0.0</p><h2 class="section-title" id="windows-install-title">Установка DANGLUCO на Windows</h2><p class="section-intro">Версия для Windows доступна для компьютеров с архитектурами x64 и ARM64. Перед загрузкой выберите установщик, который соответствует процессору вашего компьютера.</p><div class="choice-grid"><article class="choice panel"><span class="tag">Windows x64</span><h3>Для большинства компьютеров Intel и AMD</h3><p>Для обычных ПК и ноутбуков с процессорами Intel Core или AMD Ryzen.</p><a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe">Скачать x64 ↓</a></article><article class="choice panel primary-choice"><span class="tag">Windows ARM64</span><h3>Для компьютеров с ARM-процессором, включая Snapdragon</h3><p>Для устройств на базе ARM, например некоторых моделей со Snapdragon.</p><a class="button secondary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe">Скачать ARM64 ↓</a></article></div><div class="notice"><strong>Как проверить архитектуру Windows</strong><p>Откройте Параметры → Система → О системе и найдите пункт «Тип системы». Если указано «64-разрядная операционная система, процессор x64» — скачивайте x64. Если указан ARM-процессор — выбирайте ARM64. Не выбирайте ARM64 только потому, что Windows 64-разрядная.</p></div><div class="notice"><strong>Запустите установщик</strong><p>Скачайте подходящий файл .exe, откройте его из папки «Загрузки» и следуйте шагам мастера установки DANGLUCO. Можно оставить стандартную папку установки. После завершения запустите DANGLUCO через меню «Пуск» или ярлык на рабочем столе.</p></div><p class="section-intro">Требования: Windows 10 или 11 и действующий аккаунт LibreLinkUp. Загружайте установщики только с этого официального сайта или из связанного релиза GitHub. <a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.0.0-windows">Примечания к релизу</a>.</p></section>
+<section class="section wrap" id="quick-start" aria-labelledby="choose-title">
       <p class="section-kicker">Перед началом</p>
       <h2 class="section-title" id="choose-title">С чего начать?</h2>
       <p class="section-intro">Если у вас уже есть аккаунт LibreLinkUp и вы приняли приглашение на получение данных, переходите сразу к установке DANGLUCO.</p>
@@ -276,7 +280,8 @@ img, svg, video, iframe { max-width: 100%; }
         <a href="#security">4. Безопасность macOS</a>
         <a href="#privacy">5. Данные и конфиденциальность</a>
         <a href="#troubleshooting">6. Решение проблем</a>
-      </nav>
+      <a href="#windows-install">2. Установка на Windows</a>
+        </nav>
     </section>
 
     <section class="section wrap" id="librelinkup" aria-labelledby="libre-title">
