@@ -243,6 +243,9 @@ img, svg, video, iframe { max-width: 100%; }
 .download.panel p{line-height:1.65;margin-top:8px}
 .download.panel .actions{gap:10px}
 @media(max-width:760px){.app-showcase{margin:18px auto 24px!important}.download.panel{gap:16px}}
+
+/* Windows installation guide cards */
+#windows-install .choice{display:flex;flex-direction:column;align-items:flex-start;gap:12px}#windows-install .choice .button{margin-top:auto}#windows-install .notice{margin:18px 0}
 </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -291,7 +294,8 @@ img, svg, video, iframe { max-width: 100%; }
       </div>
     </section>
 
-    <section class="section wrap" id="quick-start" aria-labelledby="choose-title">
+    <section class="section wrap" id="windows-install" aria-labelledby="windows-install-title"><p class="section-kicker">Windows · Version 1.0.0</p><h2 class="section-title" id="windows-install-title">Install DANGLUCO on Windows</h2><p class="section-intro">The Windows version is available for both x64 and ARM64 computers. Choose the installer that matches your processor architecture before downloading.</p><div class="choice-grid"><article class="choice panel"><span class="tag">Windows x64</span><h3>For most Intel and AMD computers</h3><p>For standard PCs and laptops with Intel Core or AMD Ryzen processors.</p><a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe">Download x64 ↓</a></article><article class="choice panel primary-choice"><span class="tag">Windows ARM64</span><h3>For ARM-based PCs, including Snapdragon</h3><p>For ARM-based devices, including some Snapdragon models.</p><a class="button secondary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe">Download ARM64 ↓</a></article></div><div class="notice"><strong>How to check your architecture</strong><p>Open Settings → System → About and find “System type”. If it says “x64-based processor”, download x64. If it says “ARM-based processor”, download ARM64. Do not choose ARM64 just because Windows is 64-bit.</p></div><div class="notice"><strong>Run the installer</strong><p>Download the matching .exe file, open it from your Downloads folder and follow the DANGLUCO Setup wizard. You can keep the default installation location. When setup finishes, launch DANGLUCO from the Start menu or desktop shortcut.</p></div><p class="section-intro">Requirements: Windows 10 or 11 and an active LibreLinkUp account. Download installers only from this official website or the linked GitHub release. <a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.0.0-windows">Release notes</a>.</p></section>
+<section class="section wrap" id="quick-start" aria-labelledby="choose-title">
       <p class="section-kicker">Before you begin</p>
       <h2 class="section-title" id="choose-title">Choose where to start.</h2>
       <p class="section-intro">Already have a working LibreLinkUp account with an accepted invitation? You can skip straight to installing DANGLUCO.</p>
@@ -316,7 +320,8 @@ img, svg, video, iframe { max-width: 100%; }
         <a href="#security">4. macOS security</a>
         <a href="#privacy">5. Privacy</a>
         <a href="#troubleshooting">6. Troubleshooting</a>
-      </nav>
+      <a href="#windows-install">2. Install on Windows</a>
+        </nav>
     </section>
 
     <section class="section wrap" id="librelinkup" aria-labelledby="libre-title">
