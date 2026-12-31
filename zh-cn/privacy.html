@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090d">
   <title>隐私政策 — DANGLUCO</title>
-  <meta name="description" content="了解 DANGLUCO 网站和 macOS 应用如何处理个人信息、血糖读数、账户凭据及技术数据。">
+  <meta name="description" content="了解 DANGLUCO 网站及 macOS 和 Windows 应用如何处理个人信息、血糖数据、账户凭据和技术信息。">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Daniil Andrieiev">
   <link rel="canonical" href="https://dangluco-website.pages.dev/zh-cn/privacy.html">
@@ -113,10 +113,10 @@ img, svg, video, iframe { max-width: 100%; }
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">隐私与数据</p>
       <h1 id="page-title">你的数据。<br><span>由你掌控。</span></h1>
-      <p class="lead">说明 DANGLUCO 网站和 macOS 应用如何处理相关信息。</p>
-      <p class="updated">最后更新：2026 年 12 月 28 日</p>
+      <p class="lead">说明 DANGLUCO 网站以及 macOS 和 Windows 应用如何处理相关信息。</p>
+      <p class="updated">最后更新：2026 年 12 月 31 日</p>
     </section>
-    <div class="notice">DANGLUCO 是一款独立的 macOS 应用。它不使用由开发者运营的后台服务处理血糖数据，也不会有意收集或向开发者传输用户的血糖读数。</div>
+    <div class="notice">DANGLUCO 是一款独立的 macOS 和 Windows 应用。血糖数据由应用直接从 LibreLinkUp 获取，并在用户自己的设备上本地处理。开发者不运营用于接收血糖数据的 DANGLUCO 后台服务器或云数据库。</div>
     <div class="document">
       <section class="doc-section">
         <h2>1. 数据控制者</h2>
@@ -129,27 +129,27 @@ img, svg, video, iframe { max-width: 100%; }
       </section>
       <section class="doc-section">
         <h2>3. Cookie 与分析工具</h2>
-        <p>本网站未设置广告跟踪器、分析服务、嵌入式社交媒体组件或有意放置的跟踪 Cookie。语言切换功能不需要使用语言偏好 Cookie。基础设施服务商可能会使用保障安全和提供服务所必需的技术机制。</p>
+        <p>本网站未设置广告跟踪器、分析服务、嵌入式社交媒体组件或有意放置的跟踪 Cookie。对所检查的应用源代码进行静态检查时，未发现广告、分析 SDK 或遥测集成；这项说明仅适用于检查过的代码版本，不构成对未来版本或第三方基础设施的保证。基础设施服务商可能会使用保障安全和提供服务所必需的技术机制。</p>
       </section>
       <section class="doc-section">
         <h2>4. DANGLUCO 应用处理的数据</h2>
-        <p>DANGLUCO 是原生 macOS 应用。其设计架构是在用户的 Mac 本地处理血糖读数。应用使用用户的账户凭据直接连接 LibreLinkUp 服务。</p>
-        <p>为实现应用功能，应用可能会处理血糖读数、时间戳、账户标识符、连接信息和应用设置。血糖历史记录保存在 Mac 本地，账户凭据使用 macOS 钥匙串存储。</p>
-        <p>开发者不运营用于接收用户血糖读数的服务器或云数据库，也不会通过应用有意收集血糖读数、账户凭据或健康记录。</p>
+        <p>DANGLUCO 提供 macOS 和 Windows 版本。应用使用用户的 LibreLinkUp 账户直接连接 Abbott/LibreView 的服务，并在设备本地处理获取到的血糖信息。</p>
+        <p>为实现应用功能，应用可能会处理血糖读数、时间戳、趋势信息、账户及患者标识符、连接信息和应用设置。macOS 版本使用 macOS 钥匙串保存账户凭据。Windows 版本将用户名和密码保存在 Windows 凭据管理器（Windows Credential Manager）中。</p>
+        <p>Windows 版本在 %LOCALAPPDATA%\\DANGLUCO 文件夹中保存本地数据：settings.json 保存应用偏好和连接元数据；history.db 是包含血糖读数、时间戳、趋势以及部分 Smart Insights 操作记录的 SQLite 数据库。密码不会写入这些文件；访问令牌在应用运行期间保留在进程内存中，不会由该版本持久化到设置文件或数据库。Windows 版本的 SQLite 数据库未由 DANGLUCO 额外加密。</p>
       </section>
       <section class="doc-section">
         <h2>5. 第三方服务</h2>
-        <p>为获取数据，DANGLUCO 会直接与 Abbott 或其服务提供商运营的 LibreLinkUp 基础设施通信。相关通信受这些服务适用的条款和隐私政策约束。</p>
+        <p>为获取数据，DANGLUCO 会通过 HTTPS 直接与 Abbott/LibreView 的 LibreLinkUp 服务及其区域 API 通信，不会先经过 DANGLUCO 自有服务器。相关通信受第三方服务适用的条款和隐私政策约束。</p>
         <p>DANGLUCO 是一款独立的非官方应用，与 Abbott 或其子公司没有隶属、背书或赞助关系。LibreLinkUp 和 FreeStyle Libre 是其各自所有者的商标。</p>
       </section>
       <section class="doc-section">
         <h2>6. 数据保留与删除</h2>
-        <p>应用数据设计为保留在用户的 Mac 上。用户可以通过应用提供的设置清除本地历史记录或断开账户连接。账户断开功能也可能会从 macOS 钥匙串中移除凭据。</p>
-        <p>仅卸载应用可能不会删除所有本地文件或钥匙串项目。请使用应用内提供的删除和断开连接功能。</p>
+        <p>应用数据保存在用户自己的设备上。Windows 版本的本地文件位于 %LOCALAPPDATA%\\DANGLUCO。使用“断开连接”会移除本机保存的登录凭据和连接元数据，但不会自动删除已保存的血糖历史记录。使用“清除历史记录”会删除应用本地保存的读数和 Smart Insights 操作记录。macOS 版本通过 macOS 钥匙串管理账户凭据。</p>
+        <p>断开连接或清除本地历史记录不会删除 Abbott/LibreLinkUp 服务端保存的数据，也不等同于注销或删除第三方账户。仅卸载应用也可能不会删除所有本地文件或系统凭据；如需彻底清理，请检查并手动删除设备上残留的数据。</p>
       </section>
       <section class="doc-section">
         <h2>7. 数据安全</h2>
-        <p>应用使用 macOS 钥匙串保存账户凭据，并在与远程服务通信时使用加密的 HTTPS 连接。任何软件或互联网传输都无法保证绝对安全。</p>
+        <p>macOS 版本使用 macOS 钥匙串保存账户凭据；Windows 版本使用 Windows 凭据管理器保存用户名和密码。应用与 LibreLinkUp 服务之间通过 HTTPS 通信。Windows 本地 SQLite 数据库未由应用额外加密。任何软件或互联网传输都无法保证绝对安全。</p>
       </section>
       <section class="doc-section">
         <h2>8. 你的权利</h2>
