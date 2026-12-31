@@ -208,6 +208,9 @@ img, svg, video, iframe { max-width: 100%; }
 .download.panel p{line-height:1.65;margin-top:8px}
 .download.panel .actions{gap:10px}
 @media(max-width:760px){.app-showcase{margin:18px auto 24px!important}.download.panel{gap:16px}}
+
+/* Windows installation guide cards */
+#windows-install .choice{display:flex;flex-direction:column;align-items:flex-start;gap:12px}#windows-install .choice .button{margin-top:auto}#windows-install .notice{margin:18px 0}
 </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -254,7 +257,8 @@ img, svg, video, iframe { max-width: 100%; }
       </div>
     </section>
 
-    <section class="section wrap" id="quick-start" aria-labelledby="choose-title">
+    <section class="section wrap" id="windows-install" aria-labelledby="windows-install-title"><p class="section-kicker">Windows · Version 1.0.0</p><h2 class="section-title" id="windows-install-title">在 Windows 上安装 DANGLUCO</h2><p class="section-intro">Windows 版本同时支持 x64 和 ARM64 电脑。下载前，请根据电脑的处理器架构选择对应的安装程序。</p><div class="choice-grid"><article class="choice panel"><span class="tag">Windows x64</span><h3>适用于大多数 Intel 和 AMD 电脑</h3><p>适用于搭载 Intel Core 或 AMD Ryzen 处理器的常见台式机和笔记本电脑。</p><a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe">下载 x64 ↓</a></article><article class="choice panel primary-choice"><span class="tag">Windows ARM64</span><h3>适用于 ARM 处理器电脑，包括 Snapdragon</h3><p>适用于 ARM 设备，例如部分搭载 Snapdragon 的型号。</p><a class="button secondary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe">下载 ARM64 ↓</a></article></div><div class="notice"><strong>如何查看处理器架构</strong><p>打开“设置”→“系统”→“系统信息”，找到“系统类型”。如果显示 x64 处理器，请下载 x64；如果显示 ARM 处理器，请下载 ARM64。不要仅因为 Windows 是 64 位就选择 ARM64。</p></div><div class="notice"><strong>运行安装程序</strong><p>下载对应的 .exe 文件，在“下载”文件夹中打开，然后按照 DANGLUCO 安装向导操作。可以保留默认安装位置。安装完成后，从“开始”菜单或桌面快捷方式启动 DANGLUCO。</p></div><p class="section-intro">要求：Windows 10 或 11，以及有效的 LibreLinkUp 账户。请仅从本官方网站或关联的 GitHub 发布页面下载安装程序。 <a href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.0.0-windows">发行说明</a>.</p></section>
+<section class="section wrap" id="quick-start" aria-labelledby="choose-title">
       <p class="section-kicker">开始之前</p>
       <h2 class="section-title" id="choose-title">选择适合你的起点。</h2>
       <p class="section-intro">如果你已经拥有可用的 LibreLinkUp 账户，并且接受了邀请，可以直接开始安装 DANGLUCO。</p>
@@ -279,7 +283,8 @@ img, svg, video, iframe { max-width: 100%; }
         <a href="#security">4. macOS 安全设置</a>
         <a href="#privacy">5. 隐私</a>
         <a href="#troubleshooting">6. 故障排查</a>
-      </nav>
+      <a href="#windows-install">2. 在 Windows 上安装</a>
+        </nav>
     </section>
 
     <section class="section wrap" id="librelinkup" aria-labelledby="libre-title">
