@@ -203,6 +203,9 @@ img, svg, video, iframe { max-width: 100%; }
 .navlinks .lang,.navlinks .language,.languages a,.languages .lang,.languages .language{display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:34px;padding:6px 11px;white-space:nowrap;line-height:1;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.065);color:var(--text);text-decoration:none;font-size:11px;font-weight:650;letter-spacing:.35px;backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);transition:background .2s ease,border-color .2s ease,transform .2s ease}
 .navlinks .lang:hover,.languages a:hover{background:rgba(131,230,173,.13);border-color:rgba(131,230,173,.38);transform:translateY(-1px)}.navlinks .lang[aria-current="page"],.languages a[aria-current="page"]{background:rgba(131,230,173,.16);border-color:rgba(131,230,173,.42);color:var(--green)}
 @media(max-width:640px){.navlinks,.languages{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;min-width:0}.navlinks .lang,.languages a{min-height:30px;padding:5px 9px;font-size:10px}}
+
+/* Windows architecture download menu */
+.download-dropdown{position:relative;display:inline-block;text-align:left}.download-dropdown>summary{list-style:none;cursor:pointer}.download-dropdown>summary::-webkit-details-marker{display:none}.download-dropdown[open] .download-options{display:grid}.download-options{display:none;position:absolute;z-index:40;top:calc(100% + 9px);left:0;min-width:270px;padding:8px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:rgba(22,25,33,.94);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);box-shadow:0 18px 48px rgba(0,0,0,.42);text-align:left}.download-option{display:grid;gap:3px;padding:11px 13px;border-radius:12px;color:var(--text);text-decoration:none}.download-option:hover{background:rgba(131,230,173,.10)}.download-option strong{font-size:13px;font-weight:700}.download-option small{font-size:11px;color:var(--muted);line-height:1.45}@media(max-width:420px){.download-dropdown{width:100%}.download-dropdown>summary{width:100%}.download-options{left:0;right:0;min-width:0}}
 </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -227,14 +230,15 @@ img, svg, video, iframe { max-width: 100%; }
 
   <main>
     <section class="hero wrap" aria-labelledby="hero-title">
-      <p class="eyebrow">独立的 macOS 应用</p>
+      <p class="eyebrow">适用于 macOS 和 Windows 的独立应用</p>
       <h1 id="hero-title">血糖，<br><span>一目了然。</span></h1>
       <p class="lead">在 Mac 上清晰呈现血糖数据，帮助你从容查看全天的读数与变化趋势。</p>
       <div class="actions">
         <a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">下载 macOS 版 <span aria-hidden="true">↓</span></a>
+        <details class="download-dropdown"><summary class="button secondary">下载 Windows 版 <span aria-hidden="true">⌄</span></summary><div class="download-options"><a class="download-option" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe"><strong>Windows x64</strong><small>适用于大多数 Intel 和 AMD 电脑</small></a><a class="download-option" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe"><strong>Windows ARM64</strong><small>适用于 ARM 处理器电脑，包括 Snapdragon</small></a></div></details>
         <a class="button secondary" href="/zh-cn/installation.html">查看安装指南</a>
       </div>
-      <p class="microcopy">版本 1.5.6 · macOS 14 或更高版本 · 支持 Apple 芯片和 Intel</p>
+      <p class="microcopy">macOS 1.5.6 · Windows 1.0.0 · macOS 14+ · Windows 10/11</p>
     </section>
 
     <figure class="showcase wrap app-showcase" aria-label="DANGLUCO application interface">
@@ -303,6 +307,7 @@ img, svg, video, iframe { max-width: 100%; }
       <p>下载当前版本，并按照安装指南连接你的 LibreLinkUp 账户。</p>
       <div class="actions">
         <a class="button primary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg">下载 DANGLUCO <span aria-hidden="true">↓</span></a>
+        <details class="download-dropdown"><summary class="button secondary">下载 Windows 版 <span aria-hidden="true">⌄</span></summary><div class="download-options"><a class="download-option" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe"><strong>Windows x64</strong><small>适用于大多数 Intel 和 AMD 电脑</small></a><a class="download-option" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe"><strong>Windows ARM64</strong><small>适用于 ARM 处理器电脑，包括 Snapdragon</small></a></div></details>
         <a class="button secondary" href="https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.5.6">版本更新说明</a>
       </div>
     </section>
