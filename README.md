@@ -1,15 +1,16 @@
 # DANGLUCO
 
 **Glucose, clearly.**  
-An independent macOS companion for viewing glucose data shared through LibreLinkUp.
+Independent desktop apps for macOS and Windows that display glucose data shared through LibreLinkUp.
 
 [![Download DANGLUCO 1.5.6](https://img.shields.io/badge/Download-DANGLUCO%201.5.6-2ea44f?style=for-the-badge)](https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg)
 [![Website](https://img.shields.io/badge/Website-DANGLUCO-111827?style=for-the-badge)](https://dangluco-website.pages.dev/)
 
-DANGLUCO brings glucose readings from LibreLinkUp to your Mac in a native macOS interface. It is designed to make glucose information easier to view throughout the day.
+DANGLUCO brings glucose readings from LibreLinkUp to macOS and Windows in dedicated desktop interfaces. It is designed to make glucose information easier to view throughout the day.
 
-> **Current release: 1.5.6**  
-> [Download the DMG](https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg) · [Release notes](https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.5.6)
+> **Current releases:** macOS **1.5.6** · Windows **1.0.0**  
+> [Download macOS DMG](https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.5.6/DANGLUCO-1.5.6.dmg) · [macOS release notes](https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.5.6)  
+> [Windows x64 installer](https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-x64.exe) · [Windows ARM64 installer](https://github.com/kanaldaniil-creator/dangluco-website/releases/download/v1.0.0-windows/DANGLUCO-Setup-ARM64.exe) · [Windows release notes](https://github.com/kanaldaniil-creator/dangluco-website/releases/tag/v1.0.0-windows)
 
 ## Features
 
@@ -20,15 +21,23 @@ DANGLUCO brings glucose readings from LibreLinkUp to your Mac in a native macOS 
 - CSV export.
 - Multiple interface languages.
 
-DANGLUCO is built for macOS and supports both Apple silicon and Intel Macs.
+The macOS edition supports Apple silicon and Intel Macs. The Windows edition is available for x64 and ARM64 devices.
 
 ## Requirements
+
+### macOS
 
 - macOS 14 or later.
 - An internet connection.
 - A LibreLinkUp account with glucose data shared to it by a compatible FreeStyle Libre account.
 
-DANGLUCO retrieves information through LibreLinkUp. Availability and update frequency depend on the third-party service and the data shared with your account.
+### Windows
+
+- Windows 10 or Windows 11.
+- Choose the x64 installer for most Intel/AMD PCs or ARM64 for ARM-based Windows devices.
+- An internet connection and an active LibreLinkUp account.
+
+Both editions retrieve information through LibreLinkUp. Availability and update frequency depend on the third-party service and the data shared with your account.
 
 ## Download and installation
 
@@ -37,7 +46,7 @@ DANGLUCO retrieves information through LibreLinkUp. Availability and update freq
 3. Drag **DANGLUCO.app** into **Applications**.
 4. Open DANGLUCO and connect your LibreLinkUp account.
 
-Read the full [installation guide](https://dangluco-website.pages.dev/installation.html) for account setup and troubleshooting.
+Read the full [installation guide](https://dangluco-website.pages.dev/installation.html) for macOS and Windows setup and troubleshooting.
 
 ### macOS security notice
 
@@ -47,7 +56,7 @@ Only download the app from the official release page. Do not disable macOS secur
 
 ## Privacy
 
-DANGLUCO is designed to keep its glucose history on your Mac. It does not operate its own cloud service or database for storing glucose readings. The app communicates with LibreLinkUp infrastructure to retrieve shared data.
+DANGLUCO is designed to keep glucose history locally on the device. It does not operate its own cloud service or database for storing glucose readings. The apps communicate with LibreLinkUp infrastructure to retrieve shared data.
 
 Read the [Privacy Policy](https://dangluco-website.pages.dev/privacy.html) for details.
 
@@ -59,13 +68,13 @@ This repository contains the **source code for the DANGLUCO website**:
 - Installation guide: [English](https://dangluco-website.pages.dev/installation.html) · [Deutsch](https://dangluco-website.pages.dev/de/installation.html)
 - Releases: [GitHub Releases](https://github.com/kanaldaniil-creator/dangluco-website/releases)
 
-**The source code for the macOS application is not included in this repository.** The downloadable application is distributed separately through GitHub Releases.
+**The source code for the macOS and Windows applications is not included in this repository.** The downloadable applications are distributed separately through GitHub Releases.
 
 ## Feedback and support
 
 For questions or technical issues, email [dshsuebjsbdj@gmail.com](mailto:dshsuebjsbdj@gmail.com).
 
-When reporting a problem, include your macOS version, DANGLUCO version, and a description of what happened. Do not include passwords, account credentials, or personal medical information.
+When reporting a problem, include your operating system version, DANGLUCO version, and a description of what happened. Do not include passwords, account credentials, or personal medical information.
 
 ## Important information
 
