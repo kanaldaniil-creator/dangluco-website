@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090d">
   <title>Nutzungsbedingungen — DANGLUCO</title>
-  <meta name="description" content="Nutzungsbedingungen für DANGLUCO, die unabhängige macOS-Anwendung und diese Website.">
+  <meta name="description" content="Nutzungsbedingungen für DANGLUCO für macOS und Windows sowie diese Website.">
   <meta name="author" content="Daniil Andrieiev">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://dangluco-website.pages.dev/de/terms.html">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DANGLUCO">
   <meta property="og:title" content="Nutzungsbedingungen — DANGLUCO">
-  <meta property="og:description" content="Die Nutzungsbedingungen für die unabhängige macOS-Anwendung DANGLUCO.">
+  <meta property="og:description" content="Nutzungsbedingungen für die unabhängige DANGLUCO-Anwendung für macOS und Windows.">
   <meta property="og:image" content="https://dangluco-website.pages.dev/images/dangluco-social-preview.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -142,7 +142,7 @@ img, svg, video, iframe { max-width: 100%; }
       <p class="eyebrow">Rechtliche Informationen</p>
       <h1 id="page-title">Nutzungsbedingungen</h1>
       <p class="lead">Diese Bedingungen regeln die Nutzung von DANGLUCO sowie der über diese Website bereitgestellten Informationen und Angebote.</p>
-      <p class="updated">Stand: 28. Dezember 2026</p>
+      <p class="updated">Stand: 31. Dezember 2026</p>
     </section>
     <div class="document">
       <section class="doc-section">
@@ -152,13 +152,13 @@ img, svg, video, iframe { max-width: 100%; }
       </section>
       <section class="doc-section">
         <h2>2. Über DANGLUCO</h2>
-        <p>DANGLUCO ist eine unabhängige macOS-Anwendung zur Anzeige von Glukoseinformationen, die über ein LibreLinkUp-Konto bereitgestellt werden. Es handelt sich nicht um ein offizielles Produkt von Abbott oder FreeStyle.</p>
+        <p>DANGLUCO ist eine unabhängige Anwendung für macOS und Windows zur Anzeige von Glukoseinformationen, die über ein LibreLinkUp-Konto bereitgestellt werden. Es handelt sich nicht um ein offizielles Produkt von Abbott oder FreeStyle.</p>
         <p>DANGLUCO wird weder von Abbott noch von verbundenen Unternehmen entwickelt, gesponsert, genehmigt oder unterstützt. Die Bezeichnungen FreeStyle Libre und LibreLinkUp sind Marken ihrer jeweiligen Inhaber und dienen ausschließlich der Beschreibung kompatibler Drittanbieterdienste.</p>
       </section>
       <section class="doc-section">
         <h2>3. Voraussetzungen</h2>
         <p>Für die Nutzung der Anwendung können folgende Voraussetzungen erforderlich sein:</p>
-        <ul><li>Ein kompatibler Mac mit einer unterstützten macOS-Version.</li><li>Eine aktive Internetverbindung.</li><li>Ein gültiges LibreLinkUp-Konto.</li><li>Zugriff auf Glukoseinformationen über den jeweiligen Drittanbieterdienst.</li></ul>
+        <ul><li>Ein kompatibler Mac mit einer unterstützten macOS-Version oder ein Windows-PC mit Windows 10 oder Windows 11.</li><li>Eine aktive Internetverbindung.</li><li>Ein gültiges LibreLinkUp-Konto.</li><li>Zugriff auf Glukoseinformationen über den jeweiligen Drittanbieterdienst.</li></ul>
         <p>Du bist selbst dafür verantwortlich, dass du zur Nutzung des Kontos und der damit verbundenen Informationen berechtigt bist.</p>
       </section>
       <section class="doc-section">
@@ -183,8 +183,8 @@ img, svg, video, iframe { max-width: 100%; }
       </section>
       <section class="doc-section">
         <h2>7. Daten und Kontosicherheit</h2>
-        <p>DANGLUCO ist so konzipiert, dass die Kommunikation direkt mit dem jeweiligen Drittanbieterdienst erfolgt. Der Anbieter betreibt keinen DANGLUCO-Server und keine Cloud-Datenbank, die dazu bestimmt ist, Glukosewerte der Nutzer zu empfangen und zu speichern.</p>
-        <p>Anwendungsdaten sollen lokal auf deinem Mac gespeichert werden. Zugangsdaten sollen über den macOS-Schlüsselbund (Keychain) gespeichert werden.</p>
+        <p>DANGLUCO ist so konzipiert, dass die Kommunikation direkt mit dem jeweiligen Drittanbieterdienst erfolgt. Der Anbieter betreibt keinen DANGLUCO-Backend-Server und keine Cloud-Datenbank, die dazu bestimmt ist, Glukosewerte der Nutzer zu empfangen und zu speichern. Die Anwendung kommuniziert direkt über HTTPS mit den regionalen LibreLinkUp-/LibreView-Diensten.</p>
+        <p>Die Anwendungsdaten werden lokal auf deinem Gerät gespeichert. Unter macOS werden Zugangsdaten im Schlüsselbund (Keychain) und unter Windows im Windows Credential Manager abgelegt. Unter Windows befinden sich lokale Einstellungen und der Verlauf im Ordner %LOCALAPPDATA%\\DANGLUCO. Die lokale SQLite-Datenbank wird von der Anwendung nicht zusätzlich verschlüsselt. Das Authentifizierungstoken wird während der Laufzeit im Arbeitsspeicher gehalten.</p>
         <p>Du bist selbst dafür verantwortlich, deinen Mac und deine Drittanbieterkonten vor unbefugtem Zugriff zu schützen. Teile deine Zugangsdaten nicht mit anderen Personen.</p>
         <p>Weitere Informationen zur Datenverarbeitung findest du in der <a href="/de/privacy.html">Datenschutzerklärung</a>.</p>
       </section>
